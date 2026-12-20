@@ -311,9 +311,58 @@
       return `images/${category}/${clean}`;
     }
     
+        function formatRecipeText(data) {
+      const parts = [];
+
+      const meta = [];
+      if (data.cas_pripravy_min) meta.push(`Čas: ${data.cas_pripravy_min} min`);
+      if (data.porcie_recept) meta.push(`Porcie: ${data.porcie_recept}`);
+      if (meta.length) parts.push(meta.join(" • "));
+
+      // Nájde akékoľvek pole surovín (napr. suroviny_2_porcie, suroviny...)
+      const ingKey = Object.keys(data).find(k => k.startsWith("suroviny") && Array.isArray(data[k]));
+      if (ingKey && data[ingKey].length) {
+        parts.push("Suroviny:\n" + data[ingKey].map(item => `- ${item}`).join("\n"));
+      }
+
+      const steps = data.postup || data.priprava || data.recipe || data.text || "";
+      if (Array.isArray(steps) && steps.length) {
+        parts.push("Postup:\n" + steps.map((s, i) => `${i + 1}. ${s}`).join("\n"));
+      } else if (typeof steps === "string" && steps.trim()) {
+        parts.push("Postup:\n" + steps.trim());
+      }
+
+      return parts.join("\n\n");
+    }
+
+        function formatRecipeText(data) {
+      const parts = [];
+
+      const meta = [];
+      if (data.cas_pripravy_min) meta.push(`Čas: ${data.cas_pripravy_min} min`);
+      if (data.porcie_recept) meta.push(`Porcie: ${data.porcie_recept}`);
+      if (meta.length) parts.push(meta.join(" • "));
+
+      // Nájde akékoľvek pole surovín (napr. suroviny_2_porcie, suroviny...)
+      const ingKey = Object.keys(data).find(k => k.startsWith("suroviny") && Array.isArray(data[k]));
+      if (ingKey && data[ingKey].length) {
+        parts.push("Suroviny:\n" + data[ingKey].map(item => `- ${item}`).join("\n"));
+      }
+
+      const steps = data.postup || data.priprava || data.recipe || data.text || "";
+      if (Array.isArray(steps) && steps.length) {
+        parts.push("Postup:\n" + steps.map((s, i) => `${i + 1}. ${s}`).join("\n"));
+      } else if (typeof steps === "string" && steps.trim()) {
+        parts.push("Postup:\n" + steps.trim());
+      }
+
+      return parts.join("\n\n");
+    }
+
     async function loadRecipes() {
       try {
         const indexRes = await fetch("index.json", { cache: "no-store" });
+        if (!indexRes.ok) throw new Error(`index.json HTTP ${indexRes.status}`);
         const indexData = await indexRes.json();
 
         const loaded = [];
@@ -322,15 +371,36 @@
           const files = indexData[cat.id] || [];
           const results = await Promise.all(
             files.map(async (filePath) => {
-              const res = await fetch(filePath, { cache: "no-store" });
-              if (!res.ok) return null;
-              const data = await res.json();
-              return {
-                category: cat.id,
-                title: data.title || filePath,
-                image: resolveImagePath(cat.id, data.image),
-                recipe: data.recipe || ""
-              };
+              try {
+                const res = await fetch(filePath, { cache: "no-store" });
+                if (!res.ok) return null;
+                const data = await res.json();
+                if (data.je_jedlo === false) return null;
+
+                const category = data.kategoria || cat.id;
+                const title =
+                  data.nazov_jedla ||
+                  data.title ||
+                  data.name ||
+                  filePath.split("/").pop().replace(/\.json$/i, "");
+
+                const rawImage =
+                  data.obrazok ||
+                  data.image ||
+                  data.img ||
+                  data.photo ||
+                  "";
+
+                return {
+                  category,
+                  title,
+                  image: resolveImagePath(category, rawImage),
+                  recipe: formatRecipeText(data)
+                };
+              } catch (err) {
+                console.warn("Chyba pri recepte:", filePath, err);
+                return null;
+              }
             })
           );
           loaded.push(...results.filter(Boolean));
@@ -338,7 +408,7 @@
 
         allRecipes = loaded;
       } catch (e) {
-        console.error("Chyba pri načítaní receptov:", e);
+        console.error("Chyba pri načítaní index.json:", e);
         allRecipes = [];
       }
 
