@@ -1,0 +1,13 @@
+{
+  "ranajky": [
+    "recipes/ranajky/kasa.json",
+    "recipes/ranajky/omeleta.json"
+  ],
+  "obed": [
+    "recipes/obed/kura.json"
+  ],
+  "vecera": [],
+  "snack": [],
+  "preworkout": [],
+  "postworkout": []
+}
