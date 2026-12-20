@@ -1,0 +1,33 @@
+{
+  "je_jedlo": true,
+  "kategoria": "snack",
+  "obrazok": "snack_jablkovo-makovy-kolac_248.jpg",
+  "nazov_jedla": "Jablkovo-makový koláč bez múky",
+  "cas_pripravy_min": 45,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "2 ks stredne veľké jablká",
+    "100 g mletý mak",
+    "2 ks vajcia",
+    "1 ČL kypriaci prášok",
+    "1 PL med alebo sladidlo podľa chuti"
+  ],
+  "priprava": "Jablká nastrúhame, zmiešame s makom, vajíčkami, medom a kypriacim práškom. Vylyjeme do formy vystlanej papierom na pečenie a pečieme pri 180 °C asi 30 minút.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 9.5,
+    "sacharidy_g": 24.0,
+    "tuky_g": 16.5,
+    "vlaknina_g": 7.0,
+    "kalorie_kcal": 265
+  },
+  "alergeny": [
+    "vajcia"
+  ],
+  "tagy": [
+    "koláč",
+    "mak",
+    "jablko",
+    "bez múky",
+    "dezert"
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "je_jedlo": true,
+  "kategoria": "snack",
+  "obrazok": "snack_makovy-kolac-bez-muky_1.jpg",
+  "nazov_jedla": "Jednoduchý makový koláč bez múky",
+  "cas_pripravy_min": 45,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "1.2 ks väčšie jablká",
+    "60g mletého maku",
+    "2 vajcia",
+    "1.5 PL kokosového cukru",
+    "0.2 ks kypriaceho prášku"
+  ],
+  "priprava": "Jablká nastrúhame a zmiešame so všetkými surovinami. Zmes vylejeme do formy vystlanej papierom na pečenie a pečieme cca 35 minút na 180 °C. Vrch môžeme potrieť roztopenou čokoládou.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 11.5,
+    "sacharidy_g": 32.0,
+    "tuky_g": 18.0,
+    "vlaknina_g": 7.5,
+    "kalorie_kcal": 330
+  },
+  "alergeny": [
+    "vajcia"
+  ],
+  "tagy": [
+    "makovník",
+    "koláč",
+    "bez múky",
+    "zdravý snack"
+  ]
+}

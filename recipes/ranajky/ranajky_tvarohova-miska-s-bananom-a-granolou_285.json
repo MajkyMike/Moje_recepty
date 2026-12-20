@@ -1,0 +1,33 @@
+{
+  "je_jedlo": true,
+  "kategoria": "ranajky",
+  "obrazok": "ranajky_tvarohova-miska-s-bananom-a-granolou_285.jpg",
+  "nazov_jedla": "Tvarohová miska s banánom a granolou",
+  "cas_pripravy_min": 5,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "500 g jemného tvarohu",
+    "2 ks zrelého banánu",
+    "2 PL arašidového masla",
+    "60 g granoly"
+  ],
+  "priprava": "Banány roztlačíme vidličkou a vymiešame s tvarohom a arašidovým maslom. Zmes navrstvíme do misiek a navrch pridáme granolu.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 32.5,
+    "sacharidy_g": 38.0,
+    "tuky_g": 12.0,
+    "vlaknina_g": 5.0,
+    "kalorie_kcal": 385
+  },
+  "alergeny": [
+    "mlieko",
+    "orechy",
+    "arašidy"
+  ],
+  "tagy": [
+    "ranajky",
+    "sladke",
+    "fitness",
+    "rychle"
+  ]
+}

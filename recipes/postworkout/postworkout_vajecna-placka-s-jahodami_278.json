@@ -1,0 +1,35 @@
+{
+  "je_jedlo": true,
+  "kategoria": "postworkout",
+  "obrazok": "postworkout_vajecna-placka-s-jahodami_278.jpg",
+  "nazov_jedla": "Vaječná maková placka s jahodami a škoricou",
+  "cas_pripravy_min": 15,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "6 ks celých vajec",
+    "200 ml vaječných bielkov",
+    "400 g gréckeho jogurtu Milbona",
+    "20 g mletého maku",
+    "10 g ghi masla",
+    "škorica podľa chuti",
+    "jahody podľa chuti"
+  ],
+  "priprava": "Vajcia, bielka, jogurt a mak zmixujeme. Vylejeme na panvicu s rozpusteným ghi maslom a opražíme z oboch strán. Na záver posypeme škoricou a ozdobíme jahodami.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 38.5,
+    "sacharidy_g": 12.0,
+    "tuky_g": 22.0,
+    "vlaknina_g": 3.5,
+    "kalorie_kcal": 395
+  },
+  "alergeny": [
+    "vajcia",
+    "mlieko"
+  ],
+  "tagy": [
+    "postworkout",
+    "fitness",
+    "bezlepkove",
+    "vysokobielkovinove"
+  ]
+}

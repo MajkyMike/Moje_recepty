@@ -1,0 +1,33 @@
+{
+  "je_jedlo": true,
+  "kategoria": "ranajky",
+  "obrazok": "ranajky_vajcova-drobnost-s-avokadom_192.jpg",
+  "nazov_jedla": "Fitness raňajkový tanier s praženicou, šunkou a šalátom",
+  "cas_pripravy_min": 10,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "4 ks vajcia",
+    "100 g sušená šunka alebo prosciutto",
+    "6 ks ryžové alebo kukuričné chlebíky",
+    "1 ks avokádo",
+    "100 g miešaný listový šalát",
+    "2 PL fermentovaná omáčka"
+  ],
+  "priprava": "Vajcia urobíme na panvici ako praženicu. Na tanier servírujeme praženicu, šunku, ryžové chlebíky a vedľa šalát s avokádom a dresingom.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 22.5,
+    "sacharidy_g": 30.0,
+    "tuky_g": 18.0,
+    "vlaknina_g": 6.5,
+    "kalorie_kcal": 380
+  },
+  "alergeny": [
+    "vajcia"
+  ],
+  "tagy": [
+    "fitness",
+    "ranajky",
+    "nizkosacharidove",
+    "rychle"
+  ]
+}

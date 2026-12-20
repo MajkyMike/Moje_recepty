@@ -1,0 +1,35 @@
+{
+  "je_jedlo": true,
+  "kategoria": "snack",
+  "obrazok": "snack_jogurtova-miska-s-ovocim-a-cokoladou_41.jpg",
+  "nazov_jedla": "Grécky jogurt s jablkom, jahodami a arašidovým maslom",
+  "cas_pripravy_min": 10,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "500 g grécky jogurt biely 0% tuku",
+    "240 g červené jablko",
+    "44 g jahody",
+    "26 g arašidové maslo smooth",
+    "20 g čokoláda 85%",
+    "30 g erythritol"
+  ],
+  "priprava": "Jablko nakrájame a orestujeme s erythritolom. Do misky navrstvíme grécky jogurt, pridáme teplé jablká, čerstvé jahody, polejeme arašidovým maslom a posypeme nasekanou čokoládou.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 26.5,
+    "sacharidy_g": 28.0,
+    "tuky_g": 11.5,
+    "vlaknina_g": 5.0,
+    "kalorie_kcal": 315
+  },
+  "alergeny": [
+    "mlieko",
+    "orechy"
+  ],
+  "tagy": [
+    "snack",
+    "fit",
+    "sladke",
+    "jogurt",
+    "ovocie"
+  ]
+}

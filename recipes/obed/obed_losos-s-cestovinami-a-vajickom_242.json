@@ -1,0 +1,34 @@
+{
+  "je_jedlo": true,
+  "kategoria": "obed",
+  "obrazok": "obed_losos-s-cestovinami-a-vajickom_242.jpg",
+  "nazov_jedla": "Losos s ryžovými rezancami, zeleninou a vajíčkom",
+  "cas_pripravy_min": 25,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "300 g lososový filet",
+    "160 g ryžové rezance",
+    "2 ks vajcia",
+    "200 g mrazená zeleninová zmes (mrkva, hrášok)",
+    "1 PL olivový olej",
+    "soľ a čierne korenie pod chuť"
+  ],
+  "priprava": "Uvaríme rezance a vajíčka natvrdo. Na panvici ugrilujeme lososa osoleného a okoreneného na oleji. Zeleninu krátko podusíme. Na tanier servírujeme rezance, zeleninu, lososa a prekrojené vajíčko.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 38.5,
+    "sacharidy_g": 52.0,
+    "tuky_g": 18.2,
+    "vlaknina_g": 4.5,
+    "kalorie_kcal": 530
+  },
+  "alergeny": [
+    "ryby",
+    "vajcia"
+  ],
+  "tagy": [
+    "losos",
+    "obed",
+    "zdrave",
+    "fitness"
+  ]
+}

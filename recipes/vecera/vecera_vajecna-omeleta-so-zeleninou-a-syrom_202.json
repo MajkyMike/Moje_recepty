@@ -1,0 +1,37 @@
+{
+  "je_jedlo": true,
+  "kategoria": "vecera",
+  "obrazok": "vecera_vajecna-omeleta-so-zeleninou-a-syrom_202.jpg",
+  "nazov_jedla": "Vajcová omeleta so šunkou, syrom a čerstvým šalátom",
+  "cas_pripravy_min": 15,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "4 ks vajcia",
+    "80 g šunka",
+    "60 g tvrdý syr",
+    "1 PL maslo",
+    "200 g paradajky",
+    "100 g paprika",
+    "50 g reďkovka",
+    "štipka soli a mletého čierneho korenia"
+  ],
+  "priprava": "Vajcia rozšľaháme, ochutíme a vylejeme na panvicu s rozpusteným maslom. Pridáme šunku a opečieme omeletu. Podávame s nakrájanou zeleninou a plátkom syra.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 24.5,
+    "sacharidy_g": 6.8,
+    "tuky_g": 18.2,
+    "vlaknina_g": 3.1,
+    "kalorie_kcal": 285
+  },
+  "alergeny": [
+    "vajcia",
+    "mlieko"
+  ],
+  "tagy": [
+    "omeleta",
+    "vecera",
+    "rychle",
+    "fitness",
+    "nizkosacharidove"
+  ]
+}

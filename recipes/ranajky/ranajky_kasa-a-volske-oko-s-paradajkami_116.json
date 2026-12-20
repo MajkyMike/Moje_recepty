@@ -1,0 +1,40 @@
+{
+  "je_jedlo": true,
+  "kategoria": "ranajky",
+  "obrazok": "ranajky_kasa-a-volske-oko-s-paradajkami_116.jpg",
+  "nazov_jedla": "Ryžová kaša s čučoriedkami a miešané vajíčka s tvarohom",
+  "cas_pripravy_min": 15,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "120 g ryžovej kaše",
+    "60 g proteínu",
+    "2 ČL oleja z treščej pečene",
+    "100 g čučoriedok",
+    "20 g kakaa",
+    "250 g jemného tvarohu",
+    "4 ks vajec",
+    "20 g ghee masla",
+    "štipka soli",
+    "2 ks paradajok"
+  ],
+  "priprava": "Ryžovú kašu uvaríme, primiešame proteín, olej, kakao a čučoriedky. Na panvici rozpustíme ghee, orestujeme rozšľahané vajcia s tvarohom a soľou. Podávame spolu s nakrájanými paradajkami.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 35.5,
+    "sacharidy_g": 62.0,
+    "tuky_g": 18.5,
+    "vlaknina_g": 6.0,
+    "kalorie_kcal": 555
+  },
+  "alergeny": [
+    "mlieko",
+    "vajcia",
+    "ryby"
+  ],
+  "tagy": [
+    "ranajky",
+    "kaša",
+    "vajíčka",
+    "vysokobielkovinové",
+    "zdravé"
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "je_jedlo": true,
+  "kategoria": "obed",
+  "obrazok": "obed_poke-bowl-s-kuracim-masom_143.jpg",
+  "nazov_jedla": "Fitness poke bowl s kuracím mäsom, avokádom a ovocím",
+  "cas_pripravy_min": 20,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "300 g kuracie prsia",
+    "2 ks avokádo",
+    "100 g mrkva",
+    "100 g červená repa",
+    "150 g mango alebo iné ovocie",
+    "50 g edamame",
+    "100 g šalát",
+    "2 PL sójová omáčka"
+  ],
+  "priprava": "Kuracie mäso nakrájame a orestujeme so sójovou omáčkou. Zeleninu a ovocie nakrájame. Do misiek navrstvíme šalát, zeleninu, ovocie, avokádo a navrch pridáme teplé kuracie mäso.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 38.5,
+    "sacharidy_g": 42.0,
+    "tuky_g": 22.0,
+    "vlaknina_g": 10.5,
+    "kalorie_kcal": 490
+  },
+  "alergeny": [
+    "sója"
+  ],
+  "tagy": [
+    "obed",
+    "poke",
+    "fitness",
+    "kuracie",
+    "zdrave"
+  ]
+}

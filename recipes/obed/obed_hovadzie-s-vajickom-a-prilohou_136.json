@@ -1,0 +1,33 @@
+{
+  "je_jedlo": true,
+  "kategoria": "obed",
+  "obrazok": "obed_hovadzie-s-vajickom-a-prilohou_136.jpg",
+  "nazov_jedla": "Vajcova omleta s hovadzim masom, kyslou kapustou, cviklou a susenymi paradajkami",
+  "cas_pripravy_min": 25,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "4 ks vajcia",
+    "200 g hovadzie zadne mlete",
+    "150 g kysla kapusta",
+    "150 g varena cvikla",
+    "30 g susene paradajky",
+    "1 PL olej"
+  ],
+  "priprava": "Upečte hovädzie mäso na panvici. Vajcia rozšľahajte a urobte omeletu. Na tanier servírujte omeletu, mäso, kyslú kapustu, nakrájanú cviklu a sušené paradajky.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 35.5,
+    "sacharidy_g": 18.2,
+    "tuky_g": 22.0,
+    "vlaknina_g": 6.5,
+    "kalorie_kcal": 410
+  },
+  "alergeny": [
+    "vajcia"
+  ],
+  "tagy": [
+    "obed",
+    "bezlepku",
+    "vysokyobsahbielkovin",
+    "fitness"
+  ]
+}

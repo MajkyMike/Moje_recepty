@@ -1,0 +1,34 @@
+{
+  "je_jedlo": true,
+  "kategoria": "ranajky",
+  "obrazok": "ranajky_vajecna-omeleta-s-paradajkami_120.jpg",
+  "nazov_jedla": "Cibuľovo-zeleninová omeleta s cherry paradajkami",
+  "cas_pripravy_min": 15,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "4 ks vajcia",
+    "1 ks cibuľa",
+    "1 ks jarná cibuľka",
+    "100 g cherry paradajky",
+    "1 PL maslo alebo olej",
+    "štipka soli",
+    "štipka mletého čierneho korenia"
+  ],
+  "priprava": "Cibuľu a jarnú cibuľku orestujeme na panvici. Zvlášť rozšľaháme vajcia so soľou a korením, prilejeme k cibuľke a opečieme dozlatista. Podávame s čerstvými cherry paradajkami.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 12.5,
+    "sacharidy_g": 6.2,
+    "tuky_g": 11.8,
+    "vlaknina_g": 2.1,
+    "kalorie_kcal": 175
+  },
+  "alergeny": [
+    "vajcia"
+  ],
+  "tagy": [
+    "ranajky",
+    "omeleta",
+    "bezlepkové",
+    "rýchle"
+  ]
+}

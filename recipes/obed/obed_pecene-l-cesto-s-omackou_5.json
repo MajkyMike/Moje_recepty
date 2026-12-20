@@ -1,0 +1,32 @@
+{
+  "je_jedlo": true,
+  "kategoria": "obed",
+  "obrazok": "obed_pecene-l-cesto-s-omackou_5.jpg",
+  "nazov_jedla": "Zapekaný lístkový balíček so syrom",
+  "cas_pripravy_min": 25,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "1 ks lístkové cesto",
+    "150 g strúhaný syr",
+    "1 ks vajce na potretie",
+    "100 g paradajková omáčka"
+  ],
+  "priprava": "Lístkové cesto rozvaľkáme, nakrájame na štvorce, naplníme syrom, zabalíme do tvaru obálky a potrieme vajíčkom. Pečieme pri 200 °C asi 20 minút dozlatista. Podávame s omáčkou.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 18.5,
+    "sacharidy_g": 35.0,
+    "tuky_g": 28.0,
+    "vlaknina_g": 2.0,
+    "kalorie_kcal": 460
+  },
+  "alergeny": [
+    "lepok",
+    "mlieko",
+    "vajcia"
+  ],
+  "tagy": [
+    "obed",
+    "pečivo",
+    "syr"
+  ]
+}

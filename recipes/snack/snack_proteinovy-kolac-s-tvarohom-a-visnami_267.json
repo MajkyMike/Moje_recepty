@@ -1,0 +1,37 @@
+{
+  "je_jedlo": true,
+  "kategoria": "snack",
+  "obrazok": "snack_proteinovy-kolac-s-tvarohom-a-visnami_267.jpg",
+  "nazov_jedla": "Proteínová fitness placka s tvarohom a višňami",
+  "cas_pripravy_min": 15,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "1 ks vajce",
+    "200 ml vaječné bielka",
+    "35 g proteín iso prime",
+    "50 ml kefír",
+    "250 g tvaroh",
+    "100 g jogurt milbona",
+    "1 ČL škorica",
+    "100 g višne"
+  ],
+  "priprava": "Zmiešajte vajce, bielka, proteín a kefír, upečte placku. Zmiešajte tvaroh, jogurt a škoricu. Natrite na placku, ozdobte višňami a posypte škoricou.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 35.5,
+    "sacharidy_g": 12.0,
+    "tuky_g": 4.5,
+    "vlaknina_g": 2.0,
+    "kalorie_kcal": 230
+  },
+  "alergeny": [
+    "mlieko",
+    "vajcia"
+  ],
+  "tagy": [
+    "fitness",
+    "protein",
+    "dezert",
+    "snack",
+    "zdrave"
+  ]
+}

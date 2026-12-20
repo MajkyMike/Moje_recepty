@@ -1,0 +1,33 @@
+{
+  "je_jedlo": true,
+  "kategoria": "vecera",
+  "obrazok": "vecera_masove-gulisky-so-zemiakmi-hraskom-a-mrkvou_57.jpg",
+  "nazov_jedla": "Mäsové guličky so zemiakmi, mrkvou, hráškom a šalátom",
+  "cas_pripravy_min": 35,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "400 g mleté mäso",
+    "4 ks stredné zemiaky",
+    "200 g mrazený hrášok",
+    "2 ks mrkva",
+    "150 g šalát",
+    "2 PL olej",
+    "soľ a korenie podľa chuti"
+  ],
+  "priprava": "Z mletého mäsa tvarujeme guličky a opražíme ich. Zemiaky uvaríme v slanej vode. Mrkvu a hrášok podusíme. Podávame s čerstvým šalátom a omáčkou.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 32.5,
+    "sacharidy_g": 48.0,
+    "tuky_g": 18.2,
+    "vlaknina_g": 7.5,
+    "kalorie_kcal": 490
+  },
+  "alergeny": [
+    "lepok"
+  ],
+  "tagy": [
+    "večera",
+    "hlavné jedlo",
+    "mäso"
+  ]
+}

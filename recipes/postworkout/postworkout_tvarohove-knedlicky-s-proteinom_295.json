@@ -1,0 +1,34 @@
+{
+  "je_jedlo": true,
+  "kategoria": "postworkout",
+  "obrazok": "postworkout_tvarohove-knedlicky-s-proteinom_295.jpg",
+  "nazov_jedla": "Tvarohové knedlíčky z 3 ingrediencií zaliate proteinom",
+  "cas_pripravy_min": 20,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "500g jemny tvaroh",
+    "200g hladka muka",
+    "2ks vajcia",
+    "60g proteinovy prask",
+    "400ml voda alebo mlieko"
+  ],
+  "priprava": "Z tvarohu, muky a vajec vypracujeme cesto, vytvarujeme knedlicky a uvarime vo vriacej vode, kym nevyplavu nahor. Protein rozmiešame vo vode a zalejeme nim hotove knedlicky v tanieri.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 42.5,
+    "sacharidy_g": 58.0,
+    "tuky_g": 9.5,
+    "vlaknina_g": 3.0,
+    "kalorie_kcal": 490
+  },
+  "alergeny": [
+    "lepok",
+    "mlieko",
+    "vajcia"
+  ],
+  "tagy": [
+    "tvaroh",
+    "protein",
+    "sladke",
+    "fit"
+  ]
+}

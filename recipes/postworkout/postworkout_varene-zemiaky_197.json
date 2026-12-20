@@ -1,0 +1,33 @@
+{
+  "je_jedlo": true,
+  "kategoria": "postworkout",
+  "obrazok": "postworkout_varene-zemiaky_197.jpg",
+  "nazov_jedla": "Refeed day zemiaky a ryža",
+  "cas_pripravy_min": 30,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "400g zemiaky",
+    "100g ryža",
+    "20g med",
+    "1 ks banán",
+    "50g jahody",
+    "50g maliny",
+    "50g mango"
+  ],
+  "priprava": "Zemiaky uvaríme v šupke domäkka. Ryžu uvaríme vo vode. Ovocie očistíme a nakrájame. Všetko podávame s medom ako súčasť refeed dňa.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 6.5,
+    "sacharidy_g": 85.0,
+    "tuky_g": 1.0,
+    "vlaknina_g": 6.0,
+    "kalorie_kcal": 375
+  },
+  "alergeny": [],
+  "tagy": [
+    "refeed",
+    "sacharidy",
+    "postworkout",
+    "zemiaky",
+    "ryza"
+  ]
+}

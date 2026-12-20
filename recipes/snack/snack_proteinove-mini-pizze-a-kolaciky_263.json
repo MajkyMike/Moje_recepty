@@ -1,0 +1,34 @@
+{
+  "je_jedlo": true,
+  "kategoria": "snack",
+  "obrazok": "snack_proteinove-mini-pizze-a-kolaciky_263.jpg",
+  "nazov_jedla": "Mini pizze a sladké koláčiky z cottage cesta",
+  "cas_pripravy_min": 25,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "200 g cottage syra",
+    "60 g jemného tvarohu",
+    "40 g proteínového prášku",
+    "60 g šunky",
+    "50 g strúhaného syra",
+    "40 g džemu bez cukru"
+  ],
+  "priprava": "Zmiešajte cottage syr, tvaroh a proteín na cesto. Vytvarujte malé placky na plechu. Časť ozdobte pretlakom, šunkou a syrom (slanú verziu), časť džemom (sladkú verziu). Pečte pri 180 °C dozlatista asi 20 minút.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 32.5,
+    "sacharidy_g": 12.0,
+    "tuky_g": 8.5,
+    "vlaknina_g": 2.0,
+    "kalorie_kcal": 255
+  },
+  "alergeny": [
+    "mlieko"
+  ],
+  "tagy": [
+    "fitness",
+    "snack",
+    "pizza",
+    "zdrave",
+    "proteinove"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "je_jedlo": true,
+  "kategoria": "postworkout",
+  "obrazok": "postworkout_nakup-s-kuracim-masom-a-vajciami_151.jpg",
+  "nazov_jedla": "Kurací plátok s varenými zemiakmi a brokolicou",
+  "cas_pripravy_min": 30,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "300 g kuracie prsia",
+    "400 g zemiaky",
+    "200 g brokolica",
+    "1 PL olivový olej",
+    "soľ a čierne korenie"
+  ],
+  "priprava": "Zemiaky ošúpeme a uvaríme domäkka. Kuracie prsia naklepeme, osolíme, okoreníme a opečieme na oleji z oboch strán. Brokolicu uvaríme v pare. Podávame spolu na tanieri.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 38.5,
+    "sacharidy_g": 42.0,
+    "tuky_g": 6.5,
+    "vlaknina_g": 5.0,
+    "kalorie_kcal": 380
+  },
+  "alergeny": [],
+  "tagy": [
+    "kuracie",
+    "fitness",
+    "obed",
+    "bezlepkové"
+  ]
+}

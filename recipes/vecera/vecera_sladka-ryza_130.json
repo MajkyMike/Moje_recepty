@@ -1,0 +1,33 @@
+{
+  "je_jedlo": true,
+  "kategoria": "vecera",
+  "obrazok": "vecera_sladka-ryza_130.jpg",
+  "nazov_jedla": "Sladká ryžová kaša",
+  "cas_pripravy_min": 20,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "120 g guľatej ryže",
+    "400 ml mlieka",
+    "200 ml vody",
+    "2 PL medu",
+    "1 ČL škorice",
+    "20 g masla"
+  ],
+  "priprava": "Ryžu prepláchneme a uvaríme v mlieku s vodou domäkka. Primiešame maslo, med a škoricu. Dobre premiešame a podávame teplé.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 7.5,
+    "sacharidy_g": 55.0,
+    "tuky_g": 8.0,
+    "vlaknina_g": 2.0,
+    "kalorie_kcal": 320
+  },
+  "alergeny": [
+    "mlieko"
+  ],
+  "tagy": [
+    "sladké",
+    "večera",
+    "ryža",
+    "rýchle"
+  ]
+}

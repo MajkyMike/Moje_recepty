@@ -1,0 +1,31 @@
+{
+  "je_jedlo": true,
+  "kategoria": "obed",
+  "obrazok": "obed_kuracie-prsia-s-ryzou-a-zeleninou_53.jpg",
+  "nazov_jedla": "Kurací plátok s ryžou a zeleninovou zmesou",
+  "cas_pripravy_min": 30,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "300 g kuracie prsia",
+    "160 g ryža",
+    "200 g zeleninová zmes (mrkva, fazuľka, kukurica, hrášok)",
+    "2 PL olej",
+    "soľ a korenie podľa chuti"
+  ],
+  "priprava": "Ryžu uvaríme domäkka. Kuracie prsia ochutíme a opečieme na oleji z oboch strán. Zeleninu krátko podusíme na panvici. Všetko rozdelíme do krabičiek ako vyvážený obed.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 35.5,
+    "sacharidy_g": 55.0,
+    "tuky_g": 8.0,
+    "vlaknina_g": 5.0,
+    "kalorie_kcal": 435
+  },
+  "alergeny": [],
+  "tagy": [
+    "fitness",
+    "obed",
+    "krabičková dieta",
+    "kuracie mäso",
+    "zdravé"
+  ]
+}

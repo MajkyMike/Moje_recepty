@@ -1,0 +1,37 @@
+{
+  "je_jedlo": true,
+  "kategoria": "snack",
+  "obrazok": "snack_kakaova-placka-s-makom_289.jpg",
+  "nazov_jedla": "Makovo-kakaová fitness placka",
+  "cas_pripravy_min": 10,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "2 ks vajíčka",
+    "350 ml vaječné bielky",
+    "10 g mletý mak",
+    "5 g plnotučné kakao",
+    "5 ml panenský olivový olej",
+    "1 ČL cejlónska škorica",
+    "štipka sóda bikarbóna",
+    "pár kvapiek zero drops",
+    "5 g ghí maslo"
+  ],
+  "priprava": "Všetky suroviny zmiešame v miske na hladké cesto. Na panvici rozpustíme ghí maslo a zmes opečieme z oboch strán dozlatista. Podávame posypané škoricou.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 31.5,
+    "sacharidy_g": 2.5,
+    "tuky_g": 10.2,
+    "vlaknina_g": 1.5,
+    "kalorie_kcal": 230
+  },
+  "alergeny": [
+    "vajcia"
+  ],
+  "tagy": [
+    "fitness",
+    "nízkosacharidové",
+    "vysokobielkovinové",
+    "bezlepek",
+    "snack"
+  ]
+}

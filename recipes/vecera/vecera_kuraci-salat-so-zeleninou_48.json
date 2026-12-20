@@ -1,0 +1,36 @@
+{
+  "je_jedlo": true,
+  "kategoria": "vecera",
+  "obrazok": "vecera_kuraci-salat-so-zeleninou_48.jpg",
+  "nazov_jedla": "Kurací poke bowl s červenou repou a jogurtovým dresingom",
+  "cas_pripravy_min": 25,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "300 g kuracie prsia",
+    "150 g ryža",
+    "1 ks avokádo",
+    "200 g uvarená červená repa",
+    "50 g morská riasa wakame",
+    "4 PL biely jogurt",
+    "1 ČL sezamové semienka",
+    "štipka sol a mleté čierne korenie"
+  ],
+  "priprava": "Ryžu uvaríme domäkka. Kuracie prsia nakrájame, osolíme, okoreníme a opečieme. Do misiek navrstvíme ryžu, kuracie mäso, nakrájanú repu, avokádo a wakame. Polejeme jogurtom a posypeme sezamom.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 38.5,
+    "sacharidy_g": 52.0,
+    "tuky_g": 14.2,
+    "vlaknina_g": 6.8,
+    "kalorie_kcal": 490
+  },
+  "alergeny": [
+    "sezam",
+    "mlieko"
+  ],
+  "tagy": [
+    "vecera",
+    "poke bowl",
+    "kuracie mäso",
+    "zdrave jedlo"
+  ]
+}

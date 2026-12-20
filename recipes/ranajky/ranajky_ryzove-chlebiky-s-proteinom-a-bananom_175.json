@@ -1,0 +1,31 @@
+{
+  "je_jedlo": true,
+  "kategoria": "ranajky",
+  "obrazok": "ranajky_ryzove-chlebiky-s-proteinom-a-bananom_175.jpg",
+  "nazov_jedla": "Rýchla ryžová kaša z chlebíkov s banánom a proteínom",
+  "cas_pripravy_min": 5,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "8 ks ryžové chlebíky",
+    "2 ks banán",
+    "60 g proteínový prášok",
+    "400 ml mlieko"
+  ],
+  "priprava": "Ryžové chlebíky rozlámte do misky, pridajte nakrájaný banán a proteín. Všetko zalejte mliekom, premiešajte a nechajte chvíľu odstáť, kým chlebíky zmäknú.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 25.5,
+    "sacharidy_g": 52.0,
+    "tuky_g": 4.5,
+    "vlaknina_g": 3.8,
+    "kalorie_kcal": 348
+  },
+  "alergeny": [
+    "mlieko"
+  ],
+  "tagy": [
+    "ranajky",
+    "rychle",
+    "bezlepkove",
+    "proteine"
+  ]
+}

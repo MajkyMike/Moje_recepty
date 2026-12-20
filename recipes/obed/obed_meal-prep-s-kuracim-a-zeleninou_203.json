@@ -1,0 +1,33 @@
+{
+  "je_jedlo": true,
+  "kategoria": "obed",
+  "obrazok": "obed_meal-prep-s-kuracim-a-zeleninou_203.jpg",
+  "nazov_jedla": "Pečená brokolica s tofu a zeleninovou zmesou s cícerom",
+  "cas_pripravy_min": 35,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "300 g brokolice",
+    "200 g tofu",
+    "150 g cíceru",
+    "1 ks červenej papriky",
+    "2 PL olivového oleja",
+    "štipka soli a korenia"
+  ],
+  "priprava": "Tofu a brokolicu nakrájame, pridáme cícer a papriku. Pokvapkáme olejom, ochutíme a pečieme pri 200 °C asi 25 minút dozlatista.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 22.5,
+    "sacharidy_g": 30.0,
+    "tuky_g": 12.0,
+    "vlaknina_g": 8.5,
+    "kalorie_kcal": 310
+  },
+  "alergeny": [
+    "sója"
+  ],
+  "tagy": [
+    "vegan",
+    "obed",
+    "bezlepkové",
+    "fitness"
+  ]
+}

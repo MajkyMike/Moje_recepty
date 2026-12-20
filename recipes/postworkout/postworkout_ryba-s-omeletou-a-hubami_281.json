@@ -1,0 +1,41 @@
+{
+  "je_jedlo": true,
+  "kategoria": "postworkout",
+  "obrazok": "postworkout_ryba-s-omeletou-a-hubami_281.jpg",
+  "nazov_jedla": "Pangasius so šampiňónmi, vaječnou omeletou a sušenými paradajkami",
+  "cas_pripravy_min": 25,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "4 ks vajce",
+    "400 g tekuté bielka",
+    "500 g pangasius",
+    "200 g šampiňóny",
+    "60 g sušené paradajky",
+    "2 PL ghi maslo",
+    "2 PL sójová omáčka",
+    "1 ČL bazalka",
+    "1 ČL granulovaná cibuľka",
+    "štipka čierne korenie",
+    "štipka soľ"
+  ],
+  "priprava": "Pangasiusa upečieme na panvici s ghi, soľou, korením a sójovou omáčkou. Orestujeme šampiňóny s bazalkou a cibuľkou. Z vajec a bielkov urobíme omeletu. Podávame so sušenými paradajkami.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 65.0,
+    "sacharidy_g": 15.0,
+    "tuky_g": 18.0,
+    "vlaknina_g": 3.0,
+    "kalorie_kcal": 490
+  },
+  "alergeny": [
+    "vajcia",
+    "ryby",
+    "sója",
+    "mlieko"
+  ],
+  "tagy": [
+    "vysokobielkovinove",
+    "bezlepok",
+    "afterworkoutmeal",
+    "rychlyobed"
+  ]
+}

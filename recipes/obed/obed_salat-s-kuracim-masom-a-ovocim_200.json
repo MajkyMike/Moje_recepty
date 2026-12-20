@@ -1,0 +1,37 @@
+{
+  "je_jedlo": true,
+  "kategoria": "obed",
+  "obrazok": "obed_salat-s-kuracim-masom-a-ovocim_200.jpg",
+  "nazov_jedla": "Vyvážený obedový šalát s kuracím mäsom, melónom a čučoriedkami",
+  "cas_pripravy_min": 20,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "300 g kuracie prsia",
+    "200 g ľadový šalát",
+    "150 g cherry paradajky",
+    "1 ks avokádo",
+    "100 g varená repa",
+    "400 g čerstvý melón",
+    "200 g čerstvé čučoriedky",
+    "2 PL olivový olej",
+    "1 ČL sezamové semienka"
+  ],
+  "priprava": "Kuracie prsia opečte a nakrájajte. Zmiešajte s ľadovým šalátom, paradajkami, avokádom a repou, posypte sezamom. Doplňte dresingom a podávajte s nakrájaným melónom a čučoriedkami.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 35.5,
+    "sacharidy_g": 48.0,
+    "tuky_g": 18.2,
+    "vlaknina_g": 9.5,
+    "kalorie_kcal": 510
+  },
+  "alergeny": [
+    "sezam"
+  ],
+  "tagy": [
+    "obed",
+    "šalát",
+    "kuracie mäso",
+    "zdravé",
+    "fit"
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "je_jedlo": true,
+  "kategoria": "ranajky",
+  "obrazok": "ranajky_ovsena-kasa-s-proteinom-a-cokoladou_309.jpg",
+  "nazov_jedla": "Proteínová ovocná kaša s horkou čokoládou a semiačkami",
+  "cas_pripravy_min": 5,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "120 g ovsených vločiek",
+    "2 ks jablko",
+    "40 g proteínového prášku",
+    "400 ml kyslého mlieka alebo acidka",
+    "20 g 100% horkej čokolády",
+    "20 g tekvicových semienok"
+  ],
+  "priprava": "Ovsené vločky zalejte kyslým mliekom, pridajte proteín a premiešajte. Ozdobte nakrájaným jablkom, nasekanou 100% horkou čokoládou a tekvicovými semienkami.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 25.5,
+    "sacharidy_g": 55.0,
+    "tuky_g": 12.0,
+    "vlaknina_g": 8.5,
+    "kalorie_kcal": 430
+  },
+  "alergeny": [
+    "lepok",
+    "mlieko"
+  ],
+  "tagy": [
+    "ranajky",
+    "zdrave",
+    "fitness",
+    "ovsena_kasa",
+    "protein"
+  ]
+}

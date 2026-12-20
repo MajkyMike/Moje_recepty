@@ -1,0 +1,33 @@
+{
+  "je_jedlo": true,
+  "kategoria": "ranajky",
+  "obrazok": "ranajky_vajcia-a-toast_272.jpg",
+  "nazov_jedla": "Vajcia uvarené natvrdo s celozrnným toastom",
+  "cas_pripravy_min": 10,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "8 ks vajcia",
+    "4 plátky celozrnný toastový chlieb",
+    "štipka soli",
+    "štipka mletého čierneho korenia"
+  ],
+  "priprava": "Vajcia uvaríme natvrdo vo vriacej vode približne 9 až 10 minút, potom ich schladíme v studenej vode a ošúpeme. Celozrnné toastové chleby opečieme v toastovači alebo na suchej panvici. Podávame spolu uvarené vajcia a toas",
+  "makra_1_porcia": {
+    "bielkoviny_g": 32.5,
+    "sacharidy_g": 26.0,
+    "tuky_g": 18.0,
+    "vlaknina_g": 4.5,
+    "kalorie_kcal": 415
+  },
+  "alergeny": [
+    "vajcia",
+    "lepok"
+  ],
+  "tagy": [
+    "ranajky",
+    "vajcia",
+    "toast",
+    "vysoky obsah bielkovin",
+    "rychle jedlo"
+  ]
+}

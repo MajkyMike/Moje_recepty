@@ -1,0 +1,32 @@
+{
+  "je_jedlo": true,
+  "kategoria": "vecera",
+  "obrazok": "vecera_domaca-guacamole_302.jpg",
+  "nazov_jedla": "Domáce guacamole s paradajkami a cibuľou",
+  "cas_pripravy_min": 10,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "2 ks zrelé avokádo",
+    "1 ks červená cibuľa",
+    "6 ks cherry paradajky",
+    "1 PL limetková šťava",
+    "štipka soli",
+    "štipka mleté čierne korenie"
+  ],
+  "priprava": "Avokádo roztlačte vidličkou v miske. Pridajte nadrobno nakrájanú červenú cibuľu a paradajky. Pokvapkajte limetkovou šťavou, osoľte, okoreňte a dobre premiešajte.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 3.5,
+    "sacharidy_g": 12.0,
+    "tuky_g": 15.0,
+    "vlaknina_g": 6.5,
+    "kalorie_kcal": 190
+  },
+  "alergeny": [],
+  "tagy": [
+    "guacamole",
+    "avokado",
+    "vegan",
+    "vecera",
+    "studena kuchyna"
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "je_jedlo": true,
+  "kategoria": "obed",
+  "obrazok": "obed_domace-burgre_24.jpg",
+  "nazov_jedla": "Domáce hovädzie burgre v cisárskych žemliach",
+  "cas_pripravy_min": 25,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "300 g mleté hovädzie mäso",
+    "2 ks celozrnné žemle",
+    "60 g syr cheddar",
+    "50 g šalát",
+    "2 PL omáčka",
+    "1 ČL olej"
+  ],
+  "priprava": "Mäso formujte do dvoch plátkov a opražte na panvici. Na záver dajte na mäso roztopiť syr. Žemle opečieme, potrieme omáčkou, pridáme šalát, pripravené mäso so syrom a podávame.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 32.5,
+    "sacharidy_g": 42.0,
+    "tuky_g": 22.0,
+    "vlaknina_g": 4.5,
+    "kalorie_kcal": 510
+  },
+  "alergeny": [
+    "lepok",
+    "mlieko",
+    "sezam"
+  ],
+  "tagy": [
+    "burger",
+    "obed",
+    "hovädzie",
+    "rýchle"
+  ]
+}

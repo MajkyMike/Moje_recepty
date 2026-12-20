@@ -1,0 +1,35 @@
+{
+  "je_jedlo": true,
+  "kategoria": "ranajky",
+  "obrazok": "ranajky_jogurtova-miska-s-granolou_76.jpg",
+  "nazov_jedla": "Jogurtová miska s domácou granolou a jahodami",
+  "cas_pripravy_min": 10,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "400 g grécky jogurt",
+    "20 g kolagén",
+    "120 g ovsené vločky",
+    "2 ks banán",
+    "1 ČL škorica",
+    "2 PL erythritol",
+    "200 g čerstvé jahody"
+  ],
+  "priprava": "Ovsené vločky opražte s erythritolom, škoricou a trochou vody na panvici, kým vznikne granola. Do misiek dajte grécky jogurt zmiešaný s kolagénom, navrch pridajte granolu, nakrájaný banán a jahody.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 22.5,
+    "sacharidy_g": 52.0,
+    "tuky_g": 8.0,
+    "vlaknina_g": 7.5,
+    "kalorie_kcal": 365
+  },
+  "alergeny": [
+    "mlieko",
+    "lepok"
+  ],
+  "tagy": [
+    "ranajky",
+    "fitness",
+    "sladke",
+    "rychle"
+  ]
+}

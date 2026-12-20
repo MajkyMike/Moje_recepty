@@ -1,0 +1,31 @@
+{
+  "je_jedlo": true,
+  "kategoria": "obed",
+  "obrazok": "obed_hovadzie-maso-so-zemiakmi-a-zeleninou_104.jpg",
+  "nazov_jedla": "Hovädzie mäso s domácimi hranolkami a zeleninou",
+  "cas_pripravy_min": 45,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "300 g hovädzieho mäsa",
+    "400 g zemiakov",
+    "200 g fazuľky alebo brokolice",
+    "2 PL oleja",
+    "soľ a korenie podľa chuti"
+  ],
+  "priprava": "Zemiaky nakrájame na hranolky a upečieme v rúre s olejom. Hovädzie mäso udusíme na panvici do mäkka a dochutíme. Zeleninu uvaríme v pare. Všetko rozdelíme do krabičiek.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 32.5,
+    "sacharidy_g": 48.0,
+    "tuky_g": 14.2,
+    "vlaknina_g": 6.5,
+    "kalorie_kcal": 445
+  },
+  "alergeny": [],
+  "tagy": [
+    "obed",
+    "hovädzie",
+    "hranolky",
+    "mealprep",
+    "fitness"
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "je_jedlo": true,
+  "kategoria": "postworkout",
+  "obrazok": "postworkout_ryzove-kolienka-s-vajickami-a-proteinom_102.jpg",
+  "nazov_jedla": "Vajcové ryžové kolienka s proteínovým nápojom",
+  "cas_pripravy_min": 20,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "150g ryžové kolienka",
+    "6 vajec",
+    "sol",
+    "150ml kefír",
+    "150ml mlieko",
+    "3g cejónska škorica",
+    "30g proteín"
+  ],
+  "priprava": "Uvaríme ryžové kolienka v osolenej vode. Na panvici urobíme praženicu z vajec a primiešame uvarené cestoviny. Z mlieka, kefíru, proteínu a škorice pripravíme nápoj podávaný vedľa.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 38.5,
+    "sacharidy_g": 62.0,
+    "tuky_g": 15.0,
+    "vlaknina_g": 3.0,
+    "kalorie_kcal": 550
+  },
+  "alergeny": [
+    "lepok",
+    "mlieko",
+    "vajcia"
+  ],
+  "tagy": [
+    "postworkout",
+    "vysokobielkovinove",
+    "cestoviny"
+  ]
+}

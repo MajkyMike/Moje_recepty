@@ -1,0 +1,35 @@
+{
+  "je_jedlo": true,
+  "kategoria": "ranajky",
+  "obrazok": "ranajky_ovsena-kasa-s-ovocim-a-arasidovym-maslom_227.jpg",
+  "nazov_jedla": "Teplá ovsená kaša s banánom, kivi a arašidovým maslom",
+  "cas_pripravy_min": 10,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "100 g ovsených vločiek",
+    "400 ml mlieka",
+    "1 ks banán",
+    "2 ks kivi",
+    "2 PL arašidového masla",
+    "štipka škorice"
+  ],
+  "priprava": "Ovsené vločky zalejeme mliekom a uvaríme na miernom ohni domäkka. Hotovú kašu preložíme do misiek, ozdobíme kolieskami banánu, kivi, pridáme arašidové maslo a posypeme škoricou.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 12.5,
+    "sacharidy_g": 52.0,
+    "tuky_g": 10.5,
+    "vlaknina_g": 7.0,
+    "kalorie_kcal": 355
+  },
+  "alergeny": [
+    "lepok",
+    "mlieko",
+    "orechy"
+  ],
+  "tagy": [
+    "ranajky",
+    "zdrave",
+    "ovsenakasa",
+    "vegetarianske"
+  ]
+}

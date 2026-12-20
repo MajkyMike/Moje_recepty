@@ -1,0 +1,38 @@
+{
+  "je_jedlo": true,
+  "kategoria": "obed",
+  "obrazok": "obed_zemiaky-s-omackou-a-saladom_269.jpg",
+  "nazov_jedla": "Zemiakové gnocchi v krémovej omáčke so syrom a šalátom",
+  "cas_pripravy_min": 25,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "500g zemiakové gnocchi",
+    "200ml smotana na varenie",
+    "100g strúhaný syr",
+    "50g zelené fazuľky",
+    "1ks cibuľa",
+    "2PL olej",
+    "150g šalátová zmes",
+    "10ks cherry tomaty",
+    "soľ a korenie podľa chuti"
+  ],
+  "priprava": "Gnocchi uvaríme. Na oleji orestujeme cibuľu a fazuľky, pridáme smotanu a gnocchi, prehrejeme. Posypeme syrom. Podávame so šalátom a cherry tomatmi.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 18.5,
+    "sacharidy_g": 62.0,
+    "tuky_g": 22.0,
+    "vlaknina_g": 5.5,
+    "kalorie_kcal": 530
+  },
+  "alergeny": [
+    "lepok",
+    "mlieko"
+  ],
+  "tagy": [
+    "obed",
+    "gnocchi",
+    "syr",
+    "krémové",
+    "rýchle"
+  ]
+}

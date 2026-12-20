@@ -1,0 +1,35 @@
+{
+  "je_jedlo": true,
+  "kategoria": "vecera",
+  "obrazok": "vecera_chlieb-s-tvarohovym-syrom-a-zeleninou_66.jpg",
+  "nazov_jedla": "Fitness chlebíky so syrokrémom, tvarohom, vajíčkom a čerstvou zeleninou",
+  "cas_pripravy_min": 10,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "100 g vajcia na tvrdo",
+    "100 g uhorka šalátová",
+    "100 g paprika biela",
+    "60 g syrokrém klasik",
+    "120 g Fit Deň Chlieb s naklíčeným ražným zrnom Penam",
+    "80 g cottage cheese biely Rajo"
+  ],
+  "priprava": "Uvarte vajcia na tvrdo. Chleby potrite syrokrémom a cottage cheese, navrstvite šalát. Nakrájajte uhorku, papriku a vajíčka, poukladajte na tanier.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 19.5,
+    "sacharidy_g": 32.0,
+    "tuky_g": 10.5,
+    "vlaknina_g": 6.0,
+    "kalorie_kcal": 324
+  },
+  "alergeny": [
+    "lepok",
+    "mlieko",
+    "vajcia"
+  ],
+  "tagy": [
+    "večera",
+    "fitness",
+    "chlebíky",
+    "rýchle"
+  ]
+}

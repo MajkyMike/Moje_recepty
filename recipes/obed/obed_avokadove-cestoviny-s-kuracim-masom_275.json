@@ -1,0 +1,36 @@
+{
+  "je_jedlo": true,
+  "kategoria": "obed",
+  "obrazok": "obed_avokadove-cestoviny-s-kuracim-masom_275.jpg",
+  "nazov_jedla": "Avokádové cestoviny s kuracím mäsom a parmezánom",
+  "cas_pripravy_min": 25,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "200 g cestoviny",
+    "1 ks zrelé avokádo",
+    "200 g kuracie prsia",
+    "40 g parmezán",
+    "1 PL olivový olej",
+    "2 strúčiky cesnak",
+    "štipka soľ a čierne korenie"
+  ],
+  "priprava": "Cestoviny uvarte al dente. Avokádo rozmixujte s cesnakom, olejom, soľou a korením na omáčku. Kuracie prsia opečte na panvici a nakrájajte. Zmiešajte cestoviny s omáčkou, navrch dajte kuracie mäso a posypte parmezánom.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 35.5,
+    "sacharidy_g": 55.0,
+    "tuky_g": 22.0,
+    "vlaknina_g": 7.5,
+    "kalorie_kcal": 540
+  },
+  "alergeny": [
+    "lepok",
+    "mlieko"
+  ],
+  "tagy": [
+    "cestoviny",
+    "avokádo",
+    "kuracie mäso",
+    "obed",
+    "rýchle"
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "je_jedlo": true,
+  "kategoria": "postworkout",
+  "obrazok": "postworkout_vajickova-omeleta-s-chlebom-a-kasou_13.jpg",
+  "nazov_jedla": "Praženica s celozrnným chlebom, cviklou a ovsenou kašou",
+  "cas_pripravy_min": 15,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "6 ks vajcia",
+    "4 krajce celozrnný chlieb",
+    "100 g strúhaná cvikla",
+    "30 g sušené paradajky",
+    "100 g ovsené vločky",
+    "300 ml mlieko",
+    "1 ks proteínový nápoj"
+  ],
+  "priprava": "Vajcia opečte na panvici na mäkkú praženicu. Chlieb opražte nasucho. Cviklu, sušené paradajky a chlieb podávajte k praženici. Vločky zalejte teplým mliekom a premiešajte s proteínom.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 38.5,
+    "sacharidy_g": 65.2,
+    "tuky_g": 18.4,
+    "vlaknina_g": 9.1,
+    "kalorie_kcal": 580
+  },
+  "alergeny": [
+    "lepok",
+    "mlieko",
+    "vajcia"
+  ],
+  "tagy": [
+    "postworkout",
+    "vysoky_obsah_bielkovin",
+    "ranajky",
+    "obed"
+  ]
+}

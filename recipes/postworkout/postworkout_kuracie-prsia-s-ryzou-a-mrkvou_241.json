@@ -1,0 +1,33 @@
+{
+  "je_jedlo": true,
+  "kategoria": "postworkout",
+  "obrazok": "postworkout_kuracie-prsia-s-ryzou-a-mrkvou_241.jpg",
+  "nazov_jedla": "Kuracie prsia s ryžou a mrkvou",
+  "cas_pripravy_min": 35,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "300 g kuracích prsíčok",
+    "160 g ryže",
+    "200 g mrkvy",
+    "1 PL oleja",
+    "štipka soli",
+    "štipka mletého čierneho korenia",
+    "1 ČL mletej červenej papriky"
+  ],
+  "priprava": "Uvaríme ryžu. Kuracie prsia nakrájame, ochutíme a opražíme na oleji dozlatista. Mrkvu očistíme, nakrájame a uvaríme v pare alebo podusíme. Všetko spolu rozdelíme do krabičiek.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 38.5,
+    "sacharidy_g": 62.0,
+    "tuky_g": 6.5,
+    "vlaknina_g": 5.0,
+    "kalorie_kcal": 470
+  },
+  "alergeny": [],
+  "tagy": [
+    "kuracie mäso",
+    "ryža",
+    "mrkva",
+    "fitness",
+    "krabičková dieta"
+  ]
+}

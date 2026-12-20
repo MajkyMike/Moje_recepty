@@ -1,0 +1,35 @@
+{
+  "je_jedlo": true,
+  "kategoria": "ranajky",
+  "obrazok": "ranajky_ovsena-kasa-s-ovocim_274.jpg",
+  "nazov_jedla": "Proteínová ovsená kaša s ovocím a orechmi",
+  "cas_pripravy_min": 5,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "80g ovsených vločiek",
+    "500ml vody",
+    "2 odmerky proteínu",
+    "čerstvé ovocie",
+    "orechy"
+  ],
+  "priprava": "Ovsené vločky zalejeme vodou a varíme na miernom ohni za stáleho miešania do zhustnutia (3-5 minút). Vmiešame proteín. Na záver ozdobíme čerstvým ovocím a orechmi.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 20.0,
+    "sacharidy_g": 30.0,
+    "tuky_g": 5.0,
+    "vlaknina_g": 5.0,
+    "kalorie_kcal": 250
+  },
+  "alergeny": [
+    "lepok",
+    "mlieko",
+    "orechy"
+  ],
+  "tagy": [
+    "kaša",
+    "ovsená kaša",
+    "proteín",
+    "raňajky",
+    "fitness"
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "je_jedlo": true,
+  "kategoria": "snack",
+  "obrazok": "snack_makovy-kolac-s-tvarohom_210.jpg",
+  "nazov_jedla": "Maková placka s tvarohom a mandľovým maslom",
+  "cas_pripravy_min": 15,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "50g maková múka",
+    "2x vajce",
+    "100ml mlieko",
+    "Stévia drops natural",
+    "250g tvaroh",
+    "Stévia drops čoko",
+    "25g mandľové maslo",
+    "4g škorica cejlon"
+  ],
+  "priprava": "Zmiešajte makovú múku, vajcia, mlieko a stéviu, upečte placku. Na vrch potrite mandľové maslo, pridajte sladený tvaroh a posypte škoricou.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 35.0,
+    "sacharidy_g": 15.0,
+    "tuky_g": 18.0,
+    "vlaknina_g": 6.0,
+    "kalorie_kcal": 360
+  },
+  "alergeny": [
+    "mlieko",
+    "vajcia",
+    "orechy"
+  ],
+  "tagy": [
+    "mak",
+    "tvaroh",
+    "fitness",
+    "dezert",
+    "bezlepkove"
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "je_jedlo": true,
+  "kategoria": "ranajky",
+  "obrazok": "ranajky_ovsena-kasa-s-ovocim_54.jpg",
+  "nazov_jedla": "Ovocná ovsená kaša s jogurtom a čučoriedkami",
+  "cas_pripravy_min": 10,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "100g ovsené vločky",
+    "300ml mlieko",
+    "200g biely jogurt",
+    "1 ks banán",
+    "100g čučoriedky",
+    "50g sušené brusnice",
+    "2 ČL med"
+  ],
+  "priprava": "Ovsené vločky zalejeme horúcim mliekom a necháme napučat. Preložíme do misky, pridáme biely jogurt, nakrájaný banán, čučoriedky, brusnice a osladíme medom.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 12.5,
+    "sacharidy_g": 58.0,
+    "tuky_g": 5.2,
+    "vlaknina_g": 7.4,
+    "kalorie_kcal": 320
+  },
+  "alergeny": [
+    "lepok",
+    "mlieko"
+  ],
+  "tagy": [
+    "ranajky",
+    "ovsenakasa",
+    "zdrave",
+    "ovocie"
+  ]
+}

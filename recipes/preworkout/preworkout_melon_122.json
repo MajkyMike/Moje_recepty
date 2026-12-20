@@ -1,0 +1,27 @@
+{
+  "je_jedlo": true,
+  "kategoria": "preworkout",
+  "obrazok": "preworkout_melon_122.jpg",
+  "nazov_jedla": "Čerstvý chladený melón",
+  "cas_pripravy_min": 5,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "600 g čerstvý melón"
+  ],
+  "priprava": "Melón dôkladne umyte pod tečúcou vodou, nakrájajte na menšie trojuholníkové plátky alebo kocky a ihneď podávajte vychladený z chladničky pre osvieženie.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 1.2,
+    "sacharidy_g": 18.5,
+    "tuky_g": 0.2,
+    "vlaknina_g": 1.0,
+    "kalorie_kcal": 80
+  },
+  "alergeny": [],
+  "tagy": [
+    "melón",
+    "ovocie",
+    "hydratácia",
+    "osvieženie",
+    "rýchly snack"
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "je_jedlo": true,
+  "kategoria": "ranajky",
+  "obrazok": "ranajky_ryzova-a-krupicova-kasa_187.jpg",
+  "nazov_jedla": "Ryžovo-krupicová kaša s banánom a kakaom",
+  "cas_pripravy_min": 10,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "100 g ryžová kaša",
+    "40 g pšeničná krupica",
+    "300 ml mlieko",
+    "200 ml voda",
+    "2 ks banán",
+    "2 ČL kakao",
+    "2 PL med",
+    "1 ČL škorica"
+  ],
+  "priprava": "Zmiešajte mlieko s vodou, priveďte k varu a primiešajte ryžovú kašu a pšeničnú krupicu. Varte do zhustnutia. Primiešajte roztlačený banán, kakao, doslaďte medom a na záver posypte škoricou.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 12.5,
+    "sacharidy_g": 72.0,
+    "tuky_g": 4.5,
+    "vlaknina_g": 6.0,
+    "kalorie_kcal": 380
+  },
+  "alergeny": [
+    "lepok",
+    "mlieko"
+  ],
+  "tagy": [
+    "kaša",
+    "sladké",
+    "ranajky",
+    "rýchle"
+  ]
+}

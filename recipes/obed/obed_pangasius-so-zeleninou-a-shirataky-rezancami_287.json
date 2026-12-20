@@ -1,0 +1,39 @@
+{
+  "je_jedlo": true,
+  "kategoria": "obed",
+  "obrazok": "obed_pangasius-so-zeleninou-a-shirataky-rezancami_287.jpg",
+  "nazov_jedla": "Diétny pangasius so shirataky rezancami a zeleninou",
+  "cas_pripravy_min": 25,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "400g pangasius",
+    "5g ghi maslo",
+    "200g shirataky rezance",
+    "Čierne korenie",
+    "Údená paprika",
+    "Bazalka",
+    "3x strúčik cesnaku",
+    "Zeleninová zmes 250g",
+    "Vilgain kečup 35g",
+    "Sójová omáčka",
+    "Chilli"
+  ],
+  "priprava": "Na ghi masle opražíme pretlačený cesnak a pangasiusa. Pridáme zeleninovú zmes, korenie, chilli a omáčky. Dusíme do mäkka, nakoniec primiešame prepláchnuté shirataky rezance a prehrejeme.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 33.5,
+    "sacharidy_g": 11.2,
+    "tuky_g": 15.2,
+    "vlaknina_g": 4.0,
+    "kalorie_kcal": 325
+  },
+  "alergeny": [
+    "ryby",
+    "sója"
+  ],
+  "tagy": [
+    "diéta",
+    "obed",
+    "nízkosacharidové",
+    "bezlepkové"
+  ]
+}

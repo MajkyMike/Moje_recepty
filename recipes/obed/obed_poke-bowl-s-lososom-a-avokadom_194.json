@@ -1,0 +1,36 @@
+{
+  "je_jedlo": true,
+  "kategoria": "obed",
+  "obrazok": "obed_poke-bowl-s-lososom-a-avokadom_194.jpg",
+  "nazov_jedla": "Lososové poke bowl s avokádom a edamame",
+  "cas_pripravy_min": 25,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "300 g losos",
+    "150 g edamame",
+    "1 ks avokádo",
+    "100 g šalátová uhorka",
+    "80 g červená repa",
+    "50 g červená kapusta",
+    "2 PL sójová omáčka",
+    "1 PL olivový olej"
+  ],
+  "priprava": "Losos nakrájajte na kocky a opečte na panvici. Zeleninu a avokádo očistite a nakrájajte. Všetky suroviny úhľadne naordinujte do misiek a podávajte so sójovou omáčkou.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 35.5,
+    "sacharidy_g": 20.0,
+    "tuky_g": 25.0,
+    "vlaknina_g": 8.0,
+    "kalorie_kcal": 440
+  },
+  "alergeny": [
+    "ryby",
+    "sója"
+  ],
+  "tagy": [
+    "poke bowl",
+    "losos",
+    "avokádo",
+    "zdravý obed"
+  ]
+}

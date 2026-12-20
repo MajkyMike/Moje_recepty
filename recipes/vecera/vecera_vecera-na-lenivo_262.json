@@ -1,0 +1,31 @@
+{
+  "je_jedlo": true,
+  "kategoria": "vecera",
+  "obrazok": "vecera_vecera-na-lenivo_262.jpg",
+  "nazov_jedla": "Večera na lenivo s olivovými tyčinkami, šunkou a kozím syrom",
+  "cas_pripravy_min": 5,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "2 ks olivové tyčinky",
+    "120 g hydinová šunka 97%",
+    "100 g kozí syr",
+    "1 ks žltá paprika"
+  ],
+  "priprava": "Na tanier poukladajte olivové tyčinky, plátky hydinovej šunky, nakrájaný kozí syr a umytú, na kúsky nakrájanú žltú papriku. Podávajte ihneď.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 35.0,
+    "sacharidy_g": 69.0,
+    "tuky_g": 29.0,
+    "vlaknina_g": 5.0,
+    "kalorie_kcal": 684
+  },
+  "alergeny": [
+    "lepok",
+    "mlieko"
+  ],
+  "tagy": [
+    "rýchla večera",
+    "studená kuchyňa",
+    "jednoduché"
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "je_jedlo": true,
+  "kategoria": "obed",
+  "obrazok": "obed_kuracia-fried-rice-s-zeleninou_253.jpg",
+  "nazov_jedla": "Ázijská vyprážaná ryža s kuracím mäsom a zeleninou",
+  "cas_pripravy_min": 25,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "200 g uvarenej ryže",
+    "250 g kuracích pŕs",
+    "150 g mrazenej zeleniny (hrášok, kukurica, mrkva)",
+    "2 ks vajcia",
+    "2 PL sójovej omáčky",
+    "1 PL oleja",
+    "štipka soli a mletého čierneho korenia"
+  ],
+  "priprava": "Na oleji opečieme nakrájané kuracie mäso, pridáme zeleninu a premiešame. Prihodíme uvarenú ryžu, rozšľahané vajcia a zalejeme sójovou omáčkou. Všetko spolu opražíme do skarametizovania a podávame teplé.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 35.5,
+    "sacharidy_g": 52.0,
+    "tuky_g": 10.2,
+    "vlaknina_g": 5.0,
+    "kalorie_kcal": 440
+  },
+  "alergeny": [
+    "vajcia",
+    "sója"
+  ],
+  "tagy": [
+    "obed",
+    "azia",
+    "kuracie mäso",
+    "ryža",
+    "rýchly obed"
+  ]
+}

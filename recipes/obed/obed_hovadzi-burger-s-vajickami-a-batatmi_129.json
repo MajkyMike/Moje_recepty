@@ -1,0 +1,36 @@
+{
+  "je_jedlo": true,
+  "kategoria": "obed",
+  "obrazok": "obed_hovadzi-burger-s-vajickami-a-batatmi_129.jpg",
+  "nazov_jedla": "Hovädzí burger s vajíčkami, batátovými hranolkami a guacamole",
+  "cas_pripravy_min": 35,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "400 g hovädzie zadné mleté",
+    "4 ks domáce vajíčka",
+    "400 g batáty",
+    "2 PL ghee maslo",
+    "2 strúčiky cesnak",
+    "2 PL sweet chilli omáčka",
+    "1 ks avokádo na guacamole",
+    "štipka soli"
+  ],
+  "priprava": "Batáty ošúpeme, nakrájame, potrieme cesnakom a pečieme. Z mletého hovädzieho tvarujeme placky a opečieme. Na panvici spravíme volské oká na ghee. Z avokáda spravíme guacamole, ochutíme soľou a podávame spolu so sweet chi",
+  "makra_1_porcia": {
+    "bielkoviny_g": 42.5,
+    "sacharidy_g": 52.0,
+    "tuky_g": 38.0,
+    "vlaknina_g": 7.5,
+    "kalorie_kcal": 745
+  },
+  "alergeny": [
+    "vajcia"
+  ],
+  "tagy": [
+    "obed",
+    "bezlepok",
+    "vysokobielkovinove",
+    "domace",
+    "fitness"
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "je_jedlo": true,
+  "kategoria": "obed",
+  "obrazok": "obed_kuracie-maso-s-brokolicou-cicerom-a-zeleninou_59.jpg",
+  "nazov_jedla": "Kuracie mäso s brokolicou, cícerom a čerstvou zeleninou",
+  "cas_pripravy_min": 25,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "300 g kuracích pŕs",
+    "200 g brokolice",
+    "200 g vareného cíceru",
+    "100 g cherry paradajok",
+    "100 g žltej papriky",
+    "50 g hlávkového šalátu",
+    "2 PL olivového oleja",
+    "štipka soli a mletého korenia"
+  ],
+  "priprava": "Kuracie mäso nakrájame, osolíme, okoreníme a opečieme na lyžici oleja. Brokolicu uvaríme v pare. Na tanier servírujeme mäso, cícer, brokolicu, nakrájané cherry paradajky, papriku a šalát, pokvapkáme zvyšným olejom.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 38.5,
+    "sacharidy_g": 32.0,
+    "tuky_g": 11.2,
+    "vlaknina_g": 8.5,
+    "kalorie_kcal": 380
+  },
+  "alergeny": [],
+  "tagy": [
+    "obed",
+    "kuracie",
+    "fitness",
+    "bezlepkové",
+    "zdravé"
+  ]
+}

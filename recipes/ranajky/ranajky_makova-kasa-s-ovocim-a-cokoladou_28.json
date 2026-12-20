@@ -1,0 +1,36 @@
+{
+  "je_jedlo": true,
+  "kategoria": "ranajky",
+  "obrazok": "ranajky_makova-kasa-s-ovocim-a-cokoladou_28.jpg",
+  "nazov_jedla": "Makovica kašovica s ovocím",
+  "cas_pripravy_min": 10,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "100 g ovsené vločky",
+    "50 g whey protein",
+    "30 g mletý mak",
+    "30 g mrazené lesné ovocie",
+    "110 g banány",
+    "200 g cottage cheese",
+    "16 g horká čokoláda"
+  ],
+  "priprava": "Ovsené vločky uvaríme s vodou alebo mliekom. Vmiešame proteín, mak a cottage cheese. Ozdobíme nakrájaným banánom, rozmrazeným ovocím a kuskami horkej čokolády.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 32.5,
+    "sacharidy_g": 52.0,
+    "tuky_g": 14.2,
+    "vlaknina_g": 7.5,
+    "kalorie_kcal": 454
+  },
+  "alergeny": [
+    "lepok",
+    "mlieko"
+  ],
+  "tagy": [
+    "kaša",
+    "ovsená kaša",
+    "mak",
+    "proteín",
+    "sladké raňajky"
+  ]
+}

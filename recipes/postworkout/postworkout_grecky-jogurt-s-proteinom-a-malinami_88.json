@@ -1,0 +1,31 @@
+{
+  "je_jedlo": true,
+  "kategoria": "postworkout",
+  "obrazok": "postworkout_grecky-jogurt-s-proteinom-a-malinami_88.jpg",
+  "nazov_jedla": "Proteínová jogurtová miska s kakaom a malinami",
+  "cas_pripravy_min": 5,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "400 g grécky jogurt",
+    "2 ks kakaová high protein taštička",
+    "150 g maliny"
+  ],
+  "priprava": "Grécky jogurt zmiešame s rozdrobenou kakaovou proteínovou taštičkou. Zmes navrstvíme do misky a na vrch poukladáme čerstvé alebo mrazené maliny.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 32.5,
+    "sacharidy_g": 24.0,
+    "tuky_g": 8.5,
+    "vlaknina_g": 6.0,
+    "kalorie_kcal": 310
+  },
+  "alergeny": [
+    "mlieko",
+    "lepok"
+  ],
+  "tagy": [
+    "proteín",
+    "rýchle",
+    "dezert",
+    "fitness"
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "je_jedlo": true,
+  "kategoria": "obed",
+  "obrazok": "obed_losos-a-kura_3.jpg",
+  "nazov_jedla": "Losos na panvici s pečeným kuracím mäsom",
+  "cas_pripravy_min": 25,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "300 g losos",
+    "300 g kuracie stehná",
+    "2 PL olivový olej",
+    "1 ČL soľ",
+    "0.5 ČL mleté čierne korenie",
+    "1 ČL mletá paprika"
+  ],
+  "priprava": "Lososa opečte na panvici s olejom kožou nadol. Kuracie mäso ochuťte paprikou, soľou a pečieme v rúre dozlatista. Podávajte spoločne ako hlavné jedlo.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 42.5,
+    "sacharidy_g": 0.5,
+    "tuky_g": 18.2,
+    "vlaknina_g": 0.0,
+    "kalorie_kcal": 350
+  },
+  "alergeny": [
+    "ryby"
+  ],
+  "tagy": [
+    "losos",
+    "kuracie",
+    "obed",
+    "bezsacharidove",
+    "vysokobielkovinove"
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "je_jedlo": true,
+  "kategoria": "ranajky",
+  "obrazok": "ranajky_chlieb-so-sunkou-syrom-a-paradajkami_126.jpg",
+  "nazov_jedla": "Rýchle raňajky: Drevorubačský chlieb so šunkou, syrom a paradajkami",
+  "cas_pripravy_min": 5,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "200 g Drevorubačský chlieb",
+    "120 g Jamón Serrano",
+    "60 g Syr 30%",
+    "200 g Cherry paradajky"
+  ],
+  "priprava": "Chlieb nakrájajte na krajce. Do krabičky alebo na tanier pripravte Jamón Serrano, kúsky syra a umyté cherry paradajky. Podávajte čerstvé ako rýchle raňajky.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 24.5,
+    "sacharidy_g": 48.0,
+    "tuky_g": 14.0,
+    "vlaknina_g": 6.5,
+    "kalorie_kcal": 415
+  },
+  "alergeny": [
+    "lepok",
+    "mlieko"
+  ],
+  "tagy": [
+    "ranajky",
+    "rychle",
+    "bez_varenia",
+    "chlieb",
+    "sunka"
+  ]
+}

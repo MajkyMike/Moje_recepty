@@ -1,0 +1,34 @@
+{
+  "je_jedlo": true,
+  "kategoria": "postworkout",
+  "obrazok": "postworkout_losos-s-ryzou-a-zeleninou_260.jpg",
+  "nazov_jedla": "Losos s ryžou a zeleninou",
+  "cas_pripravy_min": 30,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "300g losos",
+    "160g ryža",
+    "200g mrazená zelenina (mrkva, hrášok, kukurica)",
+    "1 PL olej",
+    "soľ",
+    "korenie"
+  ],
+  "priprava": "Uvaríme ryžu. Na panvici opečieme lososa na oleji dochuteného soľou a korením. Mrazenú zeleninu orestujeme alebo uvaríme v pare. Všetko spolu servírujeme do misky.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 35.5,
+    "sacharidy_g": 52.0,
+    "tuky_g": 14.0,
+    "vlaknina_g": 5.0,
+    "kalorie_kcal": 470
+  },
+  "alergeny": [
+    "ryby"
+  ],
+  "tagy": [
+    "losos",
+    "ryža",
+    "obed",
+    "fitness",
+    "postworkout"
+  ]
+}

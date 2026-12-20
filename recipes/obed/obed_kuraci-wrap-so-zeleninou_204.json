@@ -1,0 +1,35 @@
+{
+  "je_jedlo": true,
+  "kategoria": "obed",
+  "obrazok": "obed_kuraci-wrap-so-zeleninou_204.jpg",
+  "nazov_jedla": "Kurací wrap so šalátom a dressingom",
+  "cas_pripravy_min": 20,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "2 ks tortilla",
+    "300 g kuracie prsia",
+    "100 g ľadový šalát alebo mix šalátov",
+    "4 PL biely jogurt alebo majonéza",
+    "2 PL olivový olej",
+    "1 ČL grilovacie korenie",
+    "50 g niva alebo iný syr"
+  ],
+  "priprava": "Kuracie prsia nakrájame, ochutíme a orestujeme na oleji. Tortilly ohrejeme, naplníme šalátom, mäsom, syrom a prelejeme dresingom. Zvinieme a podávame.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 35.5,
+    "sacharidy_g": 42.0,
+    "tuky_g": 18.2,
+    "vlaknina_g": 4.1,
+    "kalorie_kcal": 470
+  },
+  "alergeny": [
+    "lepok",
+    "mlieko"
+  ],
+  "tagy": [
+    "obed",
+    "wrap",
+    "kuracie",
+    "rýchle"
+  ]
+}

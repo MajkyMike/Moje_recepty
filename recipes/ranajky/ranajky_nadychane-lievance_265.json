@@ -1,0 +1,35 @@
+{
+  "je_jedlo": true,
+  "kategoria": "ranajky",
+  "obrazok": "ranajky_nadychane-lievance_265.jpg",
+  "nazov_jedla": "Nadýchané lievance z mascarpone",
+  "cas_pripravy_min": 20,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "1.5 ks vajíčka",
+    "100 g mascarpone",
+    "100 g hladká múka",
+    "1.5 dl mlieka",
+    "štipka kypriaci prášok",
+    "štipka cukru"
+  ],
+  "priprava": "Vajcia vymiešajte s mascarpone, mliekom a cukrom. Pridajte múku a kypriaci prášok. Vzniknuté cesto opekajte na panvici z oboch strán do zlatista.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 14.5,
+    "sacharidy_g": 48.0,
+    "tuky_g": 24.0,
+    "vlaknina_g": 1.8,
+    "kalorie_kcal": 470
+  },
+  "alergeny": [
+    "lepok",
+    "mlieko",
+    "vajcia"
+  ],
+  "tagy": [
+    "ranajky",
+    "sladke",
+    "lievance",
+    "mascarpone"
+  ]
+}

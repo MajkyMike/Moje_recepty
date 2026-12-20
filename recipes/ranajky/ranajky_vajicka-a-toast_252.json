@@ -1,0 +1,33 @@
+{
+  "je_jedlo": true,
+  "kategoria": "ranajky",
+  "obrazok": "ranajky_vajicka-a-toast_252.jpg",
+  "nazov_jedla": "Vajcia natvrdo so zapekaným toastom",
+  "cas_pripravy_min": 10,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "4 ks vajcia",
+    "4 plátky toastový chlieb",
+    "60 g syr na zapečenie",
+    "20 g maslo"
+  ],
+  "priprava": "Vajcia uvaríme natvrdo (cca 9 minút). Medzitým si pripravíme toasty so syrom v toastovači. Uvarené vajcia ošúpeme, prerežeme na polovicu a podávame spolu s teplými toastami.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 21.5,
+    "sacharidy_g": 28.0,
+    "tuky_g": 18.2,
+    "vlaknina_g": 2.1,
+    "kalorie_kcal": 365
+  },
+  "alergeny": [
+    "lepok",
+    "mlieko",
+    "vajcia"
+  ],
+  "tagy": [
+    "ranajky",
+    "vajcia",
+    "toast",
+    "rychle"
+  ]
+}

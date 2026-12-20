@@ -1,0 +1,32 @@
+{
+  "je_jedlo": true,
+  "kategoria": "obed",
+  "obrazok": "obed_kuracie-prsia-so-zeleninou_169.jpg",
+  "nazov_jedla": "Grilované kuracie prsia so šalátom",
+  "cas_pripravy_min": 20,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "400 g kuracie prsia",
+    "1 PL olivový olej",
+    "soľ",
+    "mleté čierne korenie",
+    "1 ks šalátová uhorka",
+    "4 ks rajčiny"
+  ],
+  "priprava": "Kuracie prsia umyjeme, osušíme, ochutíme soľou a korením. Opečenie na rozpálenej panvici s trochou oleja z oboch strán do zlatista. Podávame s nakrájanou uhorkou a rajčinami.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 35.5,
+    "sacharidy_g": 6.2,
+    "tuky_g": 4.5,
+    "vlaknina_g": 2.1,
+    "kalorie_kcal": 210
+  },
+  "alergeny": [],
+  "tagy": [
+    "fitness",
+    "nízkokalorické",
+    "bezlepkové",
+    "obed",
+    "kuracie mäso"
+  ]
+}

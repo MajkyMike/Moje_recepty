@@ -1,0 +1,36 @@
+{
+  "je_jedlo": true,
+  "kategoria": "obed",
+  "obrazok": "obed_losos-s-zemiakovou-kasou_257.jpg",
+  "nazov_jedla": "Losos s zemiakovým pyré",
+  "cas_pripravy_min": 25,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "400g losos filet",
+    "400g zemiaky",
+    "30ml mlieko",
+    "20g maslo",
+    "1PL olej",
+    "soľ",
+    "mleté čierne korenie"
+  ],
+  "priprava": "Zemiaky ošúpeme, uvaríme domäkka a popučíme s maslom a mliekom na pyré. Filety lososa osolíme, okoreníme a opečieme na oleji z každej strany do chrumkava. Podávame spolu.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 32.5,
+    "sacharidy_g": 30.2,
+    "tuky_g": 22.4,
+    "vlaknina_g": 3.1,
+    "kalorie_kcal": 450
+  },
+  "alergeny": [
+    "ryby",
+    "mlieko"
+  ],
+  "tagy": [
+    "losos",
+    "zemiakove pyre",
+    "obed",
+    "hlavne jedlo",
+    "ryba"
+  ]
+}

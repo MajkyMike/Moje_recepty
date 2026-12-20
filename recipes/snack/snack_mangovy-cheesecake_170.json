@@ -1,0 +1,36 @@
+{
+  "je_jedlo": true,
+  "kategoria": "snack",
+  "obrazok": "snack_mangovy-cheesecake_170.jpg",
+  "nazov_jedla": "Mangový cheesecake",
+  "cas_pripravy_min": 60,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "100g sušienok",
+    "40g masla",
+    "250g tvarohu",
+    "100g gréckeho jogurtu",
+    "1 ks vajce",
+    "30g medu",
+    "100g manga"
+  ],
+  "priprava": "Rozdrvené sušienky zmiešame s rozpusteným maslom a utlačíme do formy. Zmiešame tvaroh, jogurt, vajce a med, navrstvíme na korpus a pečieme. Po vychladnutí ozdobíme rozmixovaným mangom.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 18.5,
+    "sacharidy_g": 38.2,
+    "tuky_g": 14.1,
+    "vlaknina_g": 2.2,
+    "kalorie_kcal": 355
+  },
+  "alergeny": [
+    "lepok",
+    "mlieko",
+    "vajcia"
+  ],
+  "tagy": [
+    "cheesecake",
+    "mango",
+    "dezert",
+    "koláč"
+  ]
+}

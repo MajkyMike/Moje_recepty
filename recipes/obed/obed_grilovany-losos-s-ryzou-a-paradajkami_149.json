@@ -1,0 +1,32 @@
+{
+  "je_jedlo": true,
+  "kategoria": "obed",
+  "obrazok": "obed_grilovany-losos-s-ryzou-a-paradajkami_149.jpg",
+  "nazov_jedla": "Grilovaný losos s jazmínovou ryžou a paradajkami",
+  "cas_pripravy_min": 25,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "300 g lososový filet",
+    "150 g jazmínová ryža",
+    "200 g čerstvé paradajky",
+    "2 PL olivový olej",
+    "1 štipka soľ a čierne korenie"
+  ],
+  "priprava": "Uvaríme jazmínovú ryžu. Lososa osolíme, okoreníme a opečieme na panvici s olivovým olejom do zlatista. Podávame s uvarenou ryžou a nakrájanými čerstvými paradajkami.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 28.5,
+    "sacharidy_g": 40.0,
+    "tuky_g": 14.2,
+    "vlaknina_g": 2.5,
+    "kalorie_kcal": 395
+  },
+  "alergeny": [
+    "ryby"
+  ],
+  "tagy": [
+    "losos",
+    "ryža",
+    "obed",
+    "zdravé"
+  ]
+}

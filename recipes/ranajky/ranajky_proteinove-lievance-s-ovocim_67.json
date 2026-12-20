@@ -1,0 +1,38 @@
+{
+  "je_jedlo": true,
+  "kategoria": "ranajky",
+  "obrazok": "ranajky_proteinove-lievance-s-ovocim_67.jpg",
+  "nazov_jedla": "Proteínové lievance s ovocím",
+  "cas_pripravy_min": 20,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "120 g špaldová múka",
+    "1 ČL prášok do pečiva",
+    "50 g protein",
+    "150 g grécky jogurt",
+    "2 ks vajce",
+    "2 PL erythritol",
+    "100 g jahody",
+    "100 g banán",
+    "50 g čučoriedky"
+  ],
+  "priprava": "Zmiešame múku, prášok do pečiva, proteín, grécky jogurt, vajíčka a erythritol. Na panvici opečieme malé lievance z oboch strán dozlatista. Podávame ozdobené gréckym jogurtom a čerstvým ovocím.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 32.5,
+    "sacharidy_g": 45.0,
+    "tuky_g": 6.2,
+    "vlaknina_g": 6.0,
+    "kalorie_kcal": 365
+  },
+  "alergeny": [
+    "lepok",
+    "mlieko",
+    "vajcia"
+  ],
+  "tagy": [
+    "lievance",
+    "ranajky",
+    "fitness",
+    "sladke"
+  ]
+}

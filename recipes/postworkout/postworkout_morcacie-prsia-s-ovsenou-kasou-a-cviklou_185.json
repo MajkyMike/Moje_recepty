@@ -1,0 +1,37 @@
+{
+  "je_jedlo": true,
+  "kategoria": "postworkout",
+  "obrazok": "postworkout_morcacie-prsia-s-ovsenou-kasou-a-cviklou_185.jpg",
+  "nazov_jedla": "Morčacie prsia so sweet chilli, cviklou a ovsenou kašou",
+  "cas_pripravy_min": 25,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "400 g morčacie prsia",
+    "40 g sweet chilli omáčka",
+    "20 g ghee maslo",
+    "120 g ovsené vločky",
+    "300 ml voda",
+    "1 ČL škorica",
+    "200 ml kefír",
+    "10 ml olej z treščej pečene",
+    "200 g varená cvikla"
+  ],
+  "priprava": "Morčacie prsia nakrájame, opečieme na ghee masle a ochutíme sweet chilli. Podávame s nakrájanou cviklou. Ovsené vločky uvaríme vo vode so škoricou, primiešame kefír a olej z treščej pečene.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 42.5,
+    "sacharidy_g": 55.0,
+    "tuky_g": 16.5,
+    "vlaknina_g": 8.0,
+    "kalorie_kcal": 525
+  },
+  "alergeny": [
+    "mlieko",
+    "ryby"
+  ],
+  "tagy": [
+    "postworkout",
+    "refeed",
+    "morčacie",
+    "ovsená kaša"
+  ]
+}

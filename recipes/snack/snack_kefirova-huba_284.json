@@ -1,0 +1,29 @@
+{
+  "je_jedlo": true,
+  "kategoria": "snack",
+  "obrazok": "snack_kefirova-huba_284.jpg",
+  "nazov_jedla": "Domáci kefír z kefírovej huby",
+  "cas_pripravy_min": 5,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "500 ml čerstvé mlieko",
+    "2 PL kefírové zrná (kefírová huba)"
+  ],
+  "priprava": "Kefírové zrná zalejte mliekom v sklenenej fľaši, zakryte plátnom a nechajte fermentovať pri izbovej teplote 24 hodín. Následne preceďte cez plastové sitko.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 17.0,
+    "sacharidy_g": 24.0,
+    "tuky_g": 10.0,
+    "vlaknina_g": 0.0,
+    "kalorie_kcal": 230
+  },
+  "alergeny": [
+    "mlieko"
+  ],
+  "tagy": [
+    "kefír",
+    "fermentácia",
+    "probiotika",
+    "zdravie"
+  ]
+}

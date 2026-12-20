@@ -1,0 +1,36 @@
+{
+  "je_jedlo": true,
+  "kategoria": "snack",
+  "obrazok": "snack_dahi-puri_19.jpg",
+  "nazov_jedla": "Samosa Chaat",
+  "cas_pripravy_min": 25,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "2 ks samosa",
+    "200 g biely jogurt",
+    "4 PL tamarindová omáčka",
+    "3 PL koriandrové chutney",
+    "1 ks červená cibuľa",
+    "1 hrsť čerstvý koriander",
+    "1 ČL mletá rasca",
+    "1 ČL čili prášok"
+  ],
+  "priprava": "Samosy zohrejte a rozbite na menšie kúsky do taniera. Polejte bielym jogurtom, tamarindovou omáčkou a koriandrovým chutney. Posypte nakrájanou cibuľou, čerstvým koriandrom a koreninami.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 8.5,
+    "sacharidy_g": 45.2,
+    "tuky_g": 14.8,
+    "vlaknina_g": 4.1,
+    "kalorie_kcal": 345
+  },
+  "alergeny": [
+    "lepok",
+    "mlieko"
+  ],
+  "tagy": [
+    "indická kuchyňa",
+    "street food",
+    "snack",
+    "vegetariánske"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "je_jedlo": true,
+  "kategoria": "postworkout",
+  "obrazok": "postworkout_kuracie-prsia-s-quinoou-a-kimchi_182.jpg",
+  "nazov_jedla": "Grilované kuracie prsia s quinoou a kimchi karfiolom",
+  "cas_pripravy_min": 25,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "300 g kuracie prsia",
+    "150 g quinoa tricolore",
+    "150 g kimchi karfiol",
+    "1 PL olivový olej",
+    "štipka soli",
+    "štipka mletého čierneho korenia"
+  ],
+  "priprava": "Quinou uvaríme vo vode do mäkka. Kuracie prsia osolíme, okoreníme a ugrilujeme na oleji do zlatista. Podávame s quinoou a fermentovaným kimchi karfiolom.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 38.5,
+    "sacharidy_g": 45.2,
+    "tuky_g": 6.8,
+    "vlaknina_g": 5.1,
+    "kalorie_kcal": 395
+  },
+  "alergeny": [],
+  "tagy": [
+    "postworkout",
+    "vysokobielkovinove",
+    "bezlepkové",
+    "fitness"
+  ]
+}

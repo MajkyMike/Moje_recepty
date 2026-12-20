@@ -1,0 +1,30 @@
+{
+  "je_jedlo": true,
+  "kategoria": "ranajky",
+  "obrazok": "ranajky_vajcove-ra-ajky-s-kiwi-a-kavou_177.jpg",
+  "nazov_jedla": "Praženica s kiwi a sirupom",
+  "cas_pripravy_min": 10,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "6 ks vajcia",
+    "2 ks kiwi",
+    "2 PL sirup",
+    "10 g maslo"
+  ],
+  "priprava": "Na panvici roztopte maslo a urobte jemnú praženicu z vajec. Ozdobte omáčkou alebo sirupom a podávajte s nakrájaným čerstvým kiwi.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 18.5,
+    "sacharidy_g": 22.0,
+    "tuky_g": 14.0,
+    "vlaknina_g": 3.5,
+    "kalorie_kcal": 280
+  },
+  "alergeny": [
+    "vajcia"
+  ],
+  "tagy": [
+    "ranajky",
+    "bezlepkove",
+    "rychle"
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "je_jedlo": true,
+  "kategoria": "obed",
+  "obrazok": "obed_mlete-rezne-so-zemiakmi_148.jpg",
+  "nazov_jedla": "Kuracie karbonátky s varenými zemiakmi a cviklou",
+  "cas_pripravy_min": 35,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "400g mleté kuracie prsia",
+    "600g zemiaky",
+    "1ks vajce",
+    "20g ovsené vločky",
+    "150g zaváraná cvikla",
+    "1PL olej",
+    "soľ a čierne korenie podľa chuti"
+  ],
+  "priprava": "Zemiaky uvaríme v osolenej vode. Mleté mäso zmiešame s vajcemi, vločkami, soľou a korením, vytvarujeme karbonátky a opečieme ich na oleji. Podávame s uvarenými zemiakmi a cviklou.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 38.5,
+    "sacharidy_g": 52.0,
+    "tuky_g": 8.2,
+    "vlaknina_g": 6.5,
+    "kalorie_kcal": 435
+  },
+  "alergeny": [
+    "vajcia",
+    "lepok"
+  ],
+  "tagy": [
+    "obed",
+    "kuracie",
+    "zemiaky",
+    "fitness",
+    "zdrave"
+  ]
+}

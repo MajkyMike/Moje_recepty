@@ -1,0 +1,38 @@
+{
+  "je_jedlo": true,
+  "kategoria": "obed",
+  "obrazok": "obed_hovadzie-plny-tanier-s-hranolkami_216.jpg",
+  "nazov_jedla": "Hovädzie karbonátky so špenátom, tvarohovou nátierkou, hranolkami a šalátom",
+  "cas_pripravy_min": 35,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "400 g hovädzie zadné mleté",
+    "2 ks vajcia",
+    "300 g špenát",
+    "2 ks cibuľa",
+    "250 g tvaroh",
+    "200 g jogurt biely",
+    "400 g zemiaky na hranolky",
+    "200 g hlávkový šalát",
+    "150 g nakladané uhorky",
+    "podľa chuti soľ, korenie, cesnak"
+  ],
+  "priprava": "Mleté mäso zmiešame s vajcsom a korením, vytvarujeme karbonátky a opečieme. Špenát podusíme, cibuľu opražíme. Tvaroh vymiešame s cesnakom. Upečieme hranolky a podávame so šalátom a uhorkami.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 52.5,
+    "sacharidy_g": 48.0,
+    "tuky_g": 22.0,
+    "vlaknina_g": 7.5,
+    "kalorie_kcal": 590
+  },
+  "alergeny": [
+    "mlieko",
+    "vajcia"
+  ],
+  "tagy": [
+    "obed",
+    "vysokobielkovinove",
+    "hovadzie",
+    "fitness"
+  ]
+}

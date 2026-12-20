@@ -1,0 +1,38 @@
+{
+  "je_jedlo": true,
+  "kategoria": "ranajky",
+  "obrazok": "ranajky_ranajkova-plata-s-vajickami-a-zeleninou_232.jpg",
+  "nazov_jedla": "Veľké raňajkové menu: miešané vajíčka, chlieb s maslom, šalát a chia puding",
+  "cas_pripravy_min": 20,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "4 ks vajcia",
+    "4 krajce celozrnný chlieb",
+    "40 g maslo",
+    "1 ks mozzarella",
+    "150 g cherry paradajky",
+    "1 ks uhorka",
+    "4 PL chia semienka",
+    "300 ml mlieko",
+    "100 g jahody"
+  ],
+  "priprava": "Urobte miešané vajíčka a posypte ich syrom. Pripravte chlieb s maslom a jarnou cibuľkou, usmažtevolské oko. Nakrájajte mozzarellu, paradajky a uhorku. Zmiešajte chia semienka s mliekom a navrstvite jahody.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 32.5,
+    "sacharidy_g": 48.0,
+    "tuky_g": 35.0,
+    "vlaknina_g": 9.5,
+    "kalorie_kcal": 650
+  },
+  "alergeny": [
+    "lepok",
+    "mlieko",
+    "vajcia"
+  ],
+  "tagy": [
+    "ranajky",
+    "bohate",
+    "vajcia",
+    "chia"
+  ]
+}

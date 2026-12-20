@@ -1,0 +1,36 @@
+{
+  "je_jedlo": true,
+  "kategoria": "snack",
+  "obrazok": "snack_kakaove-a-skoricove-hniezda_26.jpg",
+  "nazov_jedla": "Kakaové a škoricové osie hniezda",
+  "cas_pripravy_min": 60,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "200 g hladká múka",
+    "100 ml mlieko",
+    "20 g maslo",
+    "1 PL cukor",
+    "10 g kakao",
+    "1 ČL škorica"
+  ],
+  "priprava": "Z múky, mlieka, masla a cukru vypracujeme cesto, necháme vykysnúť. Vyvaľkáme, potrieme kakaom a škoricou, zvinieme do rolády, nakrájame na slimáky a pečieme dozlatista pri 180 °C.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 6.5,
+    "sacharidy_g": 52.0,
+    "tuky_g": 9.2,
+    "vlaknina_g": 3.1,
+    "kalorie_kcal": 315
+  },
+  "alergeny": [
+    "lepok",
+    "mlieko",
+    "vajcia"
+  ],
+  "tagy": [
+    "sladké",
+    "pečené",
+    "dezert",
+    "škorica",
+    "kakao"
+  ]
+}

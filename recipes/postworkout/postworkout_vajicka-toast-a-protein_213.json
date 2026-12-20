@@ -1,0 +1,35 @@
+{
+  "je_jedlo": true,
+  "kategoria": "postworkout",
+  "obrazok": "postworkout_vajicka-toast-a-protein_213.jpg",
+  "nazov_jedla": "Vajcia natvrdo s toastom a gainrom",
+  "cas_pripravy_min": 10,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "8 ks vajcia",
+    "4 ks chlieb na toast",
+    "80 g šunka",
+    "40 g syr",
+    "60 g gainer prášok",
+    "400 ml mlieko"
+  ],
+  "priprava": "Uvarte vajcia natvrdo (cca 10 minút). Pripravte zapekané toasty so šunkou a syrom. Zmiešajte gainer s mliekom v shakeri a podávajte všetko spolu.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 42.5,
+    "sacharidy_g": 55.0,
+    "tuky_g": 22.0,
+    "vlaknina_g": 4.5,
+    "kalorie_kcal": 580
+  },
+  "alergeny": [
+    "lepok",
+    "mlieko",
+    "vajcia"
+  ],
+  "tagy": [
+    "postworkout",
+    "vysokobielkovinove",
+    "rychle",
+    "ranajky"
+  ]
+}

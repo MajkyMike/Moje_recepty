@@ -1,0 +1,27 @@
+{
+  "je_jedlo": false,
+  "kategoria": "obed",
+  "obrazok": "obed_nakup-surovin-na-obed_12.jpg",
+  "nazov_jedla": "Nákupný zoznam potravín",
+  "cas_pripravy_min": 0,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "1 ks čerstvá zelenina",
+    "1 ks ovocie"
+  ],
+  "priprava": "Obrázok zobrazuje nákup rôznych potravín a surovín. Nejedná sa o hotový recept na varenie, preto nie je dostupný žiadny postup prípravy. Potraviny je nutné pred konzumáciou spracovať.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 0.0,
+    "sacharidy_g": 0.0,
+    "tuky_g": 0.0,
+    "vlaknina_g": 0.0,
+    "kalorie_kcal": 0
+  },
+  "alergeny": [],
+  "tagy": [
+    "nakup",
+    "potraviny",
+    "fresh",
+    "surowiny"
+  ]
+}

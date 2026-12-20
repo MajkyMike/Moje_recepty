@@ -1,0 +1,33 @@
+{
+  "je_jedlo": true,
+  "kategoria": "ranajky",
+  "obrazok": "ranajky_vajecna-prazenica-s-chlebom-a-zeleninou_55.jpg",
+  "nazov_jedla": "Praženica s celozrnným chlebom, paradajkami a kvasenou kapustou",
+  "cas_pripravy_min": 10,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "4 ks vajcia",
+    "1 PL maslo",
+    "100 gcherry paradajky",
+    "80 g kyslá kapusta",
+    "2 krajce chlieb"
+  ],
+  "priprava": "Na panvici rozpustíme maslo, pridáme rozšľahané vajcia a miešame do zhustnutia. Podávame s čerstvými paradajkami, kvasenou kapustou a chlebom.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 16.5,
+    "sacharidy_g": 30.2,
+    "tuky_g": 12.8,
+    "vlaknina_g": 4.5,
+    "kalorie_kcal": 290
+  },
+  "alergeny": [
+    "vajcia",
+    "lepok"
+  ],
+  "tagy": [
+    "ranajky",
+    "vajcia",
+    "zdrave",
+    "rýchle"
+  ]
+}

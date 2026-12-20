@@ -1,0 +1,31 @@
+{
+  "je_jedlo": true,
+  "kategoria": "ranajky",
+  "obrazok": "ranajky_kefir-s-jogurtom-a-cucoriedkami_56.jpg",
+  "nazov_jedla": "Jogurtovo-kefírová miska s proteínom a čučoriedkami",
+  "cas_pripravy_min": 5,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "400 g biely jogurt",
+    "200 ml kefír",
+    "60 g proteínový prášok",
+    "200 g čerstvé čučoriedky"
+  ],
+  "priprava": "V miske zmiešajte biely jogurt s kefírom a proteínovým práškom do hladka. Zmes nalejte do misiek a navrch poukladajte čerstvé čučoriedky.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 35.0,
+    "sacharidy_g": 22.0,
+    "tuky_g": 6.0,
+    "vlaknina_g": 4.0,
+    "kalorie_kcal": 285
+  },
+  "alergeny": [
+    "mlieko"
+  ],
+  "tagy": [
+    "ranajky",
+    "protein",
+    "fitness",
+    "rychle"
+  ]
+}

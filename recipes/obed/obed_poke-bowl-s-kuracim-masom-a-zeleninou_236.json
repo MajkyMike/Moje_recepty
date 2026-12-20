@@ -1,0 +1,39 @@
+{
+  "je_jedlo": true,
+  "kategoria": "obed",
+  "obrazok": "obed_poke-bowl-s-kuracim-masom-a-zeleninou_236.jpg",
+  "nazov_jedla": "Poke bowl s kuracím mäsom v sladkokyslej omáčke a zeleninou",
+  "cas_pripravy_min": 30,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "300g kuracie prsia",
+    "150g ryža",
+    "100g edamame",
+    "100g kukurica",
+    "100g mrkva",
+    "100g uhorka",
+    "100g červená repa",
+    "4 PL sladkokyslý ázijský dip",
+    "1 PL sezamové semienka"
+  ],
+  "priprava": "Uvaríme ryžu. Kuracie mäso nakrájame, opečie a premiešame so sladkokyslou omáčkou. Do misiek navrstvíme ryžu, mäso, edamame, kukuricu, nastrúhanú mrkvu, repu a plátky uhoriek. Posypeme sezamom.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 38.5,
+    "sacharidy_g": 75.0,
+    "tuky_g": 12.0,
+    "vlaknina_g": 8.5,
+    "kalorie_kcal": 570
+  },
+  "alergeny": [
+    "sezam",
+    "sója",
+    "lepok"
+  ],
+  "tagy": [
+    "obed",
+    "poke",
+    "zdrave",
+    "kuracie",
+    "azijske"
+  ]
+}

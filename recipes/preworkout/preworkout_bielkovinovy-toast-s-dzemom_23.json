@@ -1,0 +1,28 @@
+{
+  "je_jedlo": true,
+  "kategoria": "preworkout",
+  "obrazok": "preworkout_bielkovinovy-toast-s-dzemom_23.jpg",
+  "nazov_jedla": "Bílý chleba s džemem",
+  "cas_pripravy_min": 2,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "4 ks toastový chlieb",
+    "4 PL ovocný džem"
+  ],
+  "priprava": "Toastový chlieb rovnomerne potrieme ovocným džemom a ihneď podávame ako rýchly zdroj energie pred tréningom.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 4.5,
+    "sacharidy_g": 42.0,
+    "tuky_g": 1.0,
+    "vlaknina_g": 2.0,
+    "kalorie_kcal": 190
+  },
+  "alergeny": [
+    "lepok"
+  ],
+  "tagy": [
+    "preworkout",
+    "snack",
+    "rýchle"
+  ]
+}

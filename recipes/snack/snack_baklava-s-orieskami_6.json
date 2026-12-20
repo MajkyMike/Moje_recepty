@@ -1,0 +1,35 @@
+{
+  "je_jedlo": true,
+  "kategoria": "snack",
+  "obrazok": "snack_baklava-s-orieskami_6.jpg",
+  "nazov_jedla": "Oriešková baklava",
+  "cas_pripravy_min": 45,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "6 ks lístkové alebo filo cesto",
+    "80 g nasekané vlašské orechy",
+    "50 g maslo roztopené",
+    "40 ml med",
+    "1 ČL mletá škorica",
+    "10 g mleté pistácie na ozdobu"
+  ],
+  "priprava": "Cesto potrieme maslom, posypeme orechmi a škoricou, stočíme do rolády, nakrájame a upečieme do zlatista. Po upečení polejeme medom a posypeme pistáciami.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 6.5,
+    "sacharidy_g": 42.0,
+    "tuky_g": 22.0,
+    "vlaknina_g": 3.0,
+    "kalorie_kcal": 390
+  },
+  "alergeny": [
+    "lepok",
+    "mlieko",
+    "orechy"
+  ],
+  "tagy": [
+    "dezert",
+    "sladké",
+    "baklava",
+    "snack"
+  ]
+}

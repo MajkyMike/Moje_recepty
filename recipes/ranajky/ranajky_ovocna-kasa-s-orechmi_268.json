@@ -1,0 +1,36 @@
+{
+  "je_jedlo": true,
+  "kategoria": "ranajky",
+  "obrazok": "ranajky_ovocna-kasa-s-orechmi_268.jpg",
+  "nazov_jedla": "Ovesná kaša s ovocím a pekanovými orechmi",
+  "cas_pripravy_min": 10,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "100g ovsené vločky",
+    "300ml mlieko alebo voda",
+    "1ks jablko",
+    "150g jahody",
+    "100g čučoriedky",
+    "40g pekanové orechy",
+    "2ČL med"
+  ],
+  "priprava": "Ovsené vločky zalejeme vriacim mliekom alebo vodou a necháme 5 minút odstáť. Kašu navrstvíme do misiek, navrch poukladáme nakrájané jablko, jahody, čučoriedky a posypeme pekanovými orechmi. Podľa chuti osladíme medom.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 9.5,
+    "sacharidy_g": 52.0,
+    "tuky_g": 11.0,
+    "vlaknina_g": 8.0,
+    "kalorie_kcal": 340
+  },
+  "alergeny": [
+    "lepok",
+    "orechy"
+  ],
+  "tagy": [
+    "ranajky",
+    "zdrave",
+    "ovocie",
+    "kasa",
+    "vegan"
+  ]
+}

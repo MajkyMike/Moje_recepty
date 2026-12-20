@@ -1,0 +1,36 @@
+{
+  "je_jedlo": true,
+  "kategoria": "ranajky",
+  "obrazok": "ranajky_vajickova-prazenica-s-lososom-a-chlebom_150.jpg",
+  "nazov_jedla": "Vajcova prazenica s uzenym lososom, zeleninou, celozrnnym chlebom a cokoladou",
+  "cas_pripravy_min": 15,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "4 ks vajec",
+    "20 g masla ghee",
+    "100 g uzeného lososa",
+    "4 plátky celozrnného chleba",
+    "150 g paradajok a špenátu",
+    "20 g 85% čokolády"
+  ],
+  "priprava": "Na masle ghee urobíme praženicu s pažitkou. Podávame s uzeným lososom, celozrnným chlebom, čerstvou zeleninou a kúskom 85% čokolády.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 24.5,
+    "sacharidy_g": 32.0,
+    "tuky_g": 22.0,
+    "vlaknina_g": 6.5,
+    "kalorie_kcal": 420
+  },
+  "alergeny": [
+    "lepok",
+    "vajcia",
+    "ryby",
+    "mlieko"
+  ],
+  "tagy": [
+    "ranajky",
+    "losos",
+    "vajcia",
+    "zdrave"
+  ]
+}

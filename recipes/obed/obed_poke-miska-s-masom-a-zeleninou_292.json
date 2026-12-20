@@ -1,0 +1,36 @@
+{
+  "je_jedlo": true,
+  "kategoria": "obed",
+  "obrazok": "obed_poke-miska-s-masom-a-zeleninou_292.jpg",
+  "nazov_jedla": "Zdravá poke miska s hovädzím mäsom a zeleninou",
+  "cas_pripravy_min": 25,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "300 g hovädzie mäso",
+    "150 g edamame fazuľky",
+    "200 g mrkva",
+    "1 ks šalátová uhorka",
+    "100 g červená kapusta",
+    "4 PL sójová omáčka",
+    "2 PL sezamový olej",
+    "2 ks ananás koliesko"
+  ],
+  "priprava": "Mäsné rezance opečiem na panvici so sójovou omáčkou. Zeleninu nakrájam a nastrúham. Do misiek uložím mix zeleniny, edamame, opečené mäso a ananás. Pokvapkám olejom a podávam.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 35.0,
+    "sacharidy_g": 40.0,
+    "tuky_g": 15.0,
+    "vlaknina_g": 8.0,
+    "kalorie_kcal": 420
+  },
+  "alergeny": [
+    "sója",
+    "sezam"
+  ],
+  "tagy": [
+    "obed",
+    "fitness",
+    "zdrave",
+    "mahat"
+  ]
+}

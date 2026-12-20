@@ -1,0 +1,33 @@
+{
+  "je_jedlo": true,
+  "kategoria": "obed",
+  "obrazok": "obed_kuracie-prsia-so-zeleninou-vajickom-a-avokadom_243.jpg",
+  "nazov_jedla": "Kuracie prsia s opečenou cuketou, vajíčkom a avokádom",
+  "cas_pripravy_min": 25,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "300 g kuracích prsí",
+    "1 ks stredná cuketa",
+    "2 ks vajcia",
+    "1 ks avokádo",
+    "2 PL olivového oleja",
+    "soľ a čierne korenie podľa chuti"
+  ],
+  "priprava": "Kuracie prsia ochutíme, ugrilujeme na panvici. Cuketu nakrájame a orestujeme. Vajcia uvaříme na mäkko/natvrdo. Na tanier servírujeme mäso, cuketu, nakrájané vajcia a avokádo.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 38.5,
+    "sacharidy_g": 9.2,
+    "tuky_g": 22.4,
+    "vlaknina_g": 5.1,
+    "kalorie_kcal": 410
+  },
+  "alergeny": [
+    "vajcia"
+  ],
+  "tagy": [
+    "fitness",
+    "nízkosacharidové",
+    "obed",
+    "bezlepkové"
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "je_jedlo": true,
+  "kategoria": "snack",
+  "obrazok": "snack_banan-s-jogurtom-a-malinami_38.jpg",
+  "nazov_jedla": "Nedeľný banánový snack s jogurtom a malinami",
+  "cas_pripravy_min": 5,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "260 g banány",
+    "200 g Milko Grécky jogurt biely 0 % tuku",
+    "120 g maliny",
+    "30 g Frulove in Jelly strawberry AllNutrition",
+    "30 g Peanut Butter smooth GymBeam",
+    "10 g Fitquick Cocoa Zero AllNutrition"
+  ],
+  "priprava": "Banány ošúpeme a prekrojíme pozdĺžne na polovicu. Preložíme na tanier, navrstvíme grécky jogurt, ovocné želé a čerstvé maliny. Ozdobíme arašidovým maslom a posypeme kakaom.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 9.5,
+    "sacharidy_g": 54.0,
+    "tuky_g": 5.5,
+    "vlaknina_g": 6.0,
+    "kalorie_kcal": 326
+  },
+  "alergeny": [
+    "mlieko",
+    "orechy"
+  ],
+  "tagy": [
+    "snack",
+    "sladke",
+    "fitness",
+    "rychly_recept"
+  ]
+}

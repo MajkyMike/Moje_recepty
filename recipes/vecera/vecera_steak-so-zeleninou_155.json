@@ -1,0 +1,31 @@
+{
+  "je_jedlo": true,
+  "kategoria": "vecera",
+  "obrazok": "vecera_steak-so-zeleninou_155.jpg",
+  "nazov_jedla": "Hovädzí steak so zeleninovou zmesou",
+  "cas_pripravy_min": 20,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "400 g hovädzie mäso (steak)",
+    "400 g mrazená alebo čerstvá zelenina (mrkva, brokolica, karfiol)",
+    "2 PL olivový olej",
+    "soľ",
+    "mleté čierne korenie"
+  ],
+  "priprava": "Maso opeceme na panvici z oboch stran dozelena, dochutime solou a korenim. Zeleninu uvarime v pare alebo podusime na panvici domäkka. Podavame steak s teplou zeleninou.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 38.5,
+    "sacharidy_g": 12.0,
+    "tuky_g": 14.2,
+    "vlaknina_g": 5.0,
+    "kalorie_kcal": 330
+  },
+  "alergeny": [],
+  "tagy": [
+    "vecera",
+    "steak",
+    "bielkoviny",
+    "fitness",
+    "nizkosacharidove"
+  ]
+}

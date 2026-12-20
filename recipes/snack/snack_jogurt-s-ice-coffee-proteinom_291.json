@@ -1,0 +1,31 @@
+{
+  "je_jedlo": true,
+  "kategoria": "snack",
+  "obrazok": "snack_jogurt-s-ice-coffee-proteinom_291.jpg",
+  "nazov_jedla": "Jogurt s ľadovým kávovým proteínom",
+  "cas_pripravy_min": 2,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "360 g biely jogurt bez laktózy",
+    "60 g kávový proteínový prášok"
+  ],
+  "priprava": "Biely jogurt dajte do misky. Pridajte kávový proteínový prášok a dôkladne premiešajte, kým nevznikne hladký krém.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 30.0,
+    "sacharidy_g": 12.0,
+    "tuky_g": 3.5,
+    "vlaknina_g": 0.5,
+    "kalorie_kcal": 200
+  },
+  "alergeny": [
+    "mlieko"
+  ],
+  "tagy": [
+    "snack",
+    "fitness",
+    "protein",
+    "kava",
+    "bez laktozy",
+    "jednoduche"
+  ]
+}

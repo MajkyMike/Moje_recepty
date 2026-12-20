@@ -1,0 +1,33 @@
+{
+  "je_jedlo": true,
+  "kategoria": "ranajky",
+  "obrazok": "ranajky_vajicka-so-zeleninou-a-avokadom_160.jpg",
+  "nazov_jedla": "Zeleninový šalát s vajíčkom, avokádom a syrom",
+  "cas_pripravy_min": 10,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "4 ks vajcia",
+    "1 ks avokádo",
+    "150 g olomoucké syrčeky",
+    "200 g paradajky",
+    "150 g zelená paprika"
+  ],
+  "priprava": "Vajcia uvaríme natvrdo a prerežeme na polovicu. Zeleninu nakrájame do misky, pridáme olomoucké syrčeky a očistené avokádo. Premiešame a navrch poukladáme uvarené vajíčka.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 22.5,
+    "sacharidy_g": 9.0,
+    "tuky_g": 18.0,
+    "vlaknina_g": 6.0,
+    "kalorie_kcal": 280
+  },
+  "alergeny": [
+    "vajcia",
+    "mlieko"
+  ],
+  "tagy": [
+    "nízkosacharidové",
+    "keto",
+    "bezlepkové",
+    "šalát"
+  ]
+}

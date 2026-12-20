@@ -1,0 +1,32 @@
+{
+  "je_jedlo": true,
+  "kategoria": "postworkout",
+  "obrazok": "postworkout_kuracie-maso-s-ryzovymi-chlebickami_45.jpg",
+  "nazov_jedla": "Kuracie kúsky s ryžovými chlebíkmi, hubami a čerstvou zeleninou",
+  "cas_pripravy_min": 15,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "300 g kuracích pŕs",
+    "4 ks ryžových chlebíkov",
+    "2 ks veľkých portobello húb",
+    "1 ks červenej papriky",
+    "2 ks stredných paradajok",
+    "1 PL olivového oleja",
+    "štipka soli a korenia"
+  ],
+  "priprava": "Kuracie prsia nakrájajte a opečte na oleji. Huby upečte v rúre. Ryžové chlebíky a čerstvú zeleninu podávajte vedľa mäsa ako rýchly a ľahký fit obed po tréningu.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 32.5,
+    "sacharidy_g": 38.0,
+    "tuky_g": 6.5,
+    "vlaknina_g": 4.2,
+    "kalorie_kcal": 335
+  },
+  "alergeny": [],
+  "tagy": [
+    "fitness",
+    "bezlepkové",
+    "nízkotučné",
+    "postworkout"
+  ]
+}

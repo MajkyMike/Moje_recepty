@@ -1,0 +1,40 @@
+{
+  "je_jedlo": true,
+  "kategoria": "obed",
+  "obrazok": "obed_tuniakovy-steak-s-prilohou_142.jpg",
+  "nazov_jedla": "Sezamový tuniak s cviklou, quinoou a zeleninou",
+  "cas_pripravy_min": 30,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "400 g tuniakový steak",
+    "2 PL biely a čierny sezam",
+    "200 g quinoa",
+    "150 g feta syr",
+    "300 g varená cvikla",
+    "200 g, šalátová uhorka",
+    "200 g brokolica a mrkva",
+    "100 g hranolky",
+    "2 PL olivový olej",
+    "1 PL balzamikový ocot",
+    "soľ a čierne korenie podla chuti"
+  ],
+  "priprava": "Tuniaka obaľte v sezame a opečte z každej strany. Uvarte quinou a zmiešajte s fetou. Cviklu, uhorku, brokolicu a mrkvu pripravte ako prílohu. Podávajte s opečeným tuniakom, balzamikom a hranolkami.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 55.5,
+    "sacharidy_g": 65.0,
+    "tuky_g": 25.0,
+    "vlaknina_g": 12.0,
+    "kalorie_kcal": 710
+  },
+  "alergeny": [
+    "ryby",
+    "mlieko",
+    "sezam"
+  ],
+  "tagy": [
+    "tuniak",
+    "obed",
+    "quinoa",
+    "zdravé"
+  ]
+}

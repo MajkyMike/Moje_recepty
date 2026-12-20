@@ -1,0 +1,37 @@
+{
+  "je_jedlo": true,
+  "kategoria": "ranajky",
+  "obrazok": "ranajky_pecena-ovsena-kasa-s-ovocim_30.jpg",
+  "nazov_jedla": "Cestovná pečenica",
+  "cas_pripravy_min": 25,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "30 g arašidové maslo",
+    "100 g ovsené vločky",
+    "20 g kakao",
+    "50 g proteín",
+    "50 g med",
+    "200 g banány",
+    "60 g skyr",
+    "100 g jahody"
+  ],
+  "priprava": "Ovsené vločky rozmixujeme s kakaom, proteínom, medom a rozmačkaným banánom. Cesto vylejeme do formy a pečieme. Po upečení potrieme skyrom, posypeme jahodami a pridáme arašidové maslo.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 26.5,
+    "sacharidy_g": 62.0,
+    "tuky_g": 11.5,
+    "vlaknina_g": 8.0,
+    "kalorie_kcal": 461
+  },
+  "alergeny": [
+    "lepok",
+    "mlieko",
+    "orechy"
+  ],
+  "tagy": [
+    "ranajky",
+    "pecena ovsena kasa",
+    "sladke",
+    "fitness"
+  ]
+}

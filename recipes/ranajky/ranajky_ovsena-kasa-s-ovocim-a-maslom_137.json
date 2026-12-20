@@ -1,0 +1,40 @@
+{
+  "je_jedlo": true,
+  "kategoria": "ranajky",
+  "obrazok": "ranajky_ovsena-kasa-s-ovocim-a-maslom_137.jpg",
+  "nazov_jedla": "Karamelová ovsená kaša s ovocím, kakaom a arašidovým maslom",
+  "cas_pripravy_min": 10,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "100g ovsené vločky",
+    "20g chia semienka",
+    "300ml kefírové mlieko alebo acidko",
+    "150g černice",
+    "100g broskyne alebo iné ovocie",
+    "2 ČL vanilkový extrakt",
+    "2 ČL flavdrops",
+    "2 PL kakao",
+    "100ml voda",
+    "2 PL arašidové maslo",
+    "1 ČL škorica"
+  ],
+  "priprava": "Vločky, chia semienka a acidko zmiešame a necháme odstáť, ideálne cez noc. Ráno primiešame vanilku a flavdrops. Navrch poukladáme ovocie, polejeme kakaom zmiešaným s vodou, arašidovým maslom a posypeme škoricou.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 18.5,
+    "sacharidy_g": 54.0,
+    "tuky_g": 14.2,
+    "vlaknina_g": 12.0,
+    "kalorie_kcal": 425
+  },
+  "alergeny": [
+    "lepok",
+    "mlieko",
+    "orechy"
+  ],
+  "tagy": [
+    "ranajky",
+    "zdrave",
+    "ovsena_kasa",
+    "fitness"
+  ]
+}

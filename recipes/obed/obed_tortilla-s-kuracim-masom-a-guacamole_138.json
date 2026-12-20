@@ -1,0 +1,35 @@
+{
+  "je_jedlo": true,
+  "kategoria": "obed",
+  "obrazok": "obed_tortilla-s-kuracim-masom-a-guacamole_138.jpg",
+  "nazov_jedla": "Kurací wrap s guacamole a mozzarellou",
+  "cas_pripravy_min": 15,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "2 ks celozrnná tortilla",
+    "300 g kuracie prsia",
+    "150 g guacamole",
+    "120 g light mozzarella",
+    "1 ČL grilovacie korenie",
+    "1 PL olej"
+  ],
+  "priprava": "Kuracie prsia nakrájame, ochutíme korením a opečieme na panvici s olejom dozlatista. Tortilly potrieme guacamole, pridáme nakrájanú mozzarellu, opečené kuracie mäso, zavinuté tortilly opražíme.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 38.5,
+    "sacharidy_g": 42.0,
+    "tuky_g": 14.5,
+    "vlaknina_g": 6.0,
+    "kalorie_kcal": 445
+  },
+  "alergeny": [
+    "lepok",
+    "mlieko"
+  ],
+  "tagy": [
+    "wrap",
+    "kuracie",
+    "guacamole",
+    "obed",
+    "rýchle"
+  ]
+}

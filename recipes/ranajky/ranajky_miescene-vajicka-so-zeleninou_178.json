@@ -1,0 +1,36 @@
+{
+  "je_jedlo": true,
+  "kategoria": "ranajky",
+  "obrazok": "ranajky_miescene-vajicka-so-zeleninou_178.jpg",
+  "nazov_jedla": "Miešané vajcia so zeleninou a kašou",
+  "cas_pripravy_min": 10,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "10 ks vajec",
+    "20 g masla",
+    "200 g čerstvej zeleniny",
+    "100 g ryžovej kaše",
+    "2 odmerky proteínu",
+    "400 ml kokosového mlieka",
+    "2 PL slnečnicových semienok",
+    "4 PL cornflakes"
+  ],
+  "priprava": "Vajcia urobíme na masle ako praženicu. Podávame so zeleninou. Zdomu pripravenú ryžovú kašu zalejeme kokosovým mliekom, pridáme proteín, slnečnicové semienka a cornflakes.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 35.5,
+    "sacharidy_g": 52.0,
+    "tuky_g": 38.2,
+    "vlaknina_g": 5.4,
+    "kalorie_kcal": 690
+  },
+  "alergeny": [
+    "vajcia",
+    "mlieko"
+  ],
+  "tagy": [
+    "ranajky",
+    "vajcia",
+    "fitness",
+    "vysokobielkovinove"
+  ]
+}

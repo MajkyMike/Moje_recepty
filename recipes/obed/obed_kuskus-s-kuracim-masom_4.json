@@ -1,0 +1,38 @@
+{
+  "je_jedlo": true,
+  "kategoria": "obed",
+  "obrazok": "obed_kuskus-s-kuracim-masom_4.jpg",
+  "nazov_jedla": "Kura na paprike s kuskusom",
+  "cas_pripravy_min": 35,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "350 g kuracích pŕs",
+    "150 g celozrnného kuskusu",
+    "1 ks cibule",
+    "2 strúčiky cesnaku",
+    "2 PL mletej červenej papriky",
+    "200 ml smotany na varenie",
+    "200 ml kuracieho vývaru",
+    "2 PL olivového oleja",
+    "soľ a mleté čierne korenie",
+    "čerstvá petržlenová vňať"
+  ],
+  "priprava": "Cibuľu a cesnak orestujeme na oleji, pridáme nakrájané kuracie mäso, opečenie, posypeme paprikou, podlejeme vývarom a dusíme domäkka. Prilejeme smotanu a prevaríme. Podávame s uvareným kuskusom posypaným vňaťou.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 38.5,
+    "sacharidy_g": 48.0,
+    "tuky_g": 14.2,
+    "vlaknina_g": 5.1,
+    "kalorie_kcal": 465
+  },
+  "alergeny": [
+    "lepok",
+    "mlieko"
+  ],
+  "tagy": [
+    "obed",
+    "kura",
+    "kuskus",
+    "slovenská kuchyňa"
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "je_jedlo": true,
+  "kategoria": "ranajky",
+  "obrazok": "ranajky_vajcova-omeleta-s-cviklou-a-kasa_147.jpg",
+  "nazov_jedla": "Vajcova prazenica s cottage syrom, cviklou a sladka ryzova kasa",
+  "cas_pripravy_min": 15,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "12 ks vajec",
+    "200 g cottage syru",
+    "400 g varenej cvikly",
+    "160 g ryžovej a pohánkovej kaše",
+    "400 ml mlieka",
+    "škorica cejlón",
+    "čučoriedky",
+    "zero drops"
+  ],
+  "priprava": "Vajcia rozšľaháme, zmiešame s cottage syrom a urobíme praženicu. Podávame s uvarenou cviklou. Kašu zalejeme horúcim mliekom, pridáme škoricu, čučoriedky a ochutíme zero drops.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 45.5,
+    "sacharidy_g": 65.2,
+    "tuky_g": 22.8,
+    "vlaknina_g": 8.5,
+    "kalorie_kcal": 630
+  },
+  "alergeny": [
+    "vajcia",
+    "mlieko"
+  ],
+  "tagy": [
+    "ranajky",
+    "vysoky_obsah_bielkovin",
+    "fitness",
+    "zdrave"
+  ]
+}

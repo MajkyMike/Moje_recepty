@@ -1,0 +1,35 @@
+{
+  "je_jedlo": true,
+  "kategoria": "ranajky",
+  "obrazok": "ranajky_jogurtova-miska-s-ovocim-a-granolou_222.jpg",
+  "nazov_jedla": "Grécky jogurt bowl s ovocím a granolou",
+  "cas_pripravy_min": 5,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "400 g grécky jogurt",
+    "100 g granola",
+    "2 ks banán",
+    "2 ks kivi",
+    "2 PL med"
+  ],
+  "priprava": "Do misiek navrstvite grécky jogurt. Ošúpte banány a kivi, nakrájajte ich na kúsky a poukladajte na jogurt spolu s granolou. Nakoniec všetko polejte medom.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 18.5,
+    "sacharidy_g": 62.0,
+    "tuky_g": 12.0,
+    "vlaknina_g": 6.5,
+    "kalorie_kcal": 420
+  },
+  "alergeny": [
+    "mlieko",
+    "lepok",
+    "orechy"
+  ],
+  "tagy": [
+    "ranajky",
+    "zdrave",
+    "rychle",
+    "vegetarianske",
+    "sladke"
+  ]
+}

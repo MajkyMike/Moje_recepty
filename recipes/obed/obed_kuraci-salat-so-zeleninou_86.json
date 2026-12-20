@@ -1,0 +1,31 @@
+{
+  "je_jedlo": true,
+  "kategoria": "obed",
+  "obrazok": "obed_kuraci-salat-so-zeleninou_86.jpg",
+  "nazov_jedla": "Buffetový kurací šalát so zeleninou",
+  "cas_pripravy_min": 10,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "400g kuracie mäso z bufetu",
+    "300g šalátová uhorka",
+    "200g paradajky",
+    "150g červená kapusta",
+    "2PL dressing alebo omáčka"
+  ],
+  "priprava": "Zeleninu umyjeme a nakrájame na menšie kúsky. Pridáme pripravené kuracie mäso z bufetu, premiešame a podľa chuti dochutíme omáčkou.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 60.0,
+    "sacharidy_g": 12.0,
+    "tuky_g": 10.0,
+    "vlaknina_g": 5.0,
+    "kalorie_kcal": 400
+  },
+  "alergeny": [],
+  "tagy": [
+    "fitness",
+    "obed",
+    "nízkokalorické",
+    "vysokobielkovinové",
+    "šalát"
+  ]
+}

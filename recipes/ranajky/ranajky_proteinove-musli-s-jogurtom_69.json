@@ -1,0 +1,33 @@
+{
+  "je_jedlo": true,
+  "kategoria": "ranajky",
+  "obrazok": "ranajky_proteinove-musli-s-jogurtom_69.jpg",
+  "nazov_jedla": "Proteínová miska s müsli a banánom",
+  "cas_pripravy_min": 5,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "30g čokoládový proteín",
+    "300g biely jogurt",
+    "20g chia semienka",
+    "60g müsli",
+    "2 ks banán"
+  ],
+  "priprava": "V miske zmiešame biely jogurt s čokoládovým proteínom a chia semienkami. Na vrch pridáme müsli a na kolieska nakrájaný banán. Ihneď podávame ako chutné a rýchle raňajky.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 22.5,
+    "sacharidy_g": 42.0,
+    "tuky_g": 8.0,
+    "vlaknina_g": 6.5,
+    "kalorie_kcal": 320
+  },
+  "alergeny": [
+    "mlieko",
+    "lepok"
+  ],
+  "tagy": [
+    "ranajky",
+    "protein",
+    "musli",
+    "rychle"
+  ]
+}

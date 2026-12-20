@@ -1,0 +1,34 @@
+{
+  "je_jedlo": true,
+  "kategoria": "ranajky",
+  "obrazok": "ranajky_ovsena-kasa-s-ostruzinami_118.jpg",
+  "nazov_jedla": "Cernicová ovsená kaša",
+  "cas_pripravy_min": 10,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "100 g ovsené vločky",
+    "300 ml mlieko",
+    "200 ml voda",
+    "100 g čerstvé černice",
+    "2 ČL med",
+    "30 g proteínový prášok vanilkový"
+  ],
+  "priprava": "Ovsené vločky zalejeme mliekom a vodou, uvariť do zhustnutia. Vmiešame proteín a med. Kašu ozdobíme čerstvými černicami a podávame.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 18.5,
+    "sacharidy_g": 52.0,
+    "tuky_g": 5.2,
+    "vlaknina_g": 7.8,
+    "kalorie_kcal": 325
+  },
+  "alergeny": [
+    "lepok",
+    "mlieko"
+  ],
+  "tagy": [
+    "ranajky",
+    "ovsena kasa",
+    "cernice",
+    "zdrave"
+  ]
+}

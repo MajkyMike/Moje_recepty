@@ -1,0 +1,31 @@
+{
+  "je_jedlo": true,
+  "kategoria": "postworkout",
+  "obrazok": "postworkout_kuracie-maso-s-ryzou-a-hraskom_298.jpg",
+  "nazov_jedla": "Kuracie prsia s ryžou a hráškom",
+  "cas_pripravy_min": 25,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "400 g kuracie prsia",
+    "200 g ryža",
+    "100 g mrazený hrášok",
+    "2 PL olej",
+    "štipka soli",
+    "štipka mletého čierneho korenia"
+  ],
+  "priprava": "Uvaríme ryžu s hráškom v osolenej vode. Kuracie prsia nakrájame na kocky, ochutíme korením a soľou, opečiem na oleji dozlatista. Servírujeme spolu na tanier.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 42.5,
+    "sacharidy_g": 55.0,
+    "tuky_g": 7.5,
+    "vlaknina_g": 4.0,
+    "kalorie_kcal": 465
+  },
+  "alergeny": [],
+  "tagy": [
+    "fitness",
+    "kuracie",
+    "obed",
+    "bezlepok"
+  ]
+}

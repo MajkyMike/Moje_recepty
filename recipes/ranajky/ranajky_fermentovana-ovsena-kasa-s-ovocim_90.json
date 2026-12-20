@@ -1,0 +1,36 @@
+{
+  "je_jedlo": true,
+  "kategoria": "ranajky",
+  "obrazok": "ranajky_fermentovana-ovsena-kasa-s-ovocim_90.jpg",
+  "nazov_jedla": "Fermentovaná ranná ovsená kaša s ovocím",
+  "cas_pripravy_min": 5,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "100 g ovsených vločiek",
+    "20 g chia semienok",
+    "300 ml acidka",
+    "200 g gréckeho jogurtu",
+    "150 g mrazeného ovocia",
+    "100 g malín",
+    "10 kvapiek flavdrops"
+  ],
+  "priprava": "Vločky, chia semienka a acidko zmiešame a necháme cez noc v chladničke. Ráno rozdelíme do dvoch misiek, navrstvíme grécky jogurt, mrazené ovocie a maliny.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 18.5,
+    "sacharidy_g": 52.0,
+    "tuky_g": 8.2,
+    "vlaknina_g": 9.5,
+    "kalorie_kcal": 355
+  },
+  "alergeny": [
+    "lepok",
+    "mlieko"
+  ],
+  "tagy": [
+    "ranajky",
+    "zdrave",
+    "fitness",
+    "rychle",
+    "bez_varenia"
+  ]
+}

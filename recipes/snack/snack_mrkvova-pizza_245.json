@@ -1,0 +1,33 @@
+{
+  "je_jedlo": true,
+  "kategoria": "snack",
+  "obrazok": "snack_mrkvova-pizza_245.jpg",
+  "nazov_jedla": "Mrkvovo-mozzarellová pizza",
+  "cas_pripravy_min": 25,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "200 g strúhanej mrkvy",
+    "150 g strúhanej mozzarelly",
+    "1 ks vajce",
+    "štipka soli",
+    "štipka oregana"
+  ],
+  "priprava": "Zmiešajte strúhanú mrkvu, mozzarellu, vajce, soľ a oregano. Zmes roztlačte na plech s papierom na pečenie do tvaru placky. Pečte pri 200 °C asi 20 minút do zlatista.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 14.5,
+    "sacharidy_g": 6.8,
+    "tuky_g": 11.2,
+    "vlaknina_g": 2.5,
+    "kalorie_kcal": 185
+  },
+  "alergeny": [
+    "mlieko",
+    "vajcia"
+  ],
+  "tagy": [
+    "pizza",
+    "snack",
+    "nízkosacharidové",
+    "bezlepok"
+  ]
+}

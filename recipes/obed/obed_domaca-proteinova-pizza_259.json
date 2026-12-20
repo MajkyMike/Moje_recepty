@@ -1,0 +1,33 @@
+{
+  "je_jedlo": true,
+  "kategoria": "obed",
+  "obrazok": "obed_domaca-proteinova-pizza_259.jpg",
+  "nazov_jedla": "Rýchla fitness pizza",
+  "cas_pripravy_min": 15,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "2 ks tortilla alebo pizzový základ",
+    "100 g pretlak z paradajok",
+    "160 g šunka s vysokým obsahom mäsa",
+    "100 g nízkotučný syr alebo high-protein syr",
+    "100 g kukurica"
+  ],
+  "priprava": "Tortilly potrieme paradajkovým pretlakom, poukladáme šunku, kukuricu a posypeme syrom. Pečieme v rúre vyhriatej na 200 °C približne 10 až 12 minút, kým sa syr neroztečie.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 42.18,
+    "sacharidy_g": 43.0,
+    "tuky_g": 13.08,
+    "vlaknina_g": 5.0,
+    "kalorie_kcal": 450
+  },
+  "alergeny": [
+    "lepok",
+    "mlieko"
+  ],
+  "tagy": [
+    "pizza",
+    "fitness",
+    "rýchly obed",
+    "high protein"
+  ]
+}

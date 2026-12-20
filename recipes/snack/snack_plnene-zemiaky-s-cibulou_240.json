@@ -1,0 +1,33 @@
+{
+  "je_jedlo": true,
+  "kategoria": "snack",
+  "obrazok": "snack_plnene-zemiaky-s-cibulou_240.jpg",
+  "nazov_jedla": "Plnené pečené zemiaky s majonézou a praženou cibulkou",
+  "cas_pripravy_min": 30,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "2 ks stredné zemiaky",
+    "4 PL majonéza",
+    "2 PL pražená cibuľka",
+    "1 ks jarná cibuľka",
+    "štipka paprika mletá",
+    "soľ podľa chuti"
+  ],
+  "priprava": "Upečte zemiaky v celku. Rozkrojte ich, vydlabejte trochu vnútra, zmiešajte s majonézou a naplňte späť. Ozdobte praženou a jarnou cibuľkou a posypte mletou paprikou.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 3.5,
+    "sacharidy_g": 25.0,
+    "tuky_g": 18.0,
+    "vlaknina_g": 3.0,
+    "kalorie_kcal": 280
+  },
+  "alergeny": [
+    "vajcia",
+    "lepok"
+  ],
+  "tagy": [
+    "snack",
+    "zemiaky",
+    "rýchle"
+  ]
+}

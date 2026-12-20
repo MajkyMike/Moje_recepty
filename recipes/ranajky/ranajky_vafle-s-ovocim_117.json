@@ -1,0 +1,35 @@
+{
+  "je_jedlo": true,
+  "kategoria": "ranajky",
+  "obrazok": "ranajky_vafle-s-ovocim_117.jpg",
+  "nazov_jedla": "Wafle z ryžovej múky",
+  "cas_pripravy_min": 20,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "160 g ryžová múka",
+    "2 ks vajce",
+    "200 ml mlieko",
+    "1 ČL prášok do pečiva",
+    "1 PL med",
+    "ovocie a biely jogurt na ozdobenie"
+  ],
+  "priprava": "Vajcia vyšľaháme s medom, pridáme mlieko a ryžovú múku zmiešanú s práškom do pečiva. Vzniknuté cesto poriadne premiešame a pečieme vo vaflovači dozlatista. Podávame s jogurtom a ovocím.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 10.5,
+    "sacharidy_g": 52.0,
+    "tuky_g": 5.2,
+    "vlaknina_g": 3.1,
+    "kalorie_kcal": 295
+  },
+  "alergeny": [
+    "lepok",
+    "mlieko",
+    "vajcia"
+  ],
+  "tagy": [
+    "wafle",
+    "ranajky",
+    "sladke",
+    "bezlepku"
+  ]
+}

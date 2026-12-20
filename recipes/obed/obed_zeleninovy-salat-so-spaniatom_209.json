@@ -1,0 +1,32 @@
+{
+  "je_jedlo": true,
+  "kategoria": "obed",
+  "obrazok": "obed_zeleninovy-salat-so-spaniatom_209.jpg",
+  "nazov_jedla": "Rýchly čerstvý šalát so špenátom, paprikou a paradajkami",
+  "cas_pripravy_min": 5,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "120 g baby špenátu",
+    "100 g rukoly",
+    "2 ks stredne veľké paradajky",
+    "1 ks žltá paprika",
+    "2 PL olivový olej",
+    "štipka soli"
+  ],
+  "priprava": "Umyte baby špenát, rukolu, paradajky a papriku. Zeleninu nakrájajte na menšie kúsky, zmiešajte v miske, pokvapkajte olivovým olejom, osoľte podľa chuti a dobre premiešajte.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 2.5,
+    "sacharidy_g": 7.0,
+    "tuky_g": 7.0,
+    "vlaknina_g": 3.5,
+    "kalorie_kcal": 95
+  },
+  "alergeny": [],
+  "tagy": [
+    "šalát",
+    "zdravé",
+    "rýchle",
+    "vegan",
+    "nízkokalorické"
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "je_jedlo": true,
+  "kategoria": "ranajky",
+  "obrazok": "ranajky_ovsena-kasa-s-ovocim-a-medom_167.jpg",
+  "nazov_jedla": "Proteínová ovsená kaša s ovocím a orieškovým maslom",
+  "cas_pripravy_min": 10,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "100 g ovsené vločky",
+    "400 ml mlieko",
+    "60 g proteínový prášok",
+    "100 g mrazené lesné ovocie",
+    "2 PL orieškové maslo",
+    "2 ČL med"
+  ],
+  "priprava": "Ovsené vločky zalejeme mliekom a uvaríme na kašu. Vmiešame proteín. Nalejeme do misiek, ozdobíme lesným ovocím, prelejeme orieškovým maslom a medom.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 25.0,
+    "sacharidy_g": 48.0,
+    "tuky_g": 10.5,
+    "vlaknina_g": 7.0,
+    "kalorie_kcal": 380
+  },
+  "alergeny": [
+    "lepok",
+    "mlieko",
+    "orechy"
+  ],
+  "tagy": [
+    "ranajky",
+    "kaša",
+    "sladke",
+    "fitness",
+    "rychle"
+  ]
+}

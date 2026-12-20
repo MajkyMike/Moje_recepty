@@ -1,0 +1,40 @@
+{
+  "je_jedlo": true,
+  "kategoria": "ranajky",
+  "obrazok": "ranajky_kokosova-ovsena-kasa-s-ovocim_61.jpg",
+  "nazov_jedla": "Kokosová ovsená kaša s vaječnými bielkami a ovocím",
+  "cas_pripravy_min": 15,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "100 g ovsené vločky",
+    "200 ml kokosové mlieko",
+    "200 ml vody",
+    "100 ml vaječné bielka",
+    "20 g pufovaná pšenica v mede",
+    "100 g grécky jogurt",
+    "10 g kolagén",
+    "150 g čerstvé ovocie",
+    "30 g strúhaný kokos",
+    "20 g mandle"
+  ],
+  "priprava": "Ovsené vločky uvaríme v zmesi kokosového mlieka a vody. Pred koncom varenia primiešame vaječné bielka a krátko povaríme. Kašu navrstvíme do misky, doplníme gréckym jogurtom s kolagénom, ovocím, kokosom, pufovanou pšenico",
+  "makra_1_porcia": {
+    "bielkoviny_g": 22.5,
+    "sacharidy_g": 48.0,
+    "tuky_g": 16.0,
+    "vlaknina_g": 8.5,
+    "kalorie_kcal": 420
+  },
+  "alergeny": [
+    "lepok",
+    "mlieko",
+    "vajcia",
+    "orechy"
+  ],
+  "tagy": [
+    "ranajky",
+    "kaša",
+    "fitness",
+    "zdravé"
+  ]
+}

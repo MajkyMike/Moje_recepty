@@ -1,0 +1,35 @@
+{
+  "je_jedlo": true,
+  "kategoria": "obed",
+  "obrazok": "obed_kuracie-s-ryzou-a-zeleninou_27.jpg",
+  "nazov_jedla": "Vybalansované fit vyprážané kuracie s ryžou a salsou",
+  "cas_pripravy_min": 25,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "300 g kuracie prsia",
+    "150 g ryža basmati",
+    "1 ks červená paprika",
+    "1 ks uhorka",
+    "50 g kešu oriešky",
+    "2 PL olivový olej",
+    "1 ČL sezamové semienka"
+  ],
+  "priprava": "Uvaríme ryžu. Kuracie mäso nakrájame a orestujeme s kešu orieškami. Zeleninu nakrájame nadrobno na salsu. Všetko naservírujeme na tanier v správnom pomere.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 35.5,
+    "sacharidy_g": 55.0,
+    "tuky_g": 14.2,
+    "vlaknina_g": 6.8,
+    "kalorie_kcal": 490
+  },
+  "alergeny": [
+    "orechy",
+    "sezam"
+  ],
+  "tagy": [
+    "fit",
+    "obed",
+    "vybalansovane",
+    "zdrave"
+  ]
+}

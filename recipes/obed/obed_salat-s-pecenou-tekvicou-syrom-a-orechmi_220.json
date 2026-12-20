@@ -1,0 +1,37 @@
+{
+  "je_jedlo": true,
+  "kategoria": "obed",
+  "obrazok": "obed_salat-s-pecenou-tekvicou-syrom-a-orechmi_220.jpg",
+  "nazov_jedla": "Teplý šalát s pečenou tekvicou, hruškou a modrým syrom",
+  "cas_pripravy_min": 35,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "400 g hokkaido tekvice",
+    "2 ks zrelé hrušky",
+    "100 g šalátové listy",
+    "80 g syr s modrou plesňou",
+    "50 g pekanové orechy",
+    "2 PL olivový olej",
+    "1 PL med",
+    "1 PL dijonská horčica",
+    "soľ a čierne korenie podla chuti"
+  ],
+  "priprava": "Tekvicu a hrušky nakrájame, polejeme olejom a upečieme do mäkka pri 200 °C. Na šalátové listy navrstvíme upečenú zmes, posypeme nasekanými orechmi a rozdrobeným syrom. Pokvapkáme dresingom z medu a horčice.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 9.5,
+    "sacharidy_g": 38.2,
+    "tuky_g": 24.1,
+    "vlaknina_g": 7.3,
+    "kalorie_kcal": 415
+  },
+  "alergeny": [
+    "mlieko",
+    "orechy"
+  ],
+  "tagy": [
+    "šalát",
+    "tekvica",
+    "vegetariánske",
+    "zdravé"
+  ]
+}

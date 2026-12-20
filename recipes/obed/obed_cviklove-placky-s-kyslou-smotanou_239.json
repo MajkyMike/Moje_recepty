@@ -1,0 +1,40 @@
+{
+  "je_jedlo": true,
+  "kategoria": "obed",
+  "obrazok": "obed_cviklove-placky-s-kyslou-smotanou_239.jpg",
+  "nazov_jedla": "Cviklové placky s kyslou smotanou a restovanou zeleninou",
+  "cas_pripravy_min": 35,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "400 g cvikly",
+    "2 ks vajce",
+    "4 PL hladká múka",
+    "2 strúčiky cesnaku",
+    "200 g kyslá smotana",
+    "1 ks mrkva",
+    "2 PL olivový olej",
+    "1 zväzok jarná cibuľka",
+    "soľ",
+    "mleté čierne korenie"
+  ],
+  "priprava": "Ošúpanú cviklu nastrúhajte, pridajte vajcia, múku, pretlačený cesnak, soľ a korenie. Vymiešajte cesto a na oleji upečte placky. Podávajte s kyslou smotanou, restovanou mrkvou a jarnou cibuľkou.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 11.5,
+    "sacharidy_g": 32.0,
+    "tuky_g": 14.2,
+    "vlaknina_g": 6.5,
+    "kalorie_kcal": 290
+  },
+  "alergeny": [
+    "lepok",
+    "mlieko",
+    "vajcia"
+  ],
+  "tagy": [
+    "cvikla",
+    "placky",
+    "vegetariánske",
+    "obed",
+    "zdravé"
+  ]
+}

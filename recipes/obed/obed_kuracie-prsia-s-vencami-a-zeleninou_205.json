@@ -1,0 +1,38 @@
+{
+  "je_jedlo": true,
+  "kategoria": "obed",
+  "obrazok": "obed_kuracie-prsia-s-vencami-a-zeleninou_205.jpg",
+  "nazov_jedla": "Kuracie prsia s tofu praženicou a čerstvou zeleninou",
+  "cas_pripravy_min": 20,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "400 g kuracie prsia",
+    "360 g tofu",
+    "4 ks vajcia",
+    "2 PL olivový olej",
+    "2 ks rajčina",
+    "1 ks cibuľa",
+    "1 ČL soľ",
+    "1 PL petržlenová vňať",
+    "2 strúčiky cesnak"
+  ],
+  "priprava": "Kuracie prsia opečieme s cesnakom a koreninami. Na panvici rozohrejeme olej, pridáme rozdrobené tofu a vajíčka, osolíme a spoločne pražíme dozlatista. Podávame s nakrájanou zeleninou a posypané petržlenovou vňaťou.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 52.0,
+    "sacharidy_g": 9.0,
+    "tuky_g": 18.0,
+    "vlaknina_g": 3.0,
+    "kalorie_kcal": 418
+  },
+  "alergeny": [
+    "vajcia",
+    "sója"
+  ],
+  "tagy": [
+    "vysokobielkovinové",
+    "bezlepkové",
+    "fitness",
+    "obed",
+    "nízkosacharidové"
+  ]
+}

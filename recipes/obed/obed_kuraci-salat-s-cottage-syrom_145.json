@@ -1,0 +1,37 @@
+{
+  "je_jedlo": true,
+  "kategoria": "obed",
+  "obrazok": "obed_kuraci-salat-s-cottage-syrom_145.jpg",
+  "nazov_jedla": "Kurací šalát s cottage syrom a jogurtovým dresingom",
+  "cas_pripravy_min": 20,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "350 g kuracie prsia surové",
+    "180 g cottage cheese s pažitkou Sabi",
+    "150 g jogurt nízkoetučný biely Sabi",
+    "5 g cesnak",
+    "30 g cibuľka jarná",
+    "50 g pekingská kapusta",
+    "100 g paradajky cherry",
+    "5 ml olej olivový extra panenský",
+    "10 g Grana padano strúhaný syr"
+  ],
+  "priprava": "Kuracie prsia opečieme na oleji a nakrájame. Zmiešame cottage, jogurt, cesnak, jarnú cibuľku, kapustu a paradajky. Na šalát navrstvíme kuracie mäso a posypeme syrom Grana padano.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 58.5,
+    "sacharidy_g": 9.9,
+    "tuky_g": 10.95,
+    "vlaknina_g": 1.5,
+    "kalorie_kcal": 368
+  },
+  "alergeny": [
+    "mlieko"
+  ],
+  "tagy": [
+    "šalát",
+    "kuracie mäso",
+    "fitness",
+    "nízkosacharidové",
+    "obed"
+  ]
+}

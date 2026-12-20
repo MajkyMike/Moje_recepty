@@ -1,0 +1,36 @@
+{
+  "je_jedlo": true,
+  "kategoria": "ranajky",
+  "obrazok": "ranajky_tofiee-ovsena-kasa_84.jpg",
+  "nazov_jedla": "Toffee ovsená kaša s ovocím a arašidovým maslom",
+  "cas_pripravy_min": 10,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "100 g ovsené vločky",
+    "350 ml mlieko",
+    "1 ks banán",
+    "50 g maliny",
+    "2 PL arašidové maslo",
+    "2 PL džem bez cukru",
+    "1 ČL škorica"
+  ],
+  "priprava": "Ovsené vločky uvaríme v mlieku do kaše. Nalejeme do misky, navrch poukladáme plátky banánu, maliny, džem, arašidové maslo a posypeme škoricou.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 14.5,
+    "sacharidy_g": 52.0,
+    "tuky_g": 11.0,
+    "vlaknina_g": 8.0,
+    "kalorie_kcal": 365
+  },
+  "alergeny": [
+    "lepok",
+    "mlieko",
+    "orechy"
+  ],
+  "tagy": [
+    "ovsená kaša",
+    "raňajky",
+    "sladké",
+    "zdravé"
+  ]
+}

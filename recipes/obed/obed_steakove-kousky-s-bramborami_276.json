@@ -1,0 +1,36 @@
+{
+  "je_jedlo": true,
+  "kategoria": "obed",
+  "obrazok": "obed_steakove-kousky-s-bramborami_276.jpg",
+  "nazov_jedla": "Cesnakové steakové kúty s chrumkavými zemiakmi",
+  "cas_pripravy_min": 35,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "400 g hovädzej sviečkovice alebo roštenky",
+    "400 g zemiakov",
+    "2 PL masla",
+    "3 strúčiky cesnaku",
+    "1 PL olivového oleja",
+    "1 ČL mletej papriky",
+    "soľ a čierne korenie podľa chuti",
+    "čerstvá petržlenová vňať"
+  ],
+  "priprava": "Zemiaky nakrájajte, ochuťte a upečte do chrumkava. Mäso nakrájajte na kocky, opečte na panvici, pridajte maslo a prelisovaný cesnak. Zmiešajte so zemiakmi, posypte vňaťou a podávajte.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 38.5,
+    "sacharidy_g": 42.0,
+    "tuky_g": 18.2,
+    "vlaknina_g": 4.5,
+    "kalorie_kcal": 480
+  },
+  "alergeny": [
+    "mlieko"
+  ],
+  "tagy": [
+    "obed",
+    "mäso",
+    "zemiaky",
+    "fitness",
+    "vysokobielkovinové"
+  ]
+}

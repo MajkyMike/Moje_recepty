@@ -1,0 +1,35 @@
+{
+  "je_jedlo": true,
+  "kategoria": "ranajky",
+  "obrazok": "ranajky_skrabane-vajicka-s-avokadom_140.jpg",
+  "nazov_jedla": "Praženica na kváskovom chlebe s avokádom a šalátom",
+  "cas_pripravy_min": 15,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "4 ks vajcia",
+    "2 plátky kváskový chlieb",
+    "1 ks avokádo",
+    "50 g ľadový šalát a rukola",
+    "1 PL maslo",
+    "1 ČL pažítka",
+    "štipka soli a čierne korenie"
+  ],
+  "priprava": "Na panvici rozpustíme maslo, pridáme rozšľahané vajcia a za stáleho miešania pripravíme jemnú praženicu. Chlieb opražíme nasucho. Na tanier uložíme chlieb, navrstvíme praženicu, posypeme pažítkou a podávame s avokádom a",
+  "makra_1_porcia": {
+    "bielkoviny_g": 14.5,
+    "sacharidy_g": 28.0,
+    "tuky_g": 22.0,
+    "vlaknina_g": 6.5,
+    "kalorie_kcal": 360
+  },
+  "alergeny": [
+    "lepok",
+    "vajcia"
+  ],
+  "tagy": [
+    "ranajky",
+    "vajcia",
+    "avokado",
+    "zdrave"
+  ]
+}

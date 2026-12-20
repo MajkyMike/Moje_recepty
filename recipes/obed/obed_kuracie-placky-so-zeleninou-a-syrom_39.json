@@ -1,0 +1,37 @@
+{
+  "je_jedlo": true,
+  "kategoria": "obed",
+  "obrazok": "obed_kuracie-placky-so-zeleninou-a-syrom_39.jpg",
+  "nazov_jedla": "Mleté kuracie placky s kukuricou, kimchi a šalátom",
+  "cas_pripravy_min": 30,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "400 g mleté kuracie prsia",
+    "100 g podrvené kukuričné placky",
+    "20 g ghee maslo",
+    "štipka soli",
+    "200 g kimchi",
+    "150 g paradajky",
+    "100 g kyslá kapusta",
+    "80 g syr",
+    "100 g klíčky"
+  ],
+  "priprava": "Zmiešajte mleté kuracie prsia, podrvené kukuričné placky a soľ. Vytvarujte placky a opečte ich na ghee masle dozlatista. Podávajte s kimchi, čerstvou zeleninou, kyslou kapustou, klíčkami a syrom.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 55.0,
+    "sacharidy_g": 40.0,
+    "tuky_g": 25.0,
+    "vlaknina_g": 8.0,
+    "kalorie_kcal": 615
+  },
+  "alergeny": [
+    "mlieko"
+  ],
+  "tagy": [
+    "omad",
+    "obed",
+    "kuracie_maso",
+    "bezlepku",
+    "vysoky_obsah_bielkovin"
+  ]
+}

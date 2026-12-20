@@ -1,0 +1,34 @@
+{
+  "je_jedlo": true,
+  "kategoria": "ranajky",
+  "obrazok": "ranajky_proteinova-kasa-s-orieskami-a-bananom_293.jpg",
+  "nazov_jedla": "Proteínová ovsená kaša s kešu orechmi a kefírom",
+  "cas_pripravy_min": 10,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "120 g ovsených vločiek",
+    "400 ml kefírového mlieka",
+    "60 g proteínového prášku",
+    "40 g kešu orechov",
+    "2 ks banánu"
+  ],
+  "priprava": "Ovsené vločky zalejeme kefírovým mliekom a zohrejeme. Vmiešame proteínový prášok, na záver ozdobíme nakrájaným banánom a kešu orechmi.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 35.0,
+    "sacharidy_g": 65.0,
+    "tuky_g": 14.0,
+    "vlaknina_g": 8.5,
+    "kalorie_kcal": 530
+  },
+  "alergeny": [
+    "lepok",
+    "mlieko",
+    "orechy"
+  ],
+  "tagy": [
+    "ranajky",
+    "fitness",
+    "proteine",
+    "rychle"
+  ]
+}

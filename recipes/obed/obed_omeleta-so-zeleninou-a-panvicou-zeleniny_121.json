@@ -1,0 +1,36 @@
+{
+  "je_jedlo": true,
+  "kategoria": "obed",
+  "obrazok": "obed_omeleta-so-zeleninou-a-panvicou-zeleniny_121.jpg",
+  "nazov_jedla": "Vajcova omleta s dusenou zeleninou a salatom",
+  "cas_pripravy_min": 25,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "4 ks vajcia",
+    "200 g čerstvý špenát",
+    "2 ks paradajky",
+    "100 g brokolica",
+    "100 g uhorka",
+    "1 ks kaleráb",
+    "1 PL olivový olej",
+    "štipka soli",
+    "štipka čierne korenie"
+  ],
+  "priprava": "Na panvici orestujeme špenát a paradajky. V miske rozšľaháme vajcia, urobíme omletu a podávame so zeleninovým šalátom a sparenou brokolicou.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 18.5,
+    "sacharidy_g": 12.0,
+    "tuky_g": 14.2,
+    "vlaknina_g": 6.5,
+    "kalorie_kcal": 245
+  },
+  "alergeny": [
+    "vajcia"
+  ],
+  "tagy": [
+    "fitness",
+    "obed",
+    "nízkosacharidové",
+    "zdravé"
+  ]
+}

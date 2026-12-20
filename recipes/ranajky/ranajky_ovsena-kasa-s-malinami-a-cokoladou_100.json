@@ -1,0 +1,39 @@
+{
+  "je_jedlo": true,
+  "kategoria": "ranajky",
+  "obrazok": "ranajky_ovsena-kasa-s-malinami-a-cokoladou_100.jpg",
+  "nazov_jedla": "Ovsená kaša s ovocím, čokoládou a arašidovým maslom",
+  "cas_pripravy_min": 10,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "100 g ovsené vločky",
+    "20 g chia semienka",
+    "300 ml mlieko alebo voda",
+    "200 g maliny a jahody",
+    "200 g biely jogurt alebo kefír",
+    "40 g 85% čokoláda",
+    "2 PL arašidové maslo",
+    "2 PL jahodový džem bez cukru",
+    "10 kvapiek flavdrops"
+  ],
+  "priprava": "Ovsené vločky uvaríme s mliekom a chia semienkami do zhustnutia. Primiešame flavdrops. Kašu navrstvíme do misiek, ozdobíme bielym jogurtom, ovocím, kouskami čokolády, arašidovým maslom a džemom.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 18.5,
+    "sacharidy_g": 52.0,
+    "tuky_g": 16.0,
+    "vlaknina_g": 11.0,
+    "kalorie_kcal": 435
+  },
+  "alergeny": [
+    "lepok",
+    "mlieko",
+    "orechy"
+  ],
+  "tagy": [
+    "ovsena kasa",
+    "ranajky",
+    "zdrave",
+    "sladke",
+    "fitness"
+  ]
+}

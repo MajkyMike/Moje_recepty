@@ -1,0 +1,37 @@
+{
+  "je_jedlo": true,
+  "kategoria": "ranajky",
+  "obrazok": "ranajky_cuketova-kasa-s-ovocim_105.jpg",
+  "nazov_jedla": "Cuketová kaša s proteínom, bielym jogurtom a ovocím",
+  "cas_pripravy_min": 15,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "120g ovsené vločky",
+    "200g strúhaná cuketa",
+    "60g čokoládový proteín",
+    "400ml mlieko",
+    "150g biely jogurt",
+    "20g 85% čokoláda",
+    "100g ringloty",
+    "60g ríbezle"
+  ],
+  "priprava": "Ovsené vločky uvaríme s mliekom, strúhanou cuketou a proteínom do zhustnutia. Kašu navrstvíme do misiek, ozdobíme bielym jogurtom, skaramelizovanými ringlotami, ríbezlami a kúskami čokolády.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 32.5,
+    "sacharidy_g": 52.0,
+    "tuky_g": 11.2,
+    "vlaknina_g": 9.5,
+    "kalorie_kcal": 435
+  },
+  "alergeny": [
+    "lepok",
+    "mlieko"
+  ],
+  "tagy": [
+    "ranajky",
+    "cuketa",
+    "zdrave",
+    "fit",
+    "sladke"
+  ]
+}

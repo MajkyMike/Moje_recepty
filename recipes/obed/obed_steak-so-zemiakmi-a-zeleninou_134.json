@@ -1,0 +1,32 @@
+{
+  "je_jedlo": true,
+  "kategoria": "obed",
+  "obrazok": "obed_steak-so-zemiakmi-a-zeleninou_134.jpg",
+  "nazov_jedla": "Hovädzí steak s pečenými zemiakmi a grilovanou zeleninou",
+  "cas_pripravy_min": 35,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "400 g hovädzej sviečkovice alebo steaku",
+    "400 g zemiakov",
+    "1 ks cuketa",
+    "1 ks červená paprika",
+    "1 ks zelená paprika",
+    "2 PL olivového oleja",
+    "soľ a čierne korenie"
+  ],
+  "priprava": "Zemiaky ošúpeme, nakrájame a upečieme v rúre. Zeleninu nakrájame a ugrilujeme. Steaky opečiem na panvici z každej strany podľa chuti. Podávame spolu s mäsom, zemiakmi a zeleninou.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 42.5,
+    "sacharidy_g": 48.0,
+    "tuky_g": 18.2,
+    "vlaknina_g": 6.5,
+    "kalorie_kcal": 520
+  },
+  "alergeny": [],
+  "tagy": [
+    "steak",
+    "obed",
+    "mäso",
+    "bez_lepku"
+  ]
+}

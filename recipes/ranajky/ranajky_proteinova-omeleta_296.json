@@ -1,0 +1,32 @@
+{
+  "je_jedlo": true,
+  "kategoria": "ranajky",
+  "obrazok": "ranajky_proteinova-omeleta_296.jpg",
+  "nazov_jedla": "Proteínová škoricová omeleta z bielkov",
+  "cas_pripravy_min": 10,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "300 ml bielka",
+    "2 ks domáce vajíčka",
+    "20 ml čakankový sirup",
+    "1 ČL škorica cejlon",
+    "5 g plnotučné bio kakao"
+  ],
+  "priprava": "Vajcia a bielka vymiešame s kakaom a škoricou. Zmes vylejeme na panvicu a opečieme z oboch strán. Hotovú omeletu polejeme čakankovým sirupom.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 23.5,
+    "sacharidy_g": 2.5,
+    "tuky_g": 6.0,
+    "vlaknina_g": 8.0,
+    "kalorie_kcal": 175
+  },
+  "alergeny": [
+    "vajcia"
+  ],
+  "tagy": [
+    "proteine",
+    "ranajky",
+    "fitness",
+    "nizkosacharidove"
+  ]
+}

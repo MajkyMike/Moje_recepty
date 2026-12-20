@@ -1,0 +1,34 @@
+{
+  "je_jedlo": true,
+  "kategoria": "obed",
+  "obrazok": "obed_halusky-so-smotanou-a-slaninou_146.jpg",
+  "nazov_jedla": "Bryndzové pirohy so smotanou a slaninou",
+  "cas_pripravy_min": 30,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "400 g zemiakové cesto na pirohy",
+    "200 g bryndza",
+    "150 ml kyslá smotana",
+    "100 g údená slanina",
+    "1 PL čerstvý kôpor"
+  ],
+  "priprava": "Pirohy uvaríme vo vriacej osolenej vode, kým nevyplávajú. Slaninu nakrájame a opražíme do chrumkava. Pirohy podávame s bryndzou, kyslou smotanou, opraženou slaninou a posypané kôprom.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 22.5,
+    "sacharidy_g": 65.0,
+    "tuky_g": 28.0,
+    "vlaknina_g": 4.5,
+    "kalorie_kcal": 612
+  },
+  "alergeny": [
+    "lepok",
+    "mlieko",
+    "vajcia"
+  ],
+  "tagy": [
+    "obed",
+    "tradičné",
+    "pirohy",
+    "slovenské"
+  ]
+}

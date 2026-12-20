@@ -1,0 +1,29 @@
+{
+  "je_jedlo": true,
+  "kategoria": "obed",
+  "obrazok": "obed_varene-zemiaky-mrkva-a-jablko_18.jpg",
+  "nazov_jedla": "Varené zemiaky s mrkvou a strúhanými jablkami",
+  "cas_pripravy_min": 25,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "500 g zemiaky",
+    "200 g mrkva",
+    "2 ks jablká",
+    "1 ČL maslo"
+  ],
+  "priprava": "Zemiaky a mrkvu očistíme, nakrájame a uvaríme domäkka v osolenej vode. Jablká ošúpeme a nastrúhame na hrubom strúhadle, prípadne krátko podusíme na masle. Podávame spolu na tanieri.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 3.5,
+    "sacharidy_g": 48.0,
+    "tuky_g": 2.5,
+    "vlaknina_g": 6.5,
+    "kalorie_kcal": 215
+  },
+  "alergeny": [],
+  "tagy": [
+    "diétne",
+    "ľahké",
+    "bezlepkové",
+    "vegetariánske"
+  ]
+}

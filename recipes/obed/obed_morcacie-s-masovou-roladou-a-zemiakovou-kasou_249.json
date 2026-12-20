@@ -1,0 +1,38 @@
+{
+  "je_jedlo": true,
+  "kategoria": "obed",
+  "obrazok": "obed_morcacie-s-masovou-roladou-a-zemiakovou-kasou_249.jpg",
+  "nazov_jedla": "Morčiačia sekaná s-zemiakovou kašou",
+  "cas_pripravy_min": 45,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "400 g mleté morčacie mäso",
+    "1 ks vajce",
+    "50 g ovsené vločky",
+    "500 g zemiaky",
+    "50 ml mlieko",
+    "15 g maslo",
+    "1 čL soľ",
+    "0.5 čL mleté čierne korenie"
+  ],
+  "priprava": "Morčacie mäso zmiešame s vajcom, vločkami, soľou a korením a upečieme v pekáči. Zemiaky uvaríme, popučíme s mliekom a maslom na kašu. Podávame spolu.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 38.5,
+    "sacharidy_g": 45.2,
+    "tuky_g": 12.8,
+    "vlaknina_g": 4.5,
+    "kalorie_kcal": 445
+  },
+  "alergeny": [
+    "mlieko",
+    "vajcia",
+    "lepok"
+  ],
+  "tagy": [
+    "morčacie",
+    "sekaná",
+    "zemiaková kaša",
+    "obed",
+    "domáce"
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "je_jedlo": true,
+  "kategoria": "obed",
+  "obrazok": "obed_kuracie-prsia-s-gnocchi_163.jpg",
+  "nazov_jedla": "Grilované kuracie prsia s gnocchi a nivovou omáčkou",
+  "cas_pripravy_min": 30,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "400 g kuracie prsia",
+    "500 g zemiakové gnocchi",
+    "200 ml smotana na šľahanie",
+    "100 g syr Niva",
+    "2 PL olej",
+    "1 ks soľ a čierne korenie"
+  ],
+  "priprava": "Kuracie prsia opečiem na grile. Gnocchi uvarím. V panvici zohrejem smotanu, rozpustím v nej Nivu a omáčku premiešam s gnocchi. Podávam spolu s mäsom.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 45.5,
+    "sacharidy_g": 65.0,
+    "tuky_g": 25.0,
+    "vlaknina_g": 3.5,
+    "kalorie_kcal": 680
+  },
+  "alergeny": [
+    "lepok",
+    "mlieko"
+  ],
+  "tagy": [
+    "obed",
+    "kuracie mäso",
+    "gnocchi",
+    "syr"
+  ]
+}

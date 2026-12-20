@@ -1,0 +1,41 @@
+{
+  "je_jedlo": true,
+  "kategoria": "obed",
+  "obrazok": "obed_kuracie-fasirky-s-hranolkami-v-omacke-a-prilohami_225.jpg",
+  "nazov_jedla": "Kuracie fašírky so zemiakmi, vaječná omeleta, kefír a pohánková kaša",
+  "cas_pripravy_min": 35,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "400 g mleté kuracie prsia",
+    "2 ks vajce",
+    "100 ml sladko kyslá omáčka",
+    "400 g zemiaky",
+    "200 g pohánka",
+    "400 ml mlieko",
+    "200 g tvaroh",
+    "2 PL kakao",
+    "1 ČL škorica",
+    "2 ks omega3 kapsule",
+    "400 ml kefírové mlieko",
+    "štipka soli"
+  ],
+  "priprava": "Kuracie mäso zmiešame s vajcom a tvarujeme fašírky, upečieme ich so zemiakmi. Uvaríme pohánkovú kašu s mliekom, kakaom, škoricou a tvarohom. Pripravíme vaječnú omeletu. Podávame s kefírom.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 65.5,
+    "sacharidy_g": 85.0,
+    "tuky_g": 18.2,
+    "vlaknina_g": 9.5,
+    "kalorie_kcal": 780
+  },
+  "alergeny": [
+    "mlieko",
+    "vajcia"
+  ],
+  "tagy": [
+    "obed",
+    "vysokobielkovinove",
+    "fitness",
+    "kuracie",
+    "pohankovakasa"
+  ]
+}

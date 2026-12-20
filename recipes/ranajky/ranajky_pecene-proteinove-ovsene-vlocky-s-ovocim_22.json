@@ -1,0 +1,37 @@
+{
+  "je_jedlo": true,
+  "kategoria": "ranajky",
+  "obrazok": "ranajky_pecene-proteinove-ovsene-vlocky-s-ovocim_22.jpg",
+  "nazov_jedla": "Pečené proteínové ovsené vločky so skyurom a ovocím",
+  "cas_pripravy_min": 25,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "120 g ovsených vločiek",
+    "1 odmerka proteínu",
+    "200 ml mlieka",
+    "1 ks vajce",
+    "1 ČL prášku do pečiva",
+    "250 g skyru",
+    "100 g čerstvých malín a čučoriedok",
+    "20 g čokoládových kúskov"
+  ],
+  "priprava": "Ovsené vločky rozmixujeme, zmiešame s proteínom, mliekom, vajíčkom a práškom do pečiva. Pečieme na 180 °C cca 20 minút. Po upečení navrstvíme skyr, čerstvé ovocie a posypeme čokoládou.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 28.5,
+    "sacharidy_g": 42.0,
+    "tuky_g": 7.5,
+    "vlaknina_g": 6.0,
+    "kalorie_kcal": 350
+  },
+  "alergeny": [
+    "lepok",
+    "mlieko",
+    "vajcia"
+  ],
+  "tagy": [
+    "ranajky",
+    "zdrave",
+    "proteinove",
+    "pecene"
+  ]
+}

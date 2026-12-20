@@ -1,0 +1,35 @@
+{
+  "je_jedlo": true,
+  "kategoria": "ranajky",
+  "obrazok": "ranajky_kvaskovy-chlieb-s-vajickom-a-cajom_15.jpg",
+  "nazov_jedla": "Vajcová praženica s kváskovým chlebom, paradajkami a čokoládou",
+  "cas_pripravy_min": 15,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "4 ks vajcia",
+    "1 zväzok pažítka",
+    "4 krajce kváskový chlieb",
+    "2 ks paradajky",
+    "40 g 85% čokoláda",
+    "10 g maslo"
+  ],
+  "priprava": "Na panvici rozohrejeme maslo, pridáme rozšľahané vajcia s nasekanou pažítkou a urobíme praženicu. Podávame s kváskovým chlebom, čerstvými paradajkami a kúskami 85% čokolády.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 18.5,
+    "sacharidy_g": 38.0,
+    "tuky_g": 22.0,
+    "vlaknina_g": 6.5,
+    "kalorie_kcal": 430
+  },
+  "alergeny": [
+    "lepok",
+    "vajcia"
+  ],
+  "tagy": [
+    "raňajky",
+    "vajcia",
+    "kváskový chlieb",
+    "čokoláda",
+    "zdravé"
+  ]
+}

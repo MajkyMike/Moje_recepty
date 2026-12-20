@@ -1,0 +1,41 @@
+{
+  "je_jedlo": true,
+  "kategoria": "ranajky",
+  "obrazok": "ranajky_vajcika-s-porkom-paralci-a-salat_231.jpg",
+  "nazov_jedla": "Vajcove ra_ajky s párkami, mozzarellou a chia pudingom",
+  "cas_pripravy_min": 15,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "4 ks vajcia",
+    "4 ks párky",
+    "60 g strúhaný syr",
+    "2 krajce celozrnný chlieb",
+    "30 g maslo",
+    "200 g mozzarella",
+    "150 g cherry paradajky",
+    "100 g uhorka",
+    "2 ks jarnej cibuľky",
+    "60 g chia semienka",
+    "300 ml mlieko",
+    "100 g jahody"
+  ],
+  "priprava": "Pripravíme miešané vajcia so syrom, uvaríme párky a opečieme chlieb s maslom. Na taniere podávame s mozzarellou, zeleninou a vedľa nachystáme chia puding s mliekom a jahodami.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 38.5,
+    "sacharidy_g": 35.0,
+    "tuky_g": 45.2,
+    "vlaknina_g": 9.5,
+    "kalorie_kcal": 680
+  },
+  "alergeny": [
+    "lepok",
+    "mlieko",
+    "vajcia"
+  ],
+  "tagy": [
+    "ranajky",
+    "bohate",
+    "fitness",
+    "protein"
+  ]
+}

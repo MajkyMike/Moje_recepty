@@ -1,0 +1,32 @@
+{
+  "je_jedlo": true,
+  "kategoria": "ranajky",
+  "obrazok": "ranajky_vajickova-omeleta-so-sunkou-a-salatom_70.jpg",
+  "nazov_jedla": "Praženica so šunkou a šalátom",
+  "cas_pripravy_min": 10,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "6 ks vajcia",
+    "200 g šunka",
+    "2 PL olej",
+    "100 g polníček alebo iný šalát",
+    "2 ČL kečup"
+  ],
+  "priprava": "Na panvici rozohrejeme olej, pridáme rozšľahané vajcia a urobíme praženicu. Podávame so šunkou, kečupom a čerstvým šalátom.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 26.5,
+    "sacharidy_g": 3.0,
+    "tuky_g": 18.0,
+    "vlaknina_g": 1.5,
+    "kalorie_kcal": 280
+  },
+  "alergeny": [
+    "vajcia"
+  ],
+  "tagy": [
+    "ranajky",
+    "bielkoviny",
+    "nizkosacharidove",
+    "rychle"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "je_jedlo": false,
+  "kategoria": "preworkout",
+  "obrazok": "preworkout_melon-a-zelenina_73.jpg",
+  "nazov_jedla": "Nákupný vozík s ovocím a zeleninou",
+  "cas_pripravy_min": 0,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [],
+  "priprava": "Obrázok nezobrazuje recept, ale nákupný vozík s ovocím a zeleninou a textom o melóne a FODMAP.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 0.0,
+    "sacharidy_g": 0.0,
+    "tuky_g": 0.0,
+    "vlaknina_g": 0.0,
+    "kalorie_kcal": 0
+  },
+  "alergeny": [],
+  "tagy": [
+    "nakup",
+    "melan",
+    "zelenina",
+    "ovocie",
+    "fodmap"
+  ]
+}

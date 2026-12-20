@@ -1,0 +1,33 @@
+{
+  "je_jedlo": true,
+  "kategoria": "snack",
+  "obrazok": "snack_jogurtovy-puding-s-mangom-a-cucoriedkami_29.jpg",
+  "nazov_jedla": "Grécky jogurt s mangom, čučoriedkami a chia semienkami",
+  "cas_pripravy_min": 5,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "100 g čučoriedok",
+    "250 g manga",
+    "280 g Milko Grécky jogurt biely 0% tuku",
+    "270 g Mango No added sugars Alpro",
+    "10 g chia semienok"
+  ],
+  "priprava": "Zmiešajte grécky jogurt s alpro mangom a chia semienkami. Zmes navrstvite do misky, navrch poukladajte čerstvé čučoriedky a rozmixované alebo nakrájané mango. Podávajte vychladené.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 16.5,
+    "sacharidy_g": 52.0,
+    "tuky_g": 2.5,
+    "vlaknina_g": 6.0,
+    "kalorie_kcal": 317
+  },
+  "alergeny": [
+    "mlieko"
+  ],
+  "tagy": [
+    "snack",
+    "dezert",
+    "fitness",
+    "rýchle",
+    "zdravé"
+  ]
+}

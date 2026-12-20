@@ -1,0 +1,39 @@
+{
+  "je_jedlo": true,
+  "kategoria": "ranajky",
+  "obrazok": "ranajky_vajecny-chlieb-so-zeleninou_78.jpg",
+  "nazov_jedla": "Francúzsky toast so zeleninou a panvicou špenátu",
+  "cas_pripravy_min": 15,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "4 ks celozrnný chlieb",
+    "3 ks vajcia",
+    "50 ml mlieko",
+    "100 g špenát",
+    "1 ks paradajka",
+    "100 g brokolica",
+    "100 g uhorka",
+    "1 PL olivový olej",
+    "štipka soli",
+    "štipka mletého čierneho korenia"
+  ],
+  "priprava": "Vajcia rozšľaháme s mliekom a solou. Chlieb namočíme a opečieme dozlatista. Na panvici orestujeme paradajky a špenát. Podávame s opečeným chlebom, čerstvou brokolicou a uhorkou.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 18.5,
+    "sacharidy_g": 35.2,
+    "tuky_g": 12.8,
+    "vlaknina_g": 6.5,
+    "kalorie_kcal": 315
+  },
+  "alergeny": [
+    "lepok",
+    "vajcia",
+    "mlieko"
+  ],
+  "tagy": [
+    "ranajky",
+    "zdrave",
+    "fitness",
+    "jednoduche"
+  ]
+}

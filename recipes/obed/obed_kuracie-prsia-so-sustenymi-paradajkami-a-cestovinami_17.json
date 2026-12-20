@@ -1,0 +1,34 @@
+{
+  "je_jedlo": true,
+  "kategoria": "obed",
+  "obrazok": "obed_kuracie-prsia-so-sustenymi-paradajkami-a-cestovinami_17.jpg",
+  "nazov_jedla": "Kuracie prsia so sušenými paradajkami, tvarůžkom a cestovinami",
+  "cas_pripravy_min": 35,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "350 g kuracie prsia",
+    "50 g sušené paradajky",
+    "100 g olomoucké tvarůžky",
+    "160 g cestoviny",
+    "1 PL olej",
+    "soľ a čierne korenie podla chuti"
+  ],
+  "priprava": "Cestoviny uvaríme. Kuracie prsia opečieme, poukladáme na ne sušené paradajky a tvarůžky, zapečieme v rúre do roztopenia syra. Podávame spolu s cestovinami.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 48.5,
+    "sacharidy_g": 62.0,
+    "tuky_g": 12.0,
+    "vlaknina_g": 4.0,
+    "kalorie_kcal": 530
+  },
+  "alergeny": [
+    "lepok",
+    "mlieko"
+  ],
+  "tagy": [
+    "obed",
+    "kuracie mäso",
+    "cestoviny",
+    "zapečené"
+  ]
+}

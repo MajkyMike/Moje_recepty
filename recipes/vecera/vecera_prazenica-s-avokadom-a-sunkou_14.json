@@ -1,0 +1,34 @@
+{
+  "je_jedlo": true,
+  "kategoria": "vecera",
+  "obrazok": "vecera_prazenica-s-avokadom-a-sunkou_14.jpg",
+  "nazov_jedla": "Vajcová praženica s kuracou šunkou, avokádom a paradajkami",
+  "cas_pripravy_min": 10,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "4 ks vajcia",
+    "100 g kuracia šunka",
+    "1 ks avokádo",
+    "200 g cherry paradajky",
+    "1 ČL maslo alebo olej",
+    "4 ks slané tyčinky"
+  ],
+  "priprava": "Na panvici rozohrejeme tuk a urobíme praženicu z 4 vajec. Na tanier servírujeme praženicu, kuraciu šunku, nakrájané avokádo, umyté paradajky a slané tyčinky.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 22.5,
+    "sacharidy_g": 25.0,
+    "tuky_g": 18.0,
+    "vlaknina_g": 6.5,
+    "kalorie_kcal": 360
+  },
+  "alergeny": [
+    "vajcia",
+    "lepok"
+  ],
+  "tagy": [
+    "vecera",
+    "rychle",
+    "fitness",
+    "nizkosacharidove"
+  ]
+}

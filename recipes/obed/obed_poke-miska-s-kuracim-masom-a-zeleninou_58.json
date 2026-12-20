@@ -1,0 +1,41 @@
+{
+  "je_jedlo": true,
+  "kategoria": "obed",
+  "obrazok": "obed_poke-miska-s-kuracim-masom-a-zeleninou_58.jpg",
+  "nazov_jedla": "Farebná buddha bowl s kuracím mäsom, strukovinami a zeleninou",
+  "cas_pripravy_min": 30,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "300g kuracie prsia",
+    "100g edamame",
+    "100g kukurica",
+    "100g červená šošovica",
+    "100g čierna šošovica beluga",
+    "100g cícer",
+    "100g mrkva",
+    "50g uhorka",
+    "50g reďkovka",
+    "50g mungo klíčky",
+    "2 PL sójová omáčka",
+    "1 PL sezamový olej",
+    "1 ČL sezamové semienka"
+  ],
+  "priprava": "Uvaríme šošovicu, cícer a edamame. Kuracie mäso orestujeme so sójovou omáčkou. Zeleninu nakrájame. Všetky suroviny esteticky navrstvíme do misky, posypeme sezamom a podávame.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 42.5,
+    "sacharidy_g": 55.0,
+    "tuky_g": 12.0,
+    "vlaknina_g": 14.5,
+    "kalorie_kcal": 510
+  },
+  "alergeny": [
+    "sója",
+    "sezam"
+  ],
+  "tagy": [
+    "buddha bowl",
+    "zdravý obed",
+    "vysoký obsah bielkovín",
+    "fitness jedlo"
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "je_jedlo": true,
+  "kategoria": "ranajky",
+  "obrazok": "ranajky_vajicova-prazenica-s-chlebom-a-paradajkami_180.jpg",
+  "nazov_jedla": "Praženica s celozrnným chlebom a čerstvou zeleninou",
+  "cas_pripravy_min": 15,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "4 ks vajcia",
+    "1 PL maslo",
+    "4 krajce celozrnný chlieb",
+    "200 g cherry paradajky",
+    "2 PL kečup",
+    "štipka soli",
+    "štipka mleté čierne korenie"
+  ],
+  "priprava": "Vajcia rozšľaháme a urobíme na masle jemnú praženicu, ochutíme soľou a korením. Chlieb opečieme. Podávame s nakrájanými paradajkami a kečupom.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 18.5,
+    "sacharidy_g": 38.2,
+    "tuky_g": 14.1,
+    "vlaknina_g": 6.5,
+    "kalorie_kcal": 350
+  },
+  "alergeny": [
+    "lepok",
+    "vajcia"
+  ],
+  "tagy": [
+    "ranajky",
+    "vajcia",
+    "rychle",
+    "zdrave"
+  ]
+}

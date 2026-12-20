@@ -1,0 +1,36 @@
+{
+  "je_jedlo": true,
+  "kategoria": "ranajky",
+  "obrazok": "ranajky_ovsena-placka-s-jogurtom-a-bananom_219.jpg",
+  "nazov_jedla": "Rýchla ovsená placka s jogurtom, banánom a čokoládou",
+  "cas_pripravy_min": 10,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "2 ks vajce",
+    "120 g ovsené vločky",
+    "2 odmerky proteín",
+    "200 g zakysaný jogurt",
+    "1 ks banán",
+    "20 g horká čokoláda"
+  ],
+  "priprava": "Z vajec, vločiek a proteínu urobíme placku a upečieme na panvici. Roztrháme na kúsky, pridáme zakysaný jogurt, nakrájaný banán a horkú čokoládu.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 28.5,
+    "sacharidy_g": 52.0,
+    "tuky_g": 11.0,
+    "vlaknina_g": 7.5,
+    "kalorie_kcal": 420
+  },
+  "alergeny": [
+    "lepok",
+    "mlieko",
+    "vajcia"
+  ],
+  "tagy": [
+    "ranajky",
+    "ovsenevlocky",
+    "sladke",
+    "protein",
+    "rychle"
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "je_jedlo": true,
+  "kategoria": "ranajky",
+  "obrazok": "ranajky_jogurtova-miska-s-cresnami_79.jpg",
+  "nazov_jedla": "Cherry Lady čerešňová kaša s bielym jogurtom a čokoládou",
+  "cas_pripravy_min": 10,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "100g ovsené vločky",
+    "20g chia semienka",
+    "20g strúhaný kokos",
+    "300g čerstvé čerešne",
+    "300g grécky jogurt",
+    "30g biela čokoláda",
+    "20g arašidové maslo"
+  ],
+  "priprava": "Ovsené vločky zalejeme horúcou vodou a necháme napučat. Vmiešame chia semienka. Preložíme do misiek, pridáme grécky jogurt, nakrájané čerešne, kokos, bielu čokoládu a arašidové maslo. Dobre premiešame a podávame.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 18.5,
+    "sacharidy_g": 52.0,
+    "tuky_g": 16.2,
+    "vlaknina_g": 8.4,
+    "kalorie_kcal": 420
+  },
+  "alergeny": [
+    "lepok",
+    "mlieko",
+    "arašidy",
+    "sója"
+  ],
+  "tagy": [
+    "ranajky",
+    "cseresne",
+    "zdrave",
+    "ovsenakase"
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "je_jedlo": true,
+  "kategoria": "obed",
+  "obrazok": "obed_kuracie-maso-s-cestovinami_52.jpg",
+  "nazov_jedla": "Kuracie prsia s paradajkovým kuskusom",
+  "cas_pripravy_min": 30,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "300 g kuracie prsia",
+    "160 g kuskus",
+    "200 ml paradajková omáčka",
+    "1 PL olivový olej",
+    "soľ a čierne korenie"
+  ],
+  "priprava": "Kuracie prsia osolíme, okoreníme a upečieme na oleji. Kuskus uvaríme a zmiešame s paradajkovou omáčkou. Podávame spolu v miskách ako pripravené jedlo na obed.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 38.5,
+    "sacharidy_g": 45.0,
+    "tuky_g": 6.5,
+    "vlaknina_g": 4.0,
+    "kalorie_kcal": 390
+  },
+  "alergeny": [
+    "lepok"
+  ],
+  "tagy": [
+    "obed",
+    "kuracie mäso",
+    "kuskus",
+    "fitness",
+    "mealprep"
+  ]
+}

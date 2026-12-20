@@ -1,0 +1,37 @@
+{
+  "je_jedlo": true,
+  "kategoria": "ranajky",
+  "obrazok": "ranajky_ovsena-kasa-s-ovocim-a-orieskami_16.jpg",
+  "nazov_jedla": "Proteínová kaša s ovocím a kešu orechmi",
+  "cas_pripravy_min": 10,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "120 g ovsených vločiek",
+    "400 ml mlieka",
+    "2 ks banánu",
+    "200 g jahôd",
+    "100 g čučoriedok",
+    "60 g kešu orechov",
+    "2 odmerky proteínu"
+  ],
+  "priprava": "Ovsené vločky uvaríme v mlieku do zhustnutia, vmiešame proteín. Kašu nalejeme do taniera, navrch poukladáme nakrájaný banán, jahody, čučoriedky a posypeme kešu orechmi.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 32.5,
+    "sacharidy_g": 78.2,
+    "tuky_g": 16.8,
+    "vlaknina_g": 11.2,
+    "kalorie_kcal": 590
+  },
+  "alergeny": [
+    "lepok",
+    "mlieko",
+    "orechy"
+  ],
+  "tagy": [
+    "ranajky",
+    "zdrave",
+    "fitness",
+    "ovocie",
+    "kaša"
+  ]
+}

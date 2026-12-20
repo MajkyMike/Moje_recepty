@@ -1,0 +1,36 @@
+{
+  "je_jedlo": true,
+  "kategoria": "obed",
+  "obrazok": "obed_kuracia-pecienka-so-zemiakmi_123.jpg",
+  "nazov_jedla": "Kuracie pečienky s pečenými zemiakmi, nivou a acidkom",
+  "cas_pripravy_min": 35,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "500 g kuracích pečienok",
+    "2 ks cibule",
+    "600 g zemiakov",
+    "2 PL oleja",
+    "80 g syru Niva",
+    "500 ml acidofilného mlieka",
+    "1 strúčik cesnaku",
+    "soľ a čierne korenie"
+  ],
+  "priprava": "Zemiaky nakrájame, pokvapkáme olejom a upečieme v rúre do zlatista. Na cibuľke orestujeme kuracie pečienky domäkka. Podávame s pečenými zemiakmi, kúskom nivy a ochuteným acidkom s cesnakom.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 42.5,
+    "sacharidy_g": 65.0,
+    "tuky_g": 22.0,
+    "vlaknina_g": 6.0,
+    "kalorie_kcal": 630
+  },
+  "alergeny": [
+    "mlieko"
+  ],
+  "tagy": [
+    "obed",
+    "pečeň",
+    "zemiaky",
+    "syr",
+    "jednoduché"
+  ]
+}

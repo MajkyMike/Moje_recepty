@@ -1,0 +1,41 @@
+{
+  "je_jedlo": true,
+  "kategoria": "ranajky",
+  "obrazok": "ranajky_ranajkove-menu-s-avokadom-vajickom-a-kasou_43.jpg",
+  "nazov_jedla": "Avokádové chlebíky s vajíčkom, ovocná kaša a oriešky",
+  "cas_pripravy_min": 15,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "4 ks chlieb",
+    "2 ks avokádo",
+    "4 ks vajcia",
+    "100 g cottage syr",
+    "100 g ovsené vločky",
+    "400 ml mlieko",
+    "100 g jahody",
+    "100 g čučoriedky",
+    "40 g mandle a kešu orechy",
+    "400 ml pomarančový džús"
+  ],
+  "priprava": "Uvaríme vajcia natvrdo. Ovsené vločky zalejeme teplým mliekom a necháme odstáť. Chlebíky potrieme syrom, obložíme plátkami avokáda a vajíčok. Kašu ozdobíme ovocím a kokosom. Podávame s orieškami a džúsom.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 32.5,
+    "sacharidy_g": 78.0,
+    "tuky_g": 35.0,
+    "vlaknina_g": 14.2,
+    "kalorie_kcal": 750
+  },
+  "alergeny": [
+    "lepok",
+    "mlieko",
+    "vajcia",
+    "orechy"
+  ],
+  "tagy": [
+    "ranajky",
+    "zdrave",
+    "bielkoviny",
+    "avokado",
+    "ovsenakasa"
+  ]
+}

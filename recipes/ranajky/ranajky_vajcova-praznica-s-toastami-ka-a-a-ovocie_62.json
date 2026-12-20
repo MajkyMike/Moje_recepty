@@ -1,0 +1,39 @@
+{
+  "je_jedlo": true,
+  "kategoria": "ranajky",
+  "obrazok": "ranajky_vajcova-praznica-s-toastami-ka-a-a-ovocie_62.jpg",
+  "nazov_jedla": "Vajcova prazenica s celozrnnym chlebom, mozzarellou a ovocna cirokova kasa",
+  "cas_pripravy_min": 15,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "6 ks vajcia",
+    "4 krajce celozrnny chlieb",
+    "240 g mozzarella",
+    "200 g cerstve paradajky",
+    "100 g cirokova kasa",
+    "300 ml sabi kefir",
+    "30 g nativny protein",
+    "200 ml voda",
+    "1 CSL cejlon skorica",
+    "150 g lesne ovoce"
+  ],
+  "priprava": "Urobime prazenicu z vajec. Nakrajame chlieb, paradajky a mozzarellu. Cirokovu kasu uvarime s vodou, kefirom, proteinom a skoricou, podavame s lesnym ovocom.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 45.0,
+    "sacharidy_g": 55.0,
+    "tuky_g": 30.0,
+    "vlaknina_g": 9.0,
+    "kalorie_kcal": 650
+  },
+  "alergeny": [
+    "lepok",
+    "mlieko",
+    "vajcia"
+  ],
+  "tagy": [
+    "ranajky",
+    "fitness",
+    "vysoky_obsah_bielkovin",
+    "zdrave_jedlo"
+  ]
+}

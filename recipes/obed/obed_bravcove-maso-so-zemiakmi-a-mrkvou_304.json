@@ -1,0 +1,32 @@
+{
+  "je_jedlo": true,
+  "kategoria": "obed",
+  "obrazok": "obed_bravcove-maso-so-zemiakmi-a-mrkvou_304.jpg",
+  "nazov_jedla": "Pečené mäso so zemiakmi a mrkvou",
+  "cas_pripravy_min": 35,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "300 g bravčové mäso",
+    "400 g zemiaky",
+    "200 g mrkva",
+    "1 PL olej",
+    "štipka soli",
+    "štipka mletého čierneho korenia"
+  ],
+  "priprava": "Zemiaky a mrkvu očistíme a nakrájame. Mäso nakrájame na kúsky. Všetko ochutíme, premiešame s olejom a pečieme v rúre pri 200 °C približne 30 minút do zmäknutia a zlatista.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 32.5,
+    "sacharidy_g": 42.0,
+    "tuky_g": 12.0,
+    "vlaknina_g": 6.5,
+    "kalorie_kcal": 410
+  },
+  "alergeny": [],
+  "tagy": [
+    "obed",
+    "mäso",
+    "zemiaky",
+    "mrkva",
+    "pečené"
+  ]
+}

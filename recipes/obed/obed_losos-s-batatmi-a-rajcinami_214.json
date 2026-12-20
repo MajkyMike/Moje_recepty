@@ -1,0 +1,34 @@
+{
+  "je_jedlo": true,
+  "kategoria": "obed",
+  "obrazok": "obed_losos-s-batatmi-a-rajcinami_214.jpg",
+  "nazov_jedla": "Pečený losos s batátmi, rajčinami a tvarôžkami",
+  "cas_pripravy_min": 30,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "300 g losos surový",
+    "300 g batáty",
+    "100 g rajčiny / paradajky",
+    "6 ml olej olivový extra panenský",
+    "4 ks mini tvarôžky s ušľachtilou plísní"
+  ],
+  "priprava": "Batáty nakrájame, pokvapkáme olejom a upečieme v rúre. Lososa opečenieme na panvici. Rajčiny nakrájame a podávame spolu s upečenými batátmi, lososom a mini tvarôžkami.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 38.5,
+    "sacharidy_g": 32.0,
+    "tuky_g": 24.5,
+    "vlaknina_g": 5.0,
+    "kalorie_kcal": 510
+  },
+  "alergeny": [
+    "ryby",
+    "mlieko"
+  ],
+  "tagy": [
+    "losos",
+    "bataty",
+    "obed",
+    "zdrave",
+    "bezlepok"
+  ]
+}

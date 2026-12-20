@@ -1,0 +1,38 @@
+{
+  "je_jedlo": true,
+  "kategoria": "snack",
+  "obrazok": "snack_pecivo-s-makovou-plnkou-a-posypkou_46.jpg",
+  "nazov_jedla": "Makové koláče s posýpkou",
+  "cas_pripravy_min": 60,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "200 g hladká múka",
+    "100 ml mlieko",
+    "1 ks vajce",
+    "30 g maslo",
+    "50 g mletý mak",
+    "30 g cukor",
+    "1 ČL droždie",
+    "20 g posýpka"
+  ],
+  "priprava": "Pripravíme kysnuté cesto z múky, mlieka, droždia, masla a vajca. Vytvarujeme bochníky, naplníme makom, navrch dáme posýpku a upečieme do zlata.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 9.5,
+    "sacharidy_g": 52.0,
+    "tuky_g": 14.0,
+    "vlaknina_g": 4.5,
+    "kalorie_kcal": 370
+  },
+  "alergeny": [
+    "lepok",
+    "mlieko",
+    "vajcia"
+  ],
+  "tagy": [
+    "koláč",
+    "mak",
+    "sladké",
+    "dezert",
+    "pečenie"
+  ]
+}

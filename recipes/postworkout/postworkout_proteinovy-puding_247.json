@@ -1,0 +1,32 @@
+{
+  "je_jedlo": true,
+  "kategoria": "postworkout",
+  "obrazok": "postworkout_proteinovy-puding_247.jpg",
+  "nazov_jedla": "Proteínový puding s vajcami",
+  "cas_pripravy_min": 5,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "10 ks vajec uvarených natvrdo",
+    "3 dl proteínového mlieka",
+    "60 g vanilkového proteínu"
+  ],
+  "priprava": "Uvarené vajcia natvrdo olúpeme, vložíme do mixéra, pridáme proteínové mlieko a vanilkový proteín. Všetko spolu dôkladne rozmixujeme na hladký krém.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 38.5,
+    "sacharidy_g": 6.2,
+    "tuky_g": 14.8,
+    "vlaknina_g": 0.0,
+    "kalorie_kcal": 312
+  },
+  "alergeny": [
+    "vajcia",
+    "mlieko"
+  ],
+  "tagy": [
+    "proteínový",
+    "puding",
+    "fitness",
+    "postworkout",
+    "nízkosacharidové"
+  ]
+}

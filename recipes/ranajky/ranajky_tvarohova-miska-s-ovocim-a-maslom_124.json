@@ -1,0 +1,40 @@
+{
+  "je_jedlo": true,
+  "kategoria": "ranajky",
+  "obrazok": "ranajky_tvarohova-miska-s-ovocim-a-maslom_124.jpg",
+  "nazov_jedla": "Tvarohová miska s ovocím, domácou granolou a arašidovým maslom",
+  "cas_pripravy_min": 15,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "500 g tvarohu",
+    "2 ks jablka",
+    "2 ČL škorice",
+    "1 ČL vanilkového extraktu",
+    "10 kvapiek flavdrops",
+    "120 g ovsených vločiek",
+    "100 g čučoriedok",
+    "4 PL kakaa",
+    "200 ml vody",
+    "4 PL arašidového masla"
+  ],
+  "priprava": "Tvaroh, jablko, škoricu, vanilku a flavdrops vymixujeme. Vločky s čučoriedkami opražíme na panvici. Kakao zmiešame s vodou. Do misky navrstvíme tvaroh, granolu, polevu a arašidové maslo.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 38.5,
+    "sacharidy_g": 52.0,
+    "tuky_g": 16.2,
+    "vlaknina_g": 9.5,
+    "kalorie_kcal": 510
+  },
+  "alergeny": [
+    "mlieko",
+    "lepok",
+    "orechy"
+  ],
+  "tagy": [
+    "ranajky",
+    "tvaroh",
+    "fitness",
+    "sladke",
+    "zdrave"
+  ]
+}

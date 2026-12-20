@@ -1,0 +1,35 @@
+{
+  "je_jedlo": true,
+  "kategoria": "snack",
+  "obrazok": "snack_skoricove-slimaky_229.jpg",
+  "nazov_jedla": "Škoricové slimáky s polevou",
+  "cas_pripravy_min": 60,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "250 g hladká múka",
+    "120 ml vlažné mlieko",
+    "30 g maslo",
+    "20 g kryštálový cukor",
+    "1 ČL mletá škorica",
+    "50 g práškový cukor",
+    "2 PL smotana na šľahanie"
+  ],
+  "priprava": "Z mlieka, cukru a múky vypracujeme cesto, necháme vykysnúť. Vyvaľkáme, potrieme maslom, posypeme škoricou a cukrom. Zvinieme, nakrájame na slimáky, upečieme a polejeme smotanou.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 6.5,
+    "sacharidy_g": 58.2,
+    "tuky_g": 14.1,
+    "vlaknina_g": 2.3,
+    "kalorie_kcal": 385
+  },
+  "alergeny": [
+    "lepok",
+    "mlieko"
+  ],
+  "tagy": [
+    "dezert",
+    "škorica",
+    "sladké",
+    "pečenie"
+  ]
+}

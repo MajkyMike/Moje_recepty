@@ -1,0 +1,38 @@
+{
+  "je_jedlo": true,
+  "kategoria": "ranajky",
+  "obrazok": "ranajky_jogurtova-miska-s-granolou-a-ovocim_87.jpg",
+  "nazov_jedla": "Domáca granola s gréckym jogurtom a ovocím",
+  "cas_pripravy_min": 15,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "300 g grécky jogurt",
+    "2 odmerky kolagén",
+    "120 g ovsené vločky",
+    "2 ks zrelý banán",
+    "2 ČL kakao",
+    "1 ČL škorica",
+    "100 g jahody",
+    "100 g maliny"
+  ],
+  "priprava": "Zmiešajte vločky, roztlačený banán, kakao a škorica, upečte granolu. Do misiek dajte grécky jogurt zmiešaný s kolagénom, navrstvite granolu a ozdobte nakrájaným banánom, jahodami a malinami.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 24.5,
+    "sacharidy_g": 62.0,
+    "tuky_g": 8.0,
+    "vlaknina_g": 10.5,
+    "kalorie_kcal": 415
+  },
+  "alergeny": [
+    "lepok",
+    "mlieko"
+  ],
+  "tagy": [
+    "ranajky",
+    "granola",
+    "jogurt",
+    "ovocie",
+    "fitness",
+    "zdrave"
+  ]
+}

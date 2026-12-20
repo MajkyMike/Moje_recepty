@@ -1,0 +1,35 @@
+{
+  "je_jedlo": true,
+  "kategoria": "ranajky",
+  "obrazok": "ranajky_makova-kasa-s-ovocim_74.jpg",
+  "nazov_jedla": "Maková kaša s citrónom a čerešňami",
+  "cas_pripravy_min": 10,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "100 g ovsených vločiek",
+    "400 ml mlieka",
+    "40 g mletého maku",
+    "1 ks citrónová kôra",
+    "200 g čerešní",
+    "100 g gréckeho jogurtu",
+    "2 PL medu"
+  ],
+  "priprava": "Ovsené vločky uvaríme v mlieku s makom a citrónovou kôrou. Kašu nalejeme do misiek, ozdobíme gréckym jogurtom, čerstvými čerešňami a polejeme medom.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 14.5,
+    "sacharidy_g": 52.0,
+    "tuky_g": 9.8,
+    "vlaknina_g": 7.2,
+    "kalorie_kcal": 360
+  },
+  "alergeny": [
+    "mlieko",
+    "lepok"
+  ],
+  "tagy": [
+    "ranajky",
+    "mak",
+    "ovsena_kasa",
+    "zdrave"
+  ]
+}

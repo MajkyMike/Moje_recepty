@@ -1,0 +1,36 @@
+{
+  "je_jedlo": true,
+  "kategoria": "obed",
+  "obrazok": "obed_vajickova-omeleta-s-kasou-a-zeleninou_162.jpg",
+  "nazov_jedla": "Miešané vajíčka s tvarohom, pohánkovo-ryžová kaša a cvikla",
+  "cas_pripravy_min": 10,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "6 ks vajcia",
+    "250 g jemný tvaroh",
+    "štipka soli",
+    "120 g pohánková a ryžová kaša",
+    "50 g natívny proteín",
+    "400 ml mlieko",
+    "1 ČL škorica",
+    "200 g varená cvikla",
+    "200 g cherry paradajky"
+  ],
+  "priprava": "Kašu zalejeme teplým mliekom, primiešame proteín a škoricu. Na panvici urobíme vajíčka s tvarohom a štipkou soli. Podávame s nakrájanou cviklou a paradajkami.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 52.5,
+    "sacharidy_g": 62.0,
+    "tuky_g": 16.5,
+    "vlaknina_g": 8.0,
+    "kalorie_kcal": 610
+  },
+  "alergeny": [
+    "mlieko",
+    "vajcia"
+  ],
+  "tagy": [
+    "vysokobielkovinove",
+    "rychlyobed",
+    "fitness"
+  ]
+}

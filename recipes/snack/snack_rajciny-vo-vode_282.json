@@ -1,0 +1,28 @@
+{
+  "je_jedlo": true,
+  "kategoria": "snack",
+  "obrazok": "snack_rajciny-vo-vode_282.jpg",
+  "nazov_jedla": "Osožné namočené a uvarené rajčiny",
+  "cas_pripravy_min": 1200,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "4 ks rajčiny",
+    "1000 ml voda na namáčanie"
+  ],
+  "priprava": "Rajčiny namočte na 10 hodín do vody, vodu zlejte a dajte na ďalších 10 hodín novú. Potom rajčiny krátko uvarte, čím znížite množstvo lektínov a zvýšite podiel lykopénu.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 1.0,
+    "sacharidy_g": 4.0,
+    "tuky_g": 0.2,
+    "vlaknina_g": 1.2,
+    "kalorie_kcal": 20
+  },
+  "alergeny": [],
+  "tagy": [
+    "rajčiny",
+    "zdravá výživa",
+    "antioxidanty",
+    "lektíny",
+    "snack"
+  ]
+}

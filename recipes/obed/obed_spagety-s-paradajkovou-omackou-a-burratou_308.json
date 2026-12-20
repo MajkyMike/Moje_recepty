@@ -1,0 +1,35 @@
+{
+  "je_jedlo": true,
+  "kategoria": "obed",
+  "obrazok": "obed_spagety-s-paradajkovou-omackou-a-burratou_308.jpg",
+  "nazov_jedla": "Špagety s paradajkovou omáčkou a burratou",
+  "cas_pripravy_min": 25,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "200 g špagety",
+    "400 g konzervované krájané paradajky",
+    "1 ks burrata",
+    "2 PL olivový olej",
+    "1 strúčik cesnaku",
+    "soľ a čierne korenie",
+    "čerstvá bazalka"
+  ],
+  "priprava": "Uvaríme špagety. Na oleji orestujeme cesnak, pridáme paradajky, posolíme a dusíme omáčku. Špagety zmiešame s omáčkou, navrch položíme polovicu burraty, ochutíme korením, olivovým olejom a bazalkou.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 18.5,
+    "sacharidy_g": 62.0,
+    "tuky_g": 22.0,
+    "vlaknina_g": 4.5,
+    "kalorie_kcal": 530
+  },
+  "alergeny": [
+    "lepok",
+    "mlieko"
+  ],
+  "tagy": [
+    "cestoviny",
+    "obed",
+    "talianska kuchyňa",
+    "vepřové"
+  ]
+}

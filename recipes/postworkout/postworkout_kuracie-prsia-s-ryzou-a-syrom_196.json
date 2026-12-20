@@ -1,0 +1,35 @@
+{
+  "je_jedlo": true,
+  "kategoria": "postworkout",
+  "obrazok": "postworkout_kuracie-prsia-s-ryzou-a-syrom_196.jpg",
+  "nazov_jedla": "Kuracie prsia s ryžou, hermelínom a brusnicami",
+  "cas_pripravy_min": 25,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "300 g kuracích pŕs",
+    "150 g ryže (v surovom stave)",
+    "2 ks hermelín",
+    "40 g brusnicová omáčka",
+    "2 PL olej",
+    "soľ a korenie podľa chuti"
+  ],
+  "priprava": "Kuracie prsia osolíme, okoreníme a opražíme na oleji. Ryžu uveríme do mäkka. Na tanier servírujeme kuracie prsia, ryžu, nakrájaný syr mozzarella alebo iný syr a hermelín s brusnicami.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 52.5,
+    "sacharidy_g": 62.0,
+    "tuky_g": 22.0,
+    "vlaknina_g": 2.0,
+    "kalorie_kcal": 650
+  },
+  "alergeny": [
+    "mlieko"
+  ],
+  "tagy": [
+    "kuracie prsia",
+    "ryža",
+    "hermelín",
+    "po tréningu",
+    "obed",
+    "večera"
+  ]
+}

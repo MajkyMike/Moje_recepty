@@ -1,0 +1,33 @@
+{
+  "je_jedlo": true,
+  "kategoria": "obed",
+  "obrazok": "obed_vyvar-zemiakova-kasa-a-pecene-kura_171.jpg",
+  "nazov_jedla": "Kurací pekáč s polievkou a zemiakovou kašou",
+  "cas_pripravy_min": 60,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "300g kuracie prsia",
+    "200g zemiaky",
+    "50ml smotana na varenie",
+    "20g maslo",
+    "zelenina do vývaru 150g"
+  ],
+  "priprava": "Uvarte vývar zo zeleniny. Ošúpte zemiaky a spravte kašu. Kuracie mäso zapečte v pekáči so smotanou. Servírujte spolu.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 35.5,
+    "sacharidy_g": 42.0,
+    "tuky_g": 15.2,
+    "vlaknina_g": 4.5,
+    "kalorie_kcal": 440
+  },
+  "alergeny": [
+    "mlieko"
+  ],
+  "tagy": [
+    "obed",
+    "nedeľa",
+    "polievka",
+    "kaša",
+    "mäso"
+  ]
+}

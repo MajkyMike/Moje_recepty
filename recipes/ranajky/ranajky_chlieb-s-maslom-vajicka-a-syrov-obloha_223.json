@@ -1,0 +1,36 @@
+{
+  "je_jedlo": true,
+  "kategoria": "ranajky",
+  "obrazok": "ranajky_chlieb-s-maslom-vajicka-a-syrov-obloha_223.jpg",
+  "nazov_jedla": "Fitness tanier s toastami, vajíčkami a syrom",
+  "cas_pripravy_min": 15,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "4 ks chlieb na toast",
+    "20 g maslo",
+    "4 ks vajce",
+    "80 g tvrdý syr",
+    "1 ks cibuľa",
+    "100 g šalátová uhorka",
+    "100 g červená paprika"
+  ],
+  "priprava": "Vajcia uvaríme natvrdo a nakrájame na mesiačiky. Toasty opražíme a potrieme maslom. Na taniere servírujeme toasty, vajíčka, plátky syra, nakrájanú cibuľu a čerstvú zeleninu.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 22.5,
+    "sacharidy_g": 35.0,
+    "tuky_g": 18.2,
+    "vlaknina_g": 4.5,
+    "kalorie_kcal": 415
+  },
+  "alergeny": [
+    "lepok",
+    "mlieko",
+    "vajcia"
+  ],
+  "tagy": [
+    "ranajky",
+    "fitness",
+    "vajcia",
+    "syr"
+  ]
+}

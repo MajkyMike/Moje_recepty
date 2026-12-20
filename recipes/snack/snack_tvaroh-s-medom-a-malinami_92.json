@@ -1,0 +1,31 @@
+{
+  "je_jedlo": true,
+  "kategoria": "snack",
+  "obrazok": "snack_tvaroh-s-medom-a-malinami_92.jpg",
+  "nazov_jedla": "Vychladený tvaroh s medom a malinami",
+  "cas_pripravy_min": 5,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "500 g jemného tvarohu",
+    "2 PL medu",
+    "200 g čerstvých malín"
+  ],
+  "priprava": "Vychladený tvaroh dáme do misky, polejeme medom a jemne primiešame čerstvé maliny. Ihneď podávame.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 25.5,
+    "sacharidy_g": 22.0,
+    "tuky_g": 5.0,
+    "vlaknina_g": 4.5,
+    "kalorie_kcal": 235
+  },
+  "alergeny": [
+    "mlieko"
+  ],
+  "tagy": [
+    "tvaroh",
+    "maliny",
+    "snack",
+    "letny recept",
+    "rychle"
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "je_jedlo": true,
+  "kategoria": "ranajky",
+  "obrazok": "ranajky_ovocna-miska-s-goji-a-kokosom_212.jpg",
+  "nazov_jedla": "Proteínová ovocná smoothie miska s goji a kokosom",
+  "cas_pripravy_min": 10,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "100 g ovsených vločiek",
+    "400 ml mandľového mlieka",
+    "2 ks banánu",
+    "150 g jahôd",
+    "100 g ostružín",
+    "2 PL goji",
+    "2 PL strúhaného kokosu",
+    "2 PL nasekaných orechov"
+  ],
+  "priprava": "Ovsené vločky rozmixujte s mliekom a polovicou banánu na hladkú kašu. Nalejte do misky a ozdobte zvyšným ovocím, goji, kokosom a orechmi.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 11.5,
+    "sacharidy_g": 62.0,
+    "tuky_g": 12.0,
+    "vlaknina_g": 9.5,
+    "kalorie_kcal": 395
+  },
+  "alergeny": [
+    "orechy"
+  ],
+  "tagy": [
+    "ranajky",
+    "zdrave",
+    "vegan",
+    "smoothiebowl"
+  ]
+}

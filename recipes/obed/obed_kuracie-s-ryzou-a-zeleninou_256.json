@@ -1,0 +1,36 @@
+{
+  "je_jedlo": true,
+  "kategoria": "obed",
+  "obrazok": "obed_kuracie-s-ryzou-a-zeleninou_256.jpg",
+  "nazov_jedla": "Kuracie soté so zeleninou a ryžou",
+  "cas_pripravy_min": 35,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "300 g kuracích bŕ",
+    "150 g ryže",
+    "200 g mrazenej alebo čerstvej zeleniny (mrkva, fazuľky, hrášok, kukurica)",
+    "2 PL olivového oleja",
+    "1 PL sójovej omáčky",
+    "štipka soli a mletého čierneho korenia",
+    "1 ČL sezamu"
+  ],
+  "priprava": "Ryžu uvaríme domäkka. Kuracie mäso nakrájame, orestujeme na oleji, pridáme zeleninu, sójovú omáčku a podusíme do mäkka. Servírujeme s ryžou a posypeme sezamom.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 38.5,
+    "sacharidy_g": 55.0,
+    "tuky_g": 10.2,
+    "vlaknina_g": 6.5,
+    "kalorie_kcal": 470
+  },
+  "alergeny": [
+    "sója",
+    "sezam"
+  ],
+  "tagy": [
+    "obed",
+    "fitness",
+    "kuracie mäso",
+    "ryža",
+    "zdravé jedlo"
+  ]
+}

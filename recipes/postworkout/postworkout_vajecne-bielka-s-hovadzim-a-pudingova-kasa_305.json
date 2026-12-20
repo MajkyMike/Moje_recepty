@@ -1,0 +1,39 @@
+{
+  "je_jedlo": true,
+  "kategoria": "postworkout",
+  "obrazok": "postworkout_vajecne-bielka-s-hovadzim-a-pudingova-kasa_305.jpg",
+  "nazov_jedla": "Vajcovo-hovädzie raňajky a čokoládová kaša s ovocím",
+  "cas_pripravy_min": 15,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "4 ks vajcia",
+    "150 g vaječné bielka",
+    "200 g varené hovädzie zadné",
+    "200 g šalát a paradajky",
+    "80 g pudingový prášok",
+    "100 g ryžová kaša",
+    "400 ml mlieko a voda",
+    "60 g proteín",
+    "100 g čučoriedky",
+    "40 g piškóty"
+  ],
+  "priprava": "Opečte hovädzie mäso, pridajte vajíčka a bielka, urobte praženicu a podávajte so zeleninou. Uvarte puding s ryžovou kašou, mliekom, vodou a proteínom. Nalejte do misky a ozdobte čučoriedkami a piškótami.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 48.5,
+    "sacharidy_g": 62.0,
+    "tuky_g": 14.2,
+    "vlaknina_g": 6.5,
+    "kalorie_kcal": 580
+  },
+  "alergeny": [
+    "lepok",
+    "mlieko",
+    "vajcia"
+  ],
+  "tagy": [
+    "vysokobielkovinove",
+    "fitness",
+    "sladkeslane",
+    "rañajky"
+  ]
+}

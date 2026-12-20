@@ -1,0 +1,37 @@
+{
+  "je_jedlo": true,
+  "kategoria": "obed",
+  "obrazok": "obed_kacacie-prsia-s-cestovinami_273.jpg",
+  "nazov_jedla": "Kačacie prsia s tortellini v syrovej omáčke",
+  "cas_pripravy_min": 35,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "400 g kačacie prsia",
+    "250 g tortellini (plnené syrom alebo mäsom)",
+    "200 ml smotana na šľahanie",
+    "50 g strúhaný parmezán",
+    "2 PL maslo",
+    "1 strúčik cesnaku",
+    "soľ a čierne korenie"
+  ],
+  "priprava": "Kačacie prsia opečieme na panvici kožou nadol do chrumkava, potom dopečieme. Tortellini uvaríme. Na masle orestujeme cesnak, zalejeme smotanou, pridáme parmezán a vymiešame omáčku, do ktorej primiešame tortellini. Podáva",
+  "makra_1_porcia": {
+    "bielkoviny_g": 42.5,
+    "sacharidy_g": 62.0,
+    "tuky_g": 48.0,
+    "vlaknina_g": 3.2,
+    "kalorie_kcal": 840
+  },
+  "alergeny": [
+    "lepok",
+    "mlieko",
+    "vajcia"
+  ],
+  "tagy": [
+    "kačacie prsia",
+    "tortellini",
+    "syrová omáčka",
+    "obed",
+    "hlavné jedlo"
+  ]
+}

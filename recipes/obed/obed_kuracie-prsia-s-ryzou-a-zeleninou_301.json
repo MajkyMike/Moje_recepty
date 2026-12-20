@@ -1,0 +1,31 @@
+{
+  "je_jedlo": true,
+  "kategoria": "obed",
+  "obrazok": "obed_kuracie-prsia-s-ryzou-a-zeleninou_301.jpg",
+  "nazov_jedla": "Kuracie prsia s ryžou, mrkvou a špargľou",
+  "cas_pripravy_min": 30,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "300 g kuracích pŕs",
+    "160 g ryže (suchý stav)",
+    "4 ks baby mrkvy",
+    "1 zväzok špargle",
+    "2 PL olivového oleja",
+    "soľ a korenie podľa chuti"
+  ],
+  "priprava": "Uvaríme ryžu. Kuracie prsia nakrájame, ochutíme a opečieme na panvici. Na oleji opečiemo očistenú mrkvu a špargľu domäkka. Všetko spoločne servírujeme na taniere.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 38.5,
+    "sacharidy_g": 55.0,
+    "tuky_g": 12.0,
+    "vlaknina_g": 6.5,
+    "kalorie_kcal": 490
+  },
+  "alergeny": [],
+  "tagy": [
+    "fitness",
+    "obed",
+    "kuracie",
+    "zdrave"
+  ]
+}

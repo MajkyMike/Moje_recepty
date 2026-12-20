@@ -1,0 +1,37 @@
+{
+  "je_jedlo": true,
+  "kategoria": "obed",
+  "obrazok": "obed_harula_a_pecienka.jpg",
+  "nazov_jedla": "Zemiakové placky s kuracou pečienkou",
+  "cas_pripravy_min": 45,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "500 g zemiakov",
+    "2 ks vajcia",
+    "4 PL hladká múka",
+    "2 strúčiky cesnaku",
+    "1 ČL majorán",
+    "350 g kuracia pečienka",
+    "1 ks cibuľa",
+    "2 PL olej",
+    "soľ a čierne korenie"
+  ],
+  "priprava": "Zemiaky nastrúhame, zmiešame s vajcami, múkou, cesnakom a majoránom a vyprážame placky. Na oleji orestujeme cibuľu s očistenou pečienkou domäkka, osolíme a okoreníme. Podávame spolu.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 38.5,
+    "sacharidy_g": 62.0,
+    "tuky_g": 22.4,
+    "vlaknina_g": 5.2,
+    "kalorie_kcal": 615
+  },
+  "alergeny": [
+    "lepok",
+    "vajcia"
+  ],
+  "tagy": [
+    "tradičné",
+    "zemiakové placky",
+    "pečienka",
+    "obed"
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "je_jedlo": true,
+  "kategoria": "ranajky",
+  "obrazok": "ranajky_proteinove-palacinky-s-ovocim-a-jogurtom_68.jpg",
+  "nazov_jedla": "Proteínové lievance s ovocím a gréckym jogurtom",
+  "cas_pripravy_min": 20,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "70 g špaldová hladká múka",
+    "40 g proteín chocolate brownie",
+    "100 g grécky jogurt biely 0 % tuku",
+    "2 ks slepačie vajce",
+    "100 g jahody",
+    "40 g erytritol",
+    "120 g banány",
+    "60 g čučoriedky",
+    "160 g grécky jogurt biely 0 % tuku"
+  ],
+  "priprava": "Z múky, proteínu, jogurtu a vajec vymiešame cesto, osmažíme lievance. Podávame s ovocím a jogurtom osladeným erytritolom.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 32.5,
+    "sacharidy_g": 56.0,
+    "tuky_g": 6.5,
+    "vlaknina_g": 7.0,
+    "kalorie_kcal": 437
+  },
+  "alergeny": [
+    "lepok",
+    "mlieko",
+    "vajcia"
+  ],
+  "tagy": [
+    "ranajky",
+    "lievance",
+    "proteín",
+    "fitness",
+    "ovocie"
+  ]
+}

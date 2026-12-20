@@ -1,0 +1,37 @@
+{
+  "je_jedlo": true,
+  "kategoria": "ranajky",
+  "obrazok": "ranajky_volske-oka-s-kuracimi-gulkami-a-kasou_42.jpg",
+  "nazov_jedla": "Fitness raňajky: Pšeno-ryžová kaša s ovocím a bielkovinové menu s kuracími fašírkami",
+  "cas_pripravy_min": 25,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "120 g pšeno-ryžovej kaše",
+    "400 ml mlieka alebo vody",
+    "100 g lesného ovocia",
+    "2 ČL mletého maku",
+    "1 ČL kakao a škorica",
+    "4 ks vajcia",
+    "300 g mleté kuracie prsia",
+    "4 ks celozrnný toastový chlieb"
+  ],
+  "priprava": "Kašu uvaríme v mlieku a ochutíme makom, kakaom a ovocím. Kuracie mäso vytvarujeme na fašírky a opečieme. Urobíme volské okná z vajec, opečeme toasty a všetko podávame spolu ako veľké raňajky.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 48.5,
+    "sacharidy_g": 62.0,
+    "tuky_g": 18.0,
+    "vlaknina_g": 9.5,
+    "kalorie_kcal": 595
+  },
+  "alergeny": [
+    "lepok",
+    "vajcia"
+  ],
+  "tagy": [
+    "ranajky",
+    "fitness",
+    "vysoky_obsah_bielkovin",
+    "preno_ryzova_kasa",
+    "kuracie_prsia"
+  ]
+}

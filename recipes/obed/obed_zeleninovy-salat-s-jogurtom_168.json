@@ -1,0 +1,37 @@
+{
+  "je_jedlo": true,
+  "kategoria": "obed",
+  "obrazok": "obed_zeleninovy-salat-s-jogurtom_168.jpg",
+  "nazov_jedla": "Symbiotický jogurtový šalát so sušenými paradajkami",
+  "cas_pripravy_min": 10,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "100g Červený šalát",
+    "100g Zelený šalát",
+    "100g Pekingská kapusta",
+    "50g Špenát",
+    "4 strúčiky cesnaku",
+    "300g Sabi jogurt",
+    "50g kyslá kapusta + troška jušky",
+    "40g sušené paradajky",
+    "Čierne korenie + soľ"
+  ],
+  "priprava": "Umyte a nakrájajte šaláty a kapustu. Pridajte špenát, pretlačený cesnak, jogurt, kyslú kapustu s juškou a nasekané sušené paradajky. Dochuťte soľou a čiernym korením, dobre premiešajte.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 12.5,
+    "sacharidy_g": 22.0,
+    "tuky_g": 5.2,
+    "vlaknina_g": 6.8,
+    "kalorie_kcal": 180
+  },
+  "alergeny": [
+    "mlieko"
+  ],
+  "tagy": [
+    "šalát",
+    "zdravé",
+    "probiotiká",
+    "rýchly obed",
+    "vegetariánske"
+  ]
+}

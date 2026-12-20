@@ -1,0 +1,31 @@
+{
+  "je_jedlo": true,
+  "kategoria": "obed",
+  "obrazok": "obed_pecene-gule-s-omackou-a-zemiakmi_174.jpg",
+  "nazov_jedla": "Mleté mäsové guľky s rajčinovou omáčkou a varenými zemiakmi",
+  "cas_pripravy_min": 45,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "300 g mleté mäso",
+    "1 ks červená paprika",
+    "400 g pretlak rajčinový",
+    "300 g zemiaky",
+    "1 PL olej",
+    "soľ, korenie podľa chuti"
+  ],
+  "priprava": "Mäso zmiešame s nakrájanou paprikou, vytvarujeme guľky a upečieme v rúre. Uvaríme zemiaky. Pripravíme rajčinovú omáčku, spojíme chute a podávame.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 35.5,
+    "sacharidy_g": 48.0,
+    "tuky_g": 18.2,
+    "vlaknina_g": 6.5,
+    "kalorie_kcal": 490
+  },
+  "alergeny": [],
+  "tagy": [
+    "obed",
+    "mäso",
+    "zemiaky",
+    "domáca strava"
+  ]
+}

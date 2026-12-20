@@ -1,0 +1,33 @@
+{
+  "je_jedlo": true,
+  "kategoria": "postworkout",
+  "obrazok": "postworkout_kuracie-prsia-s-ryzou-vajicka-a-tvaroh_230.jpg",
+  "nazov_jedla": "Kuracie prsia s ryžou a toasty s vajíčkami",
+  "cas_pripravy_min": 30,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "400 g kuracích prs",
+    "200 g ryže",
+    "4 ks vajec",
+    "4 plátky toastového chleba",
+    "10 g oleja"
+  ],
+  "priprava": "Kuracie prsia opečieme na panvici s trochou oleja a uvaríme ryžu. Vajcia uvarené na tvrdo prekrojíme a podávame spolu s opečenými toastami a pripraveným mäsom s ryžou.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 52.5,
+    "sacharidy_g": 75.0,
+    "tuky_g": 12.0,
+    "vlaknina_g": 4.5,
+    "kalorie_kcal": 618
+  },
+  "alergeny": [
+    "lepok",
+    "vajcia"
+  ],
+  "tagy": [
+    "fitness",
+    "vysoky_obsah_bielkovin",
+    "obed",
+    "po_trningu"
+  ]
+}

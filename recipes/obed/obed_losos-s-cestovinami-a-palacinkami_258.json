@@ -1,0 +1,36 @@
+{
+  "je_jedlo": true,
+  "kategoria": "obed",
+  "obrazok": "obed_losos-s-cestovinami-a-palacinkami_258.jpg",
+  "nazov_jedla": "Losos s restovanou zeleninou a palacinkami",
+  "cas_pripravy_min": 35,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "300g losos",
+    "200g zeleninová zmes",
+    "200g múka",
+    "250ml mlieko",
+    "2ks vajcia",
+    "2PL olej"
+  ],
+  "priprava": "Lososa opečte na panvici. Na druhej panvici restujte zeleninovú zmes. Z múky, mlieka a vajec urobte palacinky a upečte ich dozlatista. Podávajte spolu.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 38.5,
+    "sacharidy_g": 52.0,
+    "tuky_g": 22.0,
+    "vlaknina_g": 4.5,
+    "kalorie_kcal": 560
+  },
+  "alergeny": [
+    "lepok",
+    "mlieko",
+    "vajcia",
+    "ryby"
+  ],
+  "tagy": [
+    "obed",
+    "losos",
+    "palacinky",
+    "zelenina"
+  ]
+}

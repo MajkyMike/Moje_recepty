@@ -1,0 +1,35 @@
+{
+  "je_jedlo": true,
+  "kategoria": "vecera",
+  "obrazok": "vecera_kuracie-maso-so-zeleninou-a-mozzarelom_119.jpg",
+  "nazov_jedla": "Kuracie prsia s mozzarellou a čerstvou zeleninou",
+  "cas_pripravy_min": 15,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "400 g kuracie prsia",
+    "200 g mini mozzarella",
+    "200 g cherry paradajky",
+    "200 g uhorka",
+    "2 PL olivový olej",
+    "soľ",
+    "mleté čierne korenie",
+    "červená paprika mletá"
+  ],
+  "priprava": "Kuracie prsia nakrájame na rezne, ochutíme koreniami a opečieme na oleji z oboch strán do zlatista. Podávame s mini mozzarellou, nakrájanou uhorkou a cherry paradajkami.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 48.5,
+    "sacharidy_g": 7.2,
+    "tuky_g": 18.0,
+    "vlaknina_g": 2.5,
+    "kalorie_kcal": 410
+  },
+  "alergeny": [
+    "mlieko"
+  ],
+  "tagy": [
+    "bezlepku",
+    "fitness",
+    "večeře",
+    "nízkosacharidové"
+  ]
+}

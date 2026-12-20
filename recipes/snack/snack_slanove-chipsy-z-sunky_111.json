@@ -1,0 +1,29 @@
+{
+  "je_jedlo": true,
+  "kategoria": "snack",
+  "obrazok": "snack_slanove-chipsy-z-sunky_111.jpg",
+  "nazov_jedla": "Fitness chipsy z kuracej šunky so zeleninou",
+  "cas_pripravy_min": 5,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "200 g kvalitnej kuracej šunky",
+    "150 g cherry rajčín",
+    "150 g červenej papriky"
+  ],
+  "priprava": "Plátky šunky pevne zvrolíme do tvaru malých roliek. Červenú papriku nakrájame na menšie kúsky. Cherry rajčiny umyjeme. Všetko naservírujeme na tanier a podávame.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 22.5,
+    "sacharidy_g": 8.0,
+    "tuky_g": 3.5,
+    "vlaknina_g": 2.5,
+    "kalorie_kcal": 155
+  },
+  "alergeny": [],
+  "tagy": [
+    "snack",
+    "fitness",
+    "rychle",
+    "bezlepku",
+    "lowcarb"
+  ]
+}

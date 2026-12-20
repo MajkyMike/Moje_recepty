@@ -1,0 +1,37 @@
+{
+  "je_jedlo": true,
+  "kategoria": "ranajky",
+  "obrazok": "ranajky_vajickove-chlebiky-a-kasa-s-jahodami_32.jpg",
+  "nazov_jedla": "Sladka jahodova kasovica a slany toast",
+  "cas_pripravy_min": 15,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "100g ovsene vlocky",
+    "300ml mlieko",
+    "200g jahody",
+    "2ks vajcia",
+    "4ks chlieb",
+    "50g lucina",
+    "1ks uhorka",
+    "200g cherry paradajky"
+  ],
+  "priprava": "Uvarime ovsenu kasu s mliekom a ozdobime nakrajanymi jahodami. Na panvici urobime volske oka. Toastove chleby natrieme lucinou, navrch dame vajcia a podavame so zeleninou.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 22.5,
+    "sacharidy_g": 55.0,
+    "tuky_g": 14.0,
+    "vlaknina_g": 8.0,
+    "kalorie_kcal": 430
+  },
+  "alergeny": [
+    "lepok",
+    "mlieko",
+    "vajcia"
+  ],
+  "tagy": [
+    "ranajky",
+    "mealprep",
+    "kasa",
+    "zdrave"
+  ]
+}

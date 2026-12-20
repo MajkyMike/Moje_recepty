@@ -1,0 +1,37 @@
+{
+  "je_jedlo": true,
+  "kategoria": "ranajky",
+  "obrazok": "ranajky_ranajkove-taniere-s-vajickami-a-pecivom_132.jpg",
+  "nazov_jedla": "Anglické raňajky s praženicou, fazuľou a bagelom",
+  "cas_pripravy_min": 20,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "6 ks vajcia",
+    "400 g konzervovaná fazuľka v paradajkovej omáčke",
+    "4 ks párky",
+    "4 plátky toastový chlieb",
+    "2 ks bagel",
+    "100 g čerstvý šalát",
+    "20 g maslo",
+    "štipka soli a korenia"
+  ],
+  "priprava": "Párky opečieme na panvici. Vajcia rozšľaháme a urobíme krémovú praženicu. Fazuľu zohrejeme v rajnici. Bagely prekrojíme a opečieme. Podávame s čerstvým šalátom, opečenými toastami a volským okom na bageli.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 32.5,
+    "sacharidy_g": 65.0,
+    "tuky_g": 28.0,
+    "vlaknina_g": 9.5,
+    "kalorie_kcal": 680
+  },
+  "alergeny": [
+    "lepok",
+    "vajcia"
+  ],
+  "tagy": [
+    "ranajky",
+    "anglickeranajky",
+    "prazenica",
+    "bagel",
+    "tepleranajky"
+  ]
+}

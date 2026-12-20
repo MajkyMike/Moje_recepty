@@ -1,0 +1,38 @@
+{
+  "je_jedlo": true,
+  "kategoria": "snack",
+  "obrazok": "snack_nutelovy-pletenec_20.jpg",
+  "nazov_jedla": "Nutelový pletenec",
+  "cas_pripravy_min": 45,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "200 g hladká múka",
+    "100 ml vlažné mlieko",
+    "15 g čerstvé droždie",
+    "1 ks vajce",
+    "30 g maslo",
+    "40 g Nutella"
+  ],
+  "priprava": "Z mlieka, droždia a múky vypracujeme cesto a necháme nakysnúť. Vyvaľkáme, potrieme Nutellou, zvinieme, narežeme a zapletieme. Pečieme pri 180 °C cca 25 minút.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 8.5,
+    "sacharidy_g": 62.0,
+    "tuky_g": 16.0,
+    "vlaknina_g": 2.5,
+    "kalorie_kcal": 420
+  },
+  "alergeny": [
+    "lepok",
+    "mlieko",
+    "vajcia",
+    "orechy",
+    "sója"
+  ],
+  "tagy": [
+    "koláč",
+    "nutella",
+    "sladké",
+    "pečivo",
+    "snack"
+  ]
+}

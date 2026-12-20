@@ -1,0 +1,34 @@
+{
+  "je_jedlo": true,
+  "kategoria": "obed",
+  "obrazok": "obed_bataty-s-miesom-a-tvarohom_228.jpg",
+  "nazov_jedla": "Mleté hovädzie mäso so sladkými zemiakmi, cottage syrom, avokádom a paradajkami",
+  "cas_pripravy_min": 30,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "400 g mletého hovädzieho mäsa",
+    "400 g batátov",
+    "200 g cottage syru",
+    "1 ks avokáda",
+    "150 g cherry paradajok",
+    "1 PL olivového oleja",
+    "soľ a čierne korenie podľa chuti"
+  ],
+  "priprava": "Batáty ošúpte, nakrájajte a upečte v rúre. Mäso osmažte na panvici s korením. Avokádo roztlačte vidličkou. Všetky suroviny poukladajte do misky spolu s cottage syrom a nakrájanými paradajkami.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 42.5,
+    "sacharidy_g": 48.0,
+    "tuky_g": 26.0,
+    "vlaknina_g": 9.5,
+    "kalorie_kcal": 590
+  },
+  "alergeny": [
+    "mlieko"
+  ],
+  "tagy": [
+    "obed",
+    "fitness",
+    "vysokobielkovinove",
+    "bezlepku"
+  ]
+}

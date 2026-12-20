@@ -1,0 +1,36 @@
+{
+  "je_jedlo": true,
+  "kategoria": "ranajky",
+  "obrazok": "ranajky_ovsena-kasa-s-ovocim-a-cokoladou_103.jpg",
+  "nazov_jedla": "Ovocná ovsená kaša s čokoládou a jogurtom",
+  "cas_pripravy_min": 10,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "100 g ovsených vločiek",
+    "400 ml mlieka",
+    "20 g horkej čokolády",
+    "4 PL bieleho jogurtu",
+    "100 g malín",
+    "100 g ríbezlí",
+    "1 ks marhule alebo broskyne"
+  ],
+  "priprava": "Ovsené vločky zalejeme mliekom a uvaríme na miernom ohni do zhustnutia. Kašu navrstvíme do misiek, ozdobíme čerstvým ovocím, kocourom čokolády a lyžicou bieleho jogurtu.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 11.5,
+    "sacharidy_g": 52.0,
+    "tuky_g": 7.8,
+    "vlaknina_g": 8.2,
+    "kalorie_kcal": 330
+  },
+  "alergeny": [
+    "lepok",
+    "mlieko"
+  ],
+  "tagy": [
+    "kaša",
+    "ovsené",
+    "raňajky",
+    "ovocie",
+    "sladké"
+  ]
+}

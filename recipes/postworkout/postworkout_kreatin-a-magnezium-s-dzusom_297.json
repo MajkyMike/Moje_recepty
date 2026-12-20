@@ -1,0 +1,28 @@
+{
+  "je_jedlo": false,
+  "kategoria": "postworkout",
+  "obrazok": "postworkout_kreatin-a-magnezium-s-dzusom_297.jpg",
+  "nazov_jedla": "Doplnky výživy - Kreatín a Magnézium malát",
+  "cas_pripravy_min": 2,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "10 g kreatínu",
+    "5000 mg magnézium malátu",
+    "400 ml vody alebo džúsu"
+  ],
+  "priprava": "Rozpustite kreatín a magnézium malát v pohári vody alebo džúsu a dobre premiešajte. Užívajte po jedle počas dňa.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 0.0,
+    "sacharidy_g": 0.0,
+    "tuky_g": 0.0,
+    "vlaknina_g": 0.0,
+    "kalorie_kcal": 0
+  },
+  "alergeny": [],
+  "tagy": [
+    "suplementy",
+    "kreatin",
+    "magnezium",
+    "fitnes"
+  ]
+}

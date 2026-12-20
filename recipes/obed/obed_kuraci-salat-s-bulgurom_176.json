@@ -1,0 +1,32 @@
+{
+  "je_jedlo": true,
+  "kategoria": "obed",
+  "obrazok": "obed_kuraci-salat-s-bulgurom_176.jpg",
+  "nazov_jedla": "Kurací šalát s bulgurom a fermentovanou omáčkou",
+  "cas_pripravy_min": 25,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "300 g kuracie prsia",
+    "300 g uvarený bulgur",
+    "200 g mix zeleného šalátu a zeleniny",
+    "40 g fermentovaná rajčatová omáčka"
+  ],
+  "priprava": "Kuracie prsia upečte alebo orestujte. Uvarte bulgur. V miske zmiešajte zeleninu, bulgur a mäso. Polejte fermentovanou rajčatovou omáčkou a premiešajte.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 38.5,
+    "sacharidy_g": 30.2,
+    "tuky_g": 3.8,
+    "vlaknina_g": 5.0,
+    "kalorie_kcal": 330
+  },
+  "alergeny": [
+    "lepok"
+  ],
+  "tagy": [
+    " obed",
+    " fit",
+    " kuracie mäso",
+    " šalát",
+    " bulgur"
+  ]
+}

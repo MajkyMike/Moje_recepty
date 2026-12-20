@@ -1,0 +1,35 @@
+{
+  "je_jedlo": true,
+  "kategoria": "ranajky",
+  "obrazok": "ranajky_vajcova-omeleta-s-chlebom-a-zeleninou_201.jpg",
+  "nazov_jedla": "Praženica s chlebom, šunkou a čerstvou zeleninou",
+  "cas_pripravy_min": 10,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "4 ks vajcia",
+    "2 PL maslo",
+    "4 plátky celozrnný chlieb",
+    "100 g kvalitná šunka",
+    "2 ks paradajky",
+    "4 ks reďkovka",
+    "1 ks paprika"
+  ],
+  "priprava": "Na panvici rozohrejeme maslo, pridáme rozšľahané vajcia a za stáleho miešania pripravíme praženicu. Podávame s chlebom, šunkou a nakrájanou čerstvou zeleninou.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 25.5,
+    "sacharidy_g": 35.0,
+    "tuky_g": 16.5,
+    "vlaknina_g": 6.0,
+    "kalorie_kcal": 390
+  },
+  "alergeny": [
+    "lepok",
+    "vajcia"
+  ],
+  "tagy": [
+    "ranajky",
+    "prazenica",
+    "zdrave",
+    "rychle"
+  ]
+}

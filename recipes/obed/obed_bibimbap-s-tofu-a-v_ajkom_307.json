@@ -1,0 +1,37 @@
+{
+  "je_jedlo": true,
+  "kategoria": "obed",
+  "obrazok": "obed_bibimbap-s-tofu-a-v_ajkom_307.jpg",
+  "nazov_jedla": "Domáci bibimbap s tofu a vajíčkom",
+  "cas_pripravy_min": 30,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "160 g ryže",
+    "200 g tofu",
+    "2 ks vajcia",
+    "1 ks mrkva",
+    "0.5 ks uhorka",
+    "100 g červená kapusta",
+    "2 PL gochujang omáčka",
+    "1 PL olej"
+  ],
+  "priprava": "Uvaríme ryžu. Tofu nakrájame a opečieme na oleji. Zeleninu nasekáme. Na panvici urobíme volské oko. Do misiek navrstvíme ryžu, tofu, zeleninu, vajíčko a polejeme omáčkou.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 22.5,
+    "sacharidy_g": 62.0,
+    "tuky_g": 12.0,
+    "vlaknina_g": 6.5,
+    "kalorie_kcal": 440
+  },
+  "alergeny": [
+    "vajcia",
+    "sója",
+    "sezam"
+  ],
+  "tagy": [
+    "obed",
+    "ázijské",
+    "tofu",
+    "zdravé"
+  ]
+}

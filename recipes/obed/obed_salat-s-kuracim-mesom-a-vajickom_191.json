@@ -1,0 +1,37 @@
+{
+  "je_jedlo": true,
+  "kategoria": "obed",
+  "obrazok": "obed_salat-s-kuracim-mesom-a-vajickom_191.jpg",
+  "nazov_jedla": "Cezar šalát s kuracím mäsom, vajíčkom a toastom",
+  "cas_pripravy_min": 25,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "300 g kuracích pŕs",
+    "4 ks vajec",
+    "1 ks rímskeho šalátu",
+    "100 g cherry paradajok",
+    "60 g parmezánu",
+    "4 krajce toastového chleba",
+    "4 PL dresingu",
+    "2 PL olivového oleja"
+  ],
+  "priprava": "Uvaríme vajcia natvrdo. Kuracie mäso opečieme na panvici. V miske zmiešame nakrájaný šalát, paradajky, dresing, mäso, plátky vajec a posypeme parmezánom. Podávame s opečeným toastovým chlebom.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 42.5,
+    "sacharidy_g": 35.0,
+    "tuky_g": 22.0,
+    "vlaknina_g": 4.5,
+    "kalorie_kcal": 520
+  },
+  "alergeny": [
+    "lepok",
+    "mlieko",
+    "vajcia"
+  ],
+  "tagy": [
+    "šalát",
+    "obed",
+    "kuracie mäso",
+    "fitness"
+  ]
+}

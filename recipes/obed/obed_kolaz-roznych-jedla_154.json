@@ -1,0 +1,32 @@
+{
+  "je_jedlo": true,
+  "kategoria": "obed",
+  "obrazok": "obed_kolaz-roznych-jedla_154.jpg",
+  "nazov_jedla": "Kurací rezeň s opekanými zemiakmi a ryžou",
+  "cas_pripravy_min": 35,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "300 g kuracie prsia",
+    "400 g zemiaky",
+    "120 g ryža",
+    "2 PL olej",
+    "1 ks soľ",
+    "1 ks čierne korenie"
+  ],
+  "priprava": "Zemiaky ošúpeme, nakrájame a opečieme na panvici. Ryžu uvaríme v osolenej vode. Kuracie prsia naklepeme, ochutíme a opečieme dozlatista. Podávame spolu na tanieri.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 38.5,
+    "sacharidy_g": 62.0,
+    "tuky_g": 12.0,
+    "vlaknina_g": 4.5,
+    "kalorie_kcal": 520
+  },
+  "alergeny": [],
+  "tagy": [
+    "obed",
+    "kuracie",
+    "zemiaky",
+    "ryža",
+    "domáca_kuchyňa"
+  ]
+}

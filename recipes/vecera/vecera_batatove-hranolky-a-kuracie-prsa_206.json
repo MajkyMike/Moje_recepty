@@ -1,0 +1,30 @@
+{
+  "je_jedlo": true,
+  "kategoria": "vecera",
+  "obrazok": "vecera_batatove-hranolky-a-kuracie-prsa_206.jpg",
+  "nazov_jedla": "Batátové hranolky s kupracími prsiami",
+  "cas_pripravy_min": 30,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "400 g batáty",
+    "300 g kuperacie prsia",
+    "5 g olej",
+    "sol",
+    "korenie"
+  ],
+  "priprava": "Bataty nakrajajte na hranolky a upecte v teplovzduznej friteze bez oleja. Kuperacie prsia potrite olejom, okorente, osolte a upecte do zlatista.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 35.5,
+    "sacharidy_g": 45.0,
+    "tuky_g": 5.2,
+    "vlaknina_g": 6.0,
+    "kalorie_kcal": 365
+  },
+  "alergeny": [],
+  "tagy": [
+    "vecera",
+    "kuracie",
+    "bataty",
+    "fitness"
+  ]
+}

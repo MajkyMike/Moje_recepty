@@ -1,0 +1,34 @@
+{
+  "je_jedlo": true,
+  "kategoria": "postworkout",
+  "obrazok": "postworkout_makova-proteinova-palacinka-so-skoricou_283.jpg",
+  "nazov_jedla": "Proteínová maková omeleta so škoricou",
+  "cas_pripravy_min": 15,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "6x vajce",
+    "200ml bielka",
+    "60g iso prime cfm",
+    "40g mak",
+    "20ml panenský olivový olej",
+    "4g škorica cejlon"
+  ],
+  "priprava": "Vajcia a bielka vymiešame s proteínom a mletým makom. Na panvici s olivovým olejom opečieme z oboch strán na miernom ohni. Hotovú omeletu posypeme cejlónskou škoricou.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 60.0,
+    "sacharidy_g": 4.0,
+    "tuky_g": 35.0,
+    "vlaknina_g": 3.0,
+    "kalorie_kcal": 590
+  },
+  "alergeny": [
+    "vajcia",
+    "mlieko"
+  ],
+  "tagy": [
+    "afterworkoutmeal",
+    "fitness",
+    "proteine",
+    "mak"
+  ]
+}

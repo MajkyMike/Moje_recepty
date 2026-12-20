@@ -1,0 +1,35 @@
+{
+  "je_jedlo": true,
+  "kategoria": "ranajky",
+  "obrazok": "ranajky_skyr-s-ovsenymi-vlockami-a-ovocim_35.jpg",
+  "nazov_jedla": "Skyrová ovsená kaša s ovocím a orechmi",
+  "cas_pripravy_min": 5,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "260 g skyr natur",
+    "214 g banán",
+    "170 g mrazená lesná zmes",
+    "100 g ovsené vločky",
+    "100 g jahody",
+    "20 g vlašské orechy"
+  ],
+  "priprava": "Ovsené vločky zalejeme horúcou vodou alebo mliekom a necháme napučať. Primiešame skyr, pridáme rozmrazené lesné ovoce, čerstvé jahody a nakrájaný banán. Posypeme nasekanými vlašskými orechmi.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 26.5,
+    "sacharidy_g": 72.0,
+    "tuky_g": 8.5,
+    "vlaknina_g": 11.0,
+    "kalorie_kcal": 493
+  },
+  "alergeny": [
+    "lepok",
+    "mlieko",
+    "orechy"
+  ],
+  "tagy": [
+    "raňajky",
+    "fitness",
+    "zdravé",
+    "rýchle"
+  ]
+}

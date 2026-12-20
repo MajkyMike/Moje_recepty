@@ -1,0 +1,33 @@
+{
+  "je_jedlo": true,
+  "kategoria": "ranajky",
+  "obrazok": "ranajky_vajickova-omeleta-so-zeleninou-a-toastom_107.jpg",
+  "nazov_jedla": "Vajcova omletka so spenatom, hrasokom a toastom",
+  "cas_pripravy_min": 15,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "4 ks vajcia",
+    "100 g mrazeny hrasok",
+    "50 g cerstvy spenat",
+    "60 g sunka",
+    "4 krajce celozrnny toastovy chlieb",
+    "1 PL oleja"
+  ],
+  "priprava": "Na panvici osmazime hrasok, spenat a nakrajanu sunku. Pridame rozslahane vajcia a miesame, kým nevznikne husta omleta. Podavame s opecenymi toastami.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 26.5,
+    "sacharidy_g": 38.0,
+    "tuky_g": 14.2,
+    "vlaknina_g": 7.5,
+    "kalorie_kcal": 385
+  },
+  "alergeny": [
+    "lepok",
+    "vajcia"
+  ],
+  "tagy": [
+    "ranajky",
+    "vysokobielkovinove",
+    "zdrave"
+  ]
+}

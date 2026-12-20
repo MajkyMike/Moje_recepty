@@ -1,0 +1,36 @@
+{
+  "je_jedlo": true,
+  "kategoria": "obed",
+  "obrazok": "obed_indicke-curry-s-nanom_2.jpg",
+  "nazov_jedla": "Indické kuracie Butter Chicken s cesnakovým naan chlebom",
+  "cas_pripravy_min": 40,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "400 g kuracie prsia",
+    "150 ml smotana na šľahanie",
+    "200 g pretlak z paradajok",
+    "2 PL maslo",
+    "1 ks cibuľa",
+    "2 strúčiky cesnak",
+    "1 ČL garam masala",
+    "2 ks naan chlieb"
+  ],
+  "priprava": "Na masle opražíme cibuľu a cesnak, pridáme kura a korenia. Prilejeme paradajkový pretlak, podusíme a zjemníme smotanou. Podávame s teplým naan chlebom.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 38.5,
+    "sacharidy_g": 45.2,
+    "tuky_g": 26.4,
+    "vlaknina_g": 4.1,
+    "kalorie_kcal": 580
+  },
+  "alergeny": [
+    "lepok",
+    "mlieko"
+  ],
+  "tagy": [
+    "indicka_kuchyna",
+    "kuracie_maso",
+    "obed",
+    "naan"
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "je_jedlo": true,
+  "kategoria": "obed",
+  "obrazok": "obed_pecene-zemiaky-so-zeleninou_128.jpg",
+  "nazov_jedla": "Pečená zelenina so zemiakmi, mrkvou a brokolicou",
+  "cas_pripravy_min": 40,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "400 g zemiakov",
+    "2 ks mrkvy",
+    "150 g brokolice",
+    "2 PL olivového oleja",
+    "1 ČL soli",
+    "0.5 ČL mletého čierneho korenia",
+    "1 ČL sušeného rozmarínu"
+  ],
+  "priprava": "Zemiaky a mrkvu očistíme a nakrájame, brokolicu rozoberieme na ružičky. Všetko premiešame s olejom, soľou a koreninami na plechu. Pečieme pri teplote 200 °C približne 35 minút do zlatista.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 6.5,
+    "sacharidy_g": 48.0,
+    "tuky_g": 7.2,
+    "vlaknina_g": 8.0,
+    "kalorie_kcal": 285
+  },
+  "alergeny": [],
+  "tagy": [
+    "vegan",
+    "vegetariánske",
+    "bezlepkové",
+    "príloha",
+    "obed",
+    "zdravé"
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "je_jedlo": true,
+  "kategoria": "obed",
+  "obrazok": "obed_kuracie-maso-a-losos-so-zeleninou-a-ryzovymi-rezancami_47.jpg",
+  "nazov_jedla": "Kuracie mäso a losos s ryžovými rezancami a zeleninou",
+  "cas_pripravy_min": 35,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "200 g kuracích pŕs",
+    "200 g lososa",
+    "150 g ryžových rezancov",
+    "250 g miešanej zeleniny (brokolica, karfiol, mrkva)",
+    "2 PL olivového oleja",
+    "soľ a korenie podľa chuti"
+  ],
+  "priprava": "Uvarte ryžové rezance. Na oleji opražte kuracie mäso a lososa. Zeleninu uvarte v pare alebo orestujte. Všetko rozdelte do krabičiek.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 38.5,
+    "sacharidy_g": 45.0,
+    "tuky_g": 14.2,
+    "vlaknina_g": 5.0,
+    "kalorie_kcal": 455
+  },
+  "alergeny": [
+    "ryby"
+  ],
+  "tagy": [
+    "obed",
+    "mealprep",
+    "fitness",
+    "kuracie",
+    "losos",
+    "zdrave"
+  ]
+}

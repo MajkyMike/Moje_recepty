@@ -1,0 +1,36 @@
+{
+  "je_jedlo": true,
+  "kategoria": "ranajky",
+  "obrazok": "ranajky_karfiolova-omeleta-so-syrom_131.jpg",
+  "nazov_jedla": "Jednoduchá karfiolová placka",
+  "cas_pripravy_min": 20,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "150g varený karfiol",
+    "3x vajce",
+    "25g syr trappista",
+    "2.5ks ryžovo-šošovicové chlebíky",
+    "štipka sol",
+    "10g ghi maslo",
+    "sweet chilli omáčka"
+  ],
+  "priprava": "Uvarený karfiol roztlačte, primiešajte vajcia, nastrúhaný syr, rozrobené chlebíky a soľ. Na panvici s ghi maslom opečte z oboch strán dozlatista. Podávajte so sweet chilli.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 18.5,
+    "sacharidy_g": 22.0,
+    "tuky_g": 12.0,
+    "vlaknina_g": 4.5,
+    "kalorie_kcal": 260
+  },
+  "alergeny": [
+    "vajcia",
+    "mlieko"
+  ],
+  "tagy": [
+    "ranajky",
+    "karfiol",
+    "placka",
+    "fitness",
+    "bezlepok"
+  ]
+}

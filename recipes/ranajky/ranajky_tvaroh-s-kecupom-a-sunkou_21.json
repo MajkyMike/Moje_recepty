@@ -1,0 +1,35 @@
+{
+  "je_jedlo": true,
+  "kategoria": "ranajky",
+  "obrazok": "ranajky_tvaroh-s-kecupom-a-sunkou_21.jpg",
+  "nazov_jedla": "Cottage syr s kečupom, šunkou, pečivom a čerstvou zeleninou",
+  "cas_pripravy_min": 5,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "400 g cottage syr",
+    "4 PL kečup",
+    "150 g kvalitná bravčová šunka",
+    "2 ks celozrnné žemle",
+    "200 g reďkovka",
+    "200 g červená paprika"
+  ],
+  "priprava": "Cottage syr dajte do misky a polejte kečupom. Na tanier servírujte plátky šunky, celozrnne pečivo a nakrájanú reďkovku s paprikou. Podávajte ihneď.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 32.5,
+    "sacharidy_g": 38.0,
+    "tuky_g": 11.2,
+    "vlaknina_g": 7.5,
+    "kalorie_kcal": 385
+  },
+  "alergeny": [
+    "lepok",
+    "mlieko"
+  ],
+  "tagy": [
+    "ranajky",
+    "cottage",
+    "zdrave",
+    "rychle",
+    "fitness"
+  ]
+}

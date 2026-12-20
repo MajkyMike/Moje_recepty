@@ -1,0 +1,34 @@
+{
+  "je_jedlo": true,
+  "kategoria": "obed",
+  "obrazok": "obed_ryza-tuniak-cottage-zelenina_44.jpg",
+  "nazov_jedla": "Obedový box s ryžou, tuniakom, cottage syrom a čerstvou zeleninou",
+  "cas_pripravy_min": 20,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "160 g ryže",
+    "2 ks konzerva tuniaka v inej šťave",
+    "300 g cottage syra",
+    "200 g cherry paradajok",
+    "200 g uhorky",
+    "100 g ľadového šalátu"
+  ],
+  "priprava": "Uvaríme ryžu domäkka. Tuniaka scedíme. Zeleninu umyjeme a nakrájame. Do obedovej krabičky rozdelíme ryžu, tuniak, cottage syr a čerstvú zeleninu.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 38.5,
+    "sacharidy_g": 52.0,
+    "tuky_g": 8.2,
+    "vlaknina_g": 4.5,
+    "kalorie_kcal": 435
+  },
+  "alergeny": [
+    "ryby",
+    "mlieko"
+  ],
+  "tagy": [
+    "obed",
+    "mealprep",
+    "fitness",
+    "bezlepkové"
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "je_jedlo": true,
+  "kategoria": "vecera",
+  "obrazok": "vecera_ryba-so-zeleninou-a-proteinovym-napojom_233.jpg",
+  "nazov_jedla": "Pečená ryba so zeleninou a proteínový shake",
+  "cas_pripravy_min": 20,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "400 g rybie fillets (treska alebo iná ryba)",
+    "400 g mrazená zeleninová zmes (mrkva, kukurica, hrášok, fazuľky)",
+    "2 PL olivový olej",
+    "soľ a korenie podľa chuti",
+    "500 ml mlieko",
+    "60 g proteínový prášok",
+    "250 g jemný tvaroh"
+  ],
+  "priprava": "Rybu ochutíme a opečieme na panvici s olejom. Zeleninu uparíme alebo orestujeme. Na základe textu rozmixujeme mlieko, proteín a tvaroh na shake. Podávame spolu.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 55.0,
+    "sacharidy_g": 35.0,
+    "tuky_g": 12.0,
+    "vlaknina_g": 7.0,
+    "kalorie_kcal": 470
+  },
+  "alergeny": [
+    "ryby",
+    "mlieko"
+  ],
+  "tagy": [
+    "večera",
+    "zdravé",
+    "ryba",
+    "vysokoproteínové",
+    "nízkokalorické"
+  ]
+}

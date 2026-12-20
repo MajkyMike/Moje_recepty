@@ -1,0 +1,31 @@
+{
+  "je_jedlo": true,
+  "kategoria": "postworkout",
+  "obrazok": "postworkout_morcacie-prsia-so-zemiakmi_184.jpg",
+  "nazov_jedla": "Morčacie prsia so zemiakmi a sweet chilli omáčkou",
+  "cas_pripravy_min": 30,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "400 g morčacie prsia",
+    "20 g ghee maslo",
+    "500 g zemiaky",
+    "40 ml sweet chilli omáčka",
+    "korenie",
+    "soľ"
+  ],
+  "priprava": "Morčacie prsia nakrájame a orestujeme na ghee masle s korením a soľou. Zemiaky uvaríme domäkka a opečieme. Na záver všetko polejeme sweet chilli omáčkou a premiešame.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 42.0,
+    "sacharidy_g": 55.0,
+    "tuky_g": 10.0,
+    "vlaknina_g": 4.5,
+    "kalorie_kcal": 480
+  },
+  "alergeny": [],
+  "tagy": [
+    "fitness",
+    "afterworkoutmeal",
+    "morcacie prsia",
+    "vysoky obsah bielkovin"
+  ]
+}

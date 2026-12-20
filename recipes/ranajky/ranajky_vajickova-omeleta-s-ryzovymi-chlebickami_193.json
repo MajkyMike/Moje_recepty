@@ -1,0 +1,33 @@
+{
+  "je_jedlo": true,
+  "kategoria": "ranajky",
+  "obrazok": "ranajky_vajickova-omeleta-s-ryzovymi-chlebickami_193.jpg",
+  "nazov_jedla": "Praženica s tvarohom, kukuričnými chlebíkmi a šalátom",
+  "cas_pripravy_min": 10,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "20 ml olivového oleja",
+    "168 g jemného hrudkovitého tvarohu",
+    "10 ks malých vajec",
+    "54 g kukuričných chlebíkov s quinou",
+    "100 g miešaného šalátu"
+  ],
+  "priprava": "Na oleji opečieme vajíčka s tvarohom do praženice. Podávame s kukuričnými chlebíkmi a čerstvým šalátom.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 35.0,
+    "sacharidy_g": 20.0,
+    "tuky_g": 24.0,
+    "vlaknina_g": 3.0,
+    "kalorie_kcal": 450
+  },
+  "alergeny": [
+    "vajcia",
+    "mlieko"
+  ],
+  "tagy": [
+    "ranajky",
+    "fitness",
+    "bezlepkove",
+    "vysokobielkovinove"
+  ]
+}

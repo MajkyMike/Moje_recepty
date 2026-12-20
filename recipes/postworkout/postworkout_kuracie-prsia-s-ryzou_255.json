@@ -1,0 +1,31 @@
+{
+  "je_jedlo": true,
+  "kategoria": "postworkout",
+  "obrazok": "postworkout_kuracie-prsia-s-ryzou_255.jpg",
+  "nazov_jedla": "Kuracie prsia s ryžou",
+  "cas_pripravy_min": 30,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "300 g kuracích prs",
+    "160 g ryže",
+    "2 PL olivového oleja",
+    "štipka soli",
+    "štipka mletého čierneho korenia"
+  ],
+  "priprava": "Ryžu uvaríme v osolenej vode domäkka. Kuracie prsia umyjeme, osušíme, ochutíme soľou a korením a opečieme na panvici s olivovým olejom dozlatista. Podávame spolu s uvarenou ryžou.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 38.5,
+    "sacharidy_g": 52.0,
+    "tuky_g": 8.2,
+    "vlaknina_g": 2.1,
+    "kalorie_kcal": 435
+  },
+  "alergeny": [],
+  "tagy": [
+    "fitness",
+    "kuracie",
+    "ryža",
+    "obed",
+    "večera"
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "je_jedlo": true,
+  "kategoria": "obed",
+  "obrazok": "obed_kuracie-prsia-s-tofu-a-cviklou_288.jpg",
+  "nazov_jedla": "Kuracie prsia s tofu, pórm a cviklou",
+  "cas_pripravy_min": 25,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "300g kuracie prsia",
+    "200g tofu",
+    "150g pór",
+    "100g paradajky",
+    "200g cvikla",
+    "2 PL ghi maslo",
+    "2 strúčiky cesnak",
+    "2 PL sweet chilli omáčka",
+    "1 ČL soľ",
+    "0.5 ČL čierne korenie"
+  ],
+  "priprava": "Na ghi opečieme nakrájané kuracie prsia a tofu. Pridáme pór, cesnak, paradajky, korenia a sweet chilli omáčku. Dusíme do mäkka. Podávame s uvarenou cviklou.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 42.5,
+    "sacharidy_g": 22.0,
+    "tuky_g": 14.5,
+    "vlaknina_g": 5.0,
+    "kalorie_kcal": 395
+  },
+  "alergeny": [
+    "sója",
+    "mlieko"
+  ],
+  "tagy": [
+    "obed",
+    "fitness",
+    "bezlepkové",
+    "vysokobielkovinové",
+    "kuracie prsia",
+    "tofu"
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "je_jedlo": true,
+  "kategoria": "ranajky",
+  "obrazok": "ranajky_v-jcia-s-tostami-a-zeleninou_179.jpg",
+  "nazov_jedla": "Praženica s toastami, šunkou, kukuricou, paradajkami a kiwi",
+  "cas_pripravy_min": 10,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "6 ks vajcia",
+    "4 plátky toastový chlieb",
+    "100 g šunka",
+    "100 g kukurica z konzervy",
+    "2 ks paradajky",
+    "2 ks kiwi",
+    "10 g maslo"
+  ],
+  "priprava": "Na panvici rozohrejeme maslo, pridáme rozšľahané vajcia a urobíme praženicu. Toastový chlieb opečieme v hriankovači. Na tanier servírujeme praženicu, toasty, šunku, kukuricu, nakrájané paradajky a čerstvé kiwi.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 26.5,
+    "sacharidy_g": 48.0,
+    "tuky_g": 18.2,
+    "vlaknina_g": 6.5,
+    "kalorie_kcal": 460
+  },
+  "alergeny": [
+    "lepok",
+    "vajcia"
+  ],
+  "tagy": [
+    "ranajky",
+    "prazenica",
+    "rychle",
+    "fitness"
+  ]
+}

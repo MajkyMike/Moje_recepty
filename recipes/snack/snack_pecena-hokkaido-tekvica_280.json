@@ -1,0 +1,29 @@
+{
+  "je_jedlo": true,
+  "kategoria": "snack",
+  "obrazok": "snack_pecena-hokkaido-tekvica_280.jpg",
+  "nazov_jedla": "Pečená tekvica Hokkaido",
+  "cas_pripravy_min": 30,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "400 g tekvica Hokkaido",
+    "1 PL olivový olej",
+    "štipka soli",
+    "štipka tymian"
+  ],
+  "priprava": "Tekvicu Hokkaido umyjeme, očistíme a nakrájame na mesiačiky. Pokvapkáme olejom, osolíme a posypeme tymianom. Pečieme v rúre pri teplote 200 °C približne 25 až 30 minút do zmäknutia.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 2.0,
+    "sacharidy_g": 22.0,
+    "tuky_g": 3.5,
+    "vlaknina_g": 4.0,
+    "kalorie_kcal": 115
+  },
+  "alergeny": [],
+  "tagy": [
+    "snack",
+    "tekvica",
+    "fitness",
+    "nízkokalorické"
+  ]
+}

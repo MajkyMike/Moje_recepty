@@ -1,0 +1,36 @@
+{
+  "je_jedlo": true,
+  "kategoria": "ranajky",
+  "obrazok": "ranajky_vajickova-omeleta-s-kashou-a-zeleninou_266.jpg",
+  "nazov_jedla": "Vajcova omleta so syrom, jogurtova kasa s jablkom a zelenina",
+  "cas_pripravy_min": 15,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "4 ks vajcia",
+    "60 g tvrdy syr",
+    "2 ks mocarela",
+    "300 g biely jogurt",
+    "2 ks jablko",
+    "100 g cherry tanciky",
+    "100 g uhorka",
+    "2 salky cierny caj"
+  ],
+  "priprava": "Vajcia rozslahame a spravime omletu, posypeme syrom. Kyselou smotanou alebo jogurtom zalejeme nastruhane jablko v miske. Pridame nakrajanu zeleninu a mocarelu. Podavame s teplym cajom.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 35.5,
+    "sacharidy_g": 30.0,
+    "tuky_g": 25.0,
+    "vlaknina_g": 4.5,
+    "kalorie_kcal": 490
+  },
+  "alergeny": [
+    "mlieko",
+    "vajcia"
+  ],
+  "tagy": [
+    "ranajky",
+    "fitness",
+    "zdrave",
+    "bielkoviny"
+  ]
+}

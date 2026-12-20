@@ -1,0 +1,33 @@
+{
+  "je_jedlo": true,
+  "kategoria": "obed",
+  "obrazok": "obed_hovadzie-s-paprikou-a-ryzou_153.jpg",
+  "nazov_jedla": "Hovädzie soté s paprikou a kurkumovou ryžou",
+  "cas_pripravy_min": 30,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "300 g hovädzieho mäsa",
+    "2 ks červenej papriky",
+    "1 ks cibule",
+    "2 strúčiky cesnaku",
+    "160 g ryže",
+    "1 ČL kurkumy",
+    "2 PL oleja",
+    "soľ a čierne korenie"
+  ],
+  "priprava": "Uvaríme ryžu s kurkumou. Na oleji orestujeme nakrájanú cibuľu, cesnak a na tenké rezance nakrájané hovädzie mäso. Pridáme papriku, podusíme do mäkka, ochutíme soľou a korením. Podávame s ryžou.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 35.0,
+    "sacharidy_g": 60.0,
+    "tuky_g": 12.0,
+    "vlaknina_g": 5.0,
+    "kalorie_kcal": 490
+  },
+  "alergeny": [],
+  "tagy": [
+    "obed",
+    "hovädzie",
+    "ryža",
+    "bezlepkové"
+  ]
+}

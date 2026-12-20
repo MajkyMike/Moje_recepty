@@ -1,0 +1,35 @@
+{
+  "je_jedlo": true,
+  "kategoria": "obed",
+  "obrazok": "obed_kuracie-prsia-so-zemiakmi-a-cviklou_152.jpg",
+  "nazov_jedla": "Kuracie prsia s pečenými zemiakmi, cviklou a cesnakovým cottage",
+  "cas_pripravy_min": 35,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "400 g kuracích prsiat",
+    "600 g zemiakov",
+    "200 g varenej cvikly",
+    "180 g cottage syra",
+    "2 strúčiky cesnaku",
+    "2 PL olivového oleja",
+    "soľ a čierne korenie pod chuťou",
+    "bylinky pod chuťou"
+  ],
+  "priprava": "Zemiaky nakrájame na mesiačiky, potrieme olejom a pečieme. Kuracie prsia opečieme na panvici. Cviklu uvaríme. Cottage syr zmiešame s pretlačeným cesnakom. Podávame spolu na tanieri.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 48.5,
+    "sacharidy_g": 62.0,
+    "tuky_g": 12.0,
+    "vlaknina_g": 7.5,
+    "kalorie_kcal": 535
+  },
+  "alergeny": [
+    "mlieko"
+  ],
+  "tagy": [
+    "obed",
+    "vysokobielkovinove",
+    "kuracie_prsia",
+    "zemiaky"
+  ]
+}

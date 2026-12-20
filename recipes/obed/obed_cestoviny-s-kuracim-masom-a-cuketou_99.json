@@ -1,0 +1,34 @@
+{
+  "je_jedlo": true,
+  "kategoria": "obed",
+  "obrazok": "obed_cestoviny-s-kuracim-masom-a-cuketou_99.jpg",
+  "nazov_jedla": "Cuketové cestoviny s kuracím mäsom a paradajkami",
+  "cas_pripravy_min": 25,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "200 g cestovín",
+    "300 g kuracích pŕs",
+    "1 ks stredne veľká cuketa",
+    "150 g cherry paradajok",
+    "2 PL olivového oleja",
+    "soľ a čierne korenie podľa chuti"
+  ],
+  "priprava": "Cestoviny uvaríme al dente. Na panvici orestujeme nakrájané kuracie mäso a nastrúhanú cuketu, pridáme paradajky a restujeme do mäkka. Primiešame uvarené cestoviny, dochutíme soľou a korením.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 35.5,
+    "sacharidy_g": 55.0,
+    "tuky_g": 12.0,
+    "vlaknina_g": 5.0,
+    "kalorie_kcal": 475
+  },
+  "alergeny": [
+    "lepok"
+  ],
+  "tagy": [
+    "obed",
+    "cestoviny",
+    "kuracie mäso",
+    "cuketa",
+    "meal prep"
+  ]
+}

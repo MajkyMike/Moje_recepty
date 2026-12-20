@@ -1,0 +1,39 @@
+{
+  "je_jedlo": true,
+  "kategoria": "ranajky",
+  "obrazok": "ranajky_vajickova-omeleta-s-syrom-sunkou-kase-a-ovocim_9.jpg",
+  "nazov_jedla": "Bohaté raňajkové menu: miešané vajíčka so syrom, šunka, celozrnný chlieb, kaša, orechy a čerstvé ovocie",
+  "cas_pripravy_min": 15,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "4 ks vajcia",
+    "60 g strúhaný syr",
+    "100 g kuracia šunka",
+    "4 krajce celozrnný chlieb",
+    "100 g ovsené vločky",
+    "400 ml mlieko",
+    "40 g mix orechov",
+    "200 g jahody, čučoriedky a pitahaya"
+  ],
+  "priprava": "Vajcia urobte na panvici ako praženicu a posypte syrom. Zohrejte mlieko s vločkami na kašu. Pripravte šunku, chlieb, orechy a nakrájané ovocie na taniere.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 38.5,
+    "sacharidy_g": 62.0,
+    "tuky_g": 26.5,
+    "vlaknina_g": 9.5,
+    "kalorie_kcal": 655
+  },
+  "alergeny": [
+    "lepok",
+    "mlieko",
+    "vajcia",
+    "orechy"
+  ],
+  "tagy": [
+    "ranajky",
+    "fitness",
+    "bohate",
+    "vlocky",
+    "vajcia"
+  ]
+}

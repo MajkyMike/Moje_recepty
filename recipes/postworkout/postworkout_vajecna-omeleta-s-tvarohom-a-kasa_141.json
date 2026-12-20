@@ -1,0 +1,38 @@
+{
+  "je_jedlo": true,
+  "kategoria": "postworkout",
+  "obrazok": "postworkout_vajecna-omeleta-s-tvarohom-a-kasa_141.jpg",
+  "nazov_jedla": "Vajcovo-tvarohová praženica s kašou a zeleninou",
+  "cas_pripravy_min": 15,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "260g vajcia",
+    "200g tvaroh",
+    "soľ",
+    "100g ryžová kaša",
+    "50g pohánková kaša",
+    "50g proteín",
+    "10g kakao",
+    "500ml mlieko",
+    "uhorka",
+    "paradajky"
+  ],
+  "priprava": "Kašu uvaríme v mlieku s proteínom a kakaom. V panvici zmiešame vajcia s tvarohom a soľou, opečieme do praženice. Podávame so zeleninou.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 55.0,
+    "sacharidy_g": 65.0,
+    "tuky_g": 18.0,
+    "vlaknina_g": 6.0,
+    "kalorie_kcal": 640
+  },
+  "alergeny": [
+    "vajcia",
+    "mlieko"
+  ],
+  "tagy": [
+    "postworkout",
+    "vysoky_obsah_bielkovin",
+    "ranajky",
+    "jedlo"
+  ]
+}

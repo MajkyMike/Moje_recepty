@@ -1,0 +1,31 @@
+{
+  "je_jedlo": true,
+  "kategoria": "snack",
+  "obrazok": "snack_proteinovy-puding-s-palacinkou_215.jpg",
+  "nazov_jedla": "Domáca palacinka s proteínovým pudingom",
+  "cas_pripravy_min": 10,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "100 g domáce palacinky",
+    "400 g High protein pudding chocolate flavour Milbona"
+  ],
+  "priprava": "Pripravte domáce palacinky podľa obľúbeného receptu. Po upečení ich naplňte alebo polejte čokoládovým proteinovým pudingom Milbona a ihneď podávajte ako sladkú bodku.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 20.0,
+    "sacharidy_g": 22.0,
+    "tuky_g": 3.5,
+    "vlaknina_g": 1.5,
+    "kalorie_kcal": 119
+  },
+  "alergeny": [
+    "lepok",
+    "mlieko",
+    "vajcia"
+  ],
+  "tagy": [
+    "sladké",
+    "dezert",
+    "vysokoproteínové",
+    "palacinky"
+  ]
+}

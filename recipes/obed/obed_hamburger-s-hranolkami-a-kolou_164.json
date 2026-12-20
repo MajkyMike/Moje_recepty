@@ -1,0 +1,34 @@
+{
+  "je_jedlo": true,
+  "kategoria": "obed",
+  "obrazok": "obed_hamburger-s-hranolkami-a-kolou_164.jpg",
+  "nazov_jedla": "Hovädzí burger s hranolkami",
+  "cas_pripravy_min": 30,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "400 g hovädzieho mletého mäsa",
+    "2 ks hamburgerové žemle so sezamom",
+    "400 g zemiakov na hranolky",
+    "2 PL oleja",
+    "2 listy šalátu",
+    "2 PL omáčky podla chuti"
+  ],
+  "priprava": "Mäso tvarujte na placky a ugrilujte. Zemiaky nakrájajte, upečte ako hranolky. Žemle opražte, naplňte mäsom, šalátom a omáčkou. Podávajte s hranolkami.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 35.5,
+    "sacharidy_g": 65.0,
+    "tuky_g": 25.0,
+    "vlaknina_g": 6.0,
+    "kalorie_kcal": 650
+  },
+  "alergeny": [
+    "lepok",
+    "sezam"
+  ],
+  "tagy": [
+    "burger",
+    "hranolky",
+    "obed",
+    "rýchle"
+  ]
+}

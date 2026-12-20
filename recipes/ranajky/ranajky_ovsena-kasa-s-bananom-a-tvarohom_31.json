@@ -1,0 +1,35 @@
+{
+  "je_jedlo": true,
+  "kategoria": "ranajky",
+  "obrazok": "ranajky_ovsena-kasa-s-bananom-a-tvarohom_31.jpg",
+  "nazov_jedla": "Rýchla ovocná ovsená kaša s tvarohom a semienkami",
+  "cas_pripravy_min": 10,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "300 ml mlieka",
+    "120 g ovsených vločiek",
+    "1 ks banán",
+    "200 g jemného tvarohu",
+    "2 PL semienok",
+    "1 ČL kakaa"
+  ],
+  "priprava": "Do misky nalejeme mlieko, pridáme ovsené vločky a nakrájaný banán. Vmiešame tvaroh a dobre premiešame. Na vrch poukladáme semienka a posypeme kakaom. Necháme odstáť a podávame.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 22.5,
+    "sacharidy_g": 52.0,
+    "tuky_g": 8.0,
+    "vlaknina_g": 6.5,
+    "kalorie_kcal": 365
+  },
+  "alergeny": [
+    "lepok",
+    "mlieko"
+  ],
+  "tagy": [
+    "ranajky",
+    "zdrave",
+    "ovsenevlocky",
+    "fitness",
+    "rychle"
+  ]
+}

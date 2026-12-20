@@ -1,0 +1,37 @@
+{
+  "je_jedlo": true,
+  "kategoria": "ranajky",
+  "obrazok": "ranajky_jablkova-strudla-kasa-so-slivkami_109.jpg",
+  "nazov_jedla": "Kaša ako jablková štrúdľa so slivkami",
+  "cas_pripravy_min": 15,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "100 g ovsených vločiek",
+    "350 ml mlieka",
+    "2 ks jablka",
+    "4 ks sliviek",
+    "1 ČL mletej škorice",
+    "20 g arašidového masla",
+    "150 g bieleho jogurtu"
+  ],
+  "priprava": "Ovsené vločky uvaríme v mlieku domäkka. Na panvici orestujeme nakrájané jablká a slivky so škoricou. Kašu nalejeme do misiek, navrch navrstvíme ovocie, jogurt, pridáme arašidové maslo a posypeme škoricou.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 14.5,
+    "sacharidy_g": 52.0,
+    "tuky_g": 9.0,
+    "vlaknina_g": 8.0,
+    "kalorie_kcal": 355
+  },
+  "alergeny": [
+    "lepok",
+    "mlieko",
+    "orechy"
+  ],
+  "tagy": [
+    "raňajky",
+    "kaša",
+    "sladké",
+    "ovocie",
+    "škorica"
+  ]
+}

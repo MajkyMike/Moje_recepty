@@ -1,0 +1,34 @@
+{
+  "je_jedlo": true,
+  "kategoria": "ranajky",
+  "obrazok": "ranajky_omeleta-so-syrom-a-zeleninou_166.jpg",
+  "nazov_jedla": "Vajcová omeleta so syrom a čerstvou zeleninou",
+  "cas_pripravy_min": 10,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "4 ks vajcia",
+    "60 g strúhaný syr",
+    "1 PL maslo",
+    "1 ks uhorka",
+    "2 ks paradajka",
+    "štipka soli"
+  ],
+  "priprava": "Vajcia rozšľaháme a upečieme na panvici s trochou masla. Posypeme strúhaným syrom, necháme rozpustiť a podávame s nakrájanou uhorkou a paradajkami.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 18.5,
+    "sacharidy_g": 3.2,
+    "tuky_g": 16.8,
+    "vlaknina_g": 1.5,
+    "kalorie_kcal": 235
+  },
+  "alergeny": [
+    "vajcia",
+    "mlieko"
+  ],
+  "tagy": [
+    "ranajky",
+    "omeleta",
+    "syr",
+    "rýchle"
+  ]
+}

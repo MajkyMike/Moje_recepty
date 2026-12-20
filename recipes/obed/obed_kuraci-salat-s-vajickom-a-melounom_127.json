@@ -1,0 +1,31 @@
+{
+  "je_jedlo": true,
+  "kategoria": "obed",
+  "obrazok": "obed_kuraci-salat-s-vajickom-a-melounom_127.jpg",
+  "nazov_jedla": "Letný obedový šalát s kuracím mäsom, vajcom a melónom",
+  "cas_pripravy_min": 20,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "300 g kuracie prsia",
+    "4 ks vajcia",
+    "300 g miešaný zeleninový šalát",
+    "400 g čerstvý melón"
+  ],
+  "priprava": "Kuracie prsia upečieme alebo uvaríme. Vajcia uvarené na tvrdo ošúpeme a nakrájame. Zeleninu zmiešame v miske, navrch poukladáme mäso a vajcia. Podávame s nakrájaným melónom.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 38.5,
+    "sacharidy_g": 25.0,
+    "tuky_g": 12.0,
+    "vlaknina_g": 4.5,
+    "kalorie_kcal": 360
+  },
+  "alergeny": [
+    "vajcia"
+  ],
+  "tagy": [
+    "obed",
+    "fitness",
+    "vysokobielkovinove",
+    "leto"
+  ]
+}

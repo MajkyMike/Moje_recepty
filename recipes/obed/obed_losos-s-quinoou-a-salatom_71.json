@@ -1,0 +1,35 @@
+{
+  "je_jedlo": true,
+  "kategoria": "obed",
+  "obrazok": "obed_losos-s-quinoou-a-salatom_71.jpg",
+  "nazov_jedla": "Lososová poke bowl s quinou a zeleninou",
+  "cas_pripravy_min": 25,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "300g losos",
+    "160g quinoa",
+    "100g edamame",
+    "200g miešaná zeleninová zmes",
+    "2 PL olivový olej",
+    "soľ a korenie podľa chuti"
+  ],
+  "priprava": "Quinu uvaríme podľa návodu. Lososa nakrájame na kocky, ochutíme a opečieme na oleji. Edamame uvaríme. Na tanier servírujeme quinu, opečeného lososa, edamame a čerstvú zeleninu.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 38.5,
+    "sacharidy_g": 52.0,
+    "tuky_g": 18.2,
+    "vlaknina_g": 8.5,
+    "kalorie_kcal": 520
+  },
+  "alergeny": [
+    "ryby",
+    "sója"
+  ],
+  "tagy": [
+    "losos",
+    "quinoa",
+    "zdravý obed",
+    "fitness",
+    "bowl"
+  ]
+}

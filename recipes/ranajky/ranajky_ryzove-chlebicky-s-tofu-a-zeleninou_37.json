@@ -1,0 +1,35 @@
+{
+  "je_jedlo": true,
+  "kategoria": "ranajky",
+  "obrazok": "ranajky_ryzove-chlebicky-s-tofu-a-zeleninou_37.jpg",
+  "nazov_jedla": "Ryžové chlebíky s tofu, nátierkou a čerstvou zeleninou",
+  "cas_pripravy_min": 10,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "6 ks ryžový chlebík",
+    "200 g biele alebo údené tofu",
+    "4 PL žervé alebo Lučina",
+    "1 ks šalátová uhorka",
+    "2 ks paradajka",
+    "50 g čerstvý šalát"
+  ],
+  "priprava": "Ryžové chlebíky potrieme nátierkou, obložíme nakrájaným tofu a posypeme korením. Obalíme čerstvou zeleninou nakrájanou na plátky.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 16.5,
+    "sacharidy_g": 35.0,
+    "tuky_g": 9.0,
+    "vlaknina_g": 4.5,
+    "kalorie_kcal": 285
+  },
+  "alergeny": [
+    "mlieko",
+    "sója"
+  ],
+  "tagy": [
+    "ranajky",
+    "fitness",
+    "zdrave",
+    "chudnutie",
+    "veggie"
+  ]
+}

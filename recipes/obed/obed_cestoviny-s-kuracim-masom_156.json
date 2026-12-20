@@ -1,0 +1,36 @@
+{
+  "je_jedlo": true,
+  "kategoria": "obed",
+  "obrazok": "obed_cestoviny-s-kuracim-masom_156.jpg",
+  "nazov_jedla": "Kremove cestoviny s kuracim masom, hubami a parmezanom",
+  "cas_pripravy_min": 30,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "250 g cestoviny tagliatelle",
+    "300 g kuracie prsia",
+    "200 g sampinony",
+    "200 ml smotana na varenie 33%",
+    "50 g parmezan",
+    "2 PL olivovy olej",
+    "1 C L sol",
+    "0.5 C L mlete cierne korenie"
+  ],
+  "priprava": "Uvarime cestoviny. Na oleji opecieme kuracie prsia a huby. Pridame smotanu, premiesame s cestovinami a posypeme parmezanom a klickami.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 42.5,
+    "sacharidy_g": 65.0,
+    "tuky_g": 22.0,
+    "vlaknina_g": 4.5,
+    "kalorie_kcal": 630
+  },
+  "alergeny": [
+    "lepok",
+    "mlieko"
+  ],
+  "tagy": [
+    "cestoviny",
+    "kuracie",
+    "obed",
+    "kremove"
+  ]
+}

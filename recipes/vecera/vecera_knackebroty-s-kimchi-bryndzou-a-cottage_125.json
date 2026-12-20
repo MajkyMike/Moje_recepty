@@ -1,0 +1,33 @@
+{
+  "je_jedlo": true,
+  "kategoria": "vecera",
+  "obrazok": "vecera_knackebroty-s-kimchi-bryndzou-a-cottage_125.jpg",
+  "nazov_jedla": "Knäckebroty s kimchi, bryndzou a cottage cheese",
+  "cas_pripravy_min": 5,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "6 ks knäckebrot",
+    "200 g kimchi",
+    "160 g bryndza",
+    "300 g cottage cheese",
+    "1 ks šalátová uhorka"
+  ],
+  "priprava": "Knäckebroty poukladáme na tanier. Na každý kúsok navrstvíme kimchi a rozdrobenú bryndzu. Podávame s cottage cheese a čerstvou uhorkou.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 32.5,
+    "sacharidy_g": 38.0,
+    "tuky_g": 14.2,
+    "vlaknina_g": 6.5,
+    "kalorie_kcal": 410
+  },
+  "alergeny": [
+    "lepok",
+    "mlieko"
+  ],
+  "tagy": [
+    "rýchla večera",
+    "fitness",
+    "vysokobielkovinové",
+    "bez varenia"
+  ]
+}

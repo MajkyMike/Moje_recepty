@@ -1,0 +1,34 @@
+{
+  "je_jedlo": true,
+  "kategoria": "preworkout",
+  "obrazok": "preworkout_vajecna-placka-s-proteinom-a-kakauom_286.jpg",
+  "nazov_jedla": "Proteínová omeleta s kakaom a ghi maslom",
+  "cas_pripravy_min": 15,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "4 ks domáce vajíčka",
+    "500 ml tekuté bielka",
+    "10 ml virgin oil",
+    "4 g škorica cejlon",
+    "40 g iso prime cfm proteín",
+    "20 g ghi maslo",
+    "10 g plnotučné kakao"
+  ],
+  "priprava": "Vajcia a bielka vymiešame s proteínom a škoricou. Zmes upečieme na oleji z oboch strán. Na vrch navrstvíme roztopené ghi maslo zmiešané s kakaom.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 60,
+    "sacharidy_g": 4,
+    "tuky_g": 26,
+    "vlaknina_g": 2,
+    "kalorie_kcal": 500
+  },
+  "alergeny": [
+    "vajcia",
+    "mlieko"
+  ],
+  "tagy": [
+    "preworkout",
+    "vysokoproteínové",
+    "nízkosacharidové"
+  ]
+}

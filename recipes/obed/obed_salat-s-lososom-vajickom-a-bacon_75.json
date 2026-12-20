@@ -1,0 +1,37 @@
+{
+  "je_jedlo": true,
+  "kategoria": "obed",
+  "obrazok": "obed_salat-s-lososom-vajickom-a-bacon_75.jpg",
+  "nazov_jedla": "Teplý šalát s lososom, pošírovaným vajcom a quinoou",
+  "cas_pripravy_min": 25,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "200g losos na kocky",
+    "2 ks vajce",
+    "100g quinoa",
+    "60g šunka alebo slanina",
+    "100g baby špenát",
+    "100g cherry paradajky",
+    "80g brokolica (broccolini)",
+    "2 PL olivový olej"
+  ],
+  "priprava": "Uvarte quinou. Na panvici orestujte lososa, šunku a broccolini. Upošírujte vajcia. Na tanier vrstvite špenát, quinou, zeleninu, lososa, šunku a navrch položte vajce. Prelejte olejom.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 32.5,
+    "sacharidy_g": 38.0,
+    "tuky_g": 22.0,
+    "vlaknina_g": 6.5,
+    "kalorie_kcal": 490
+  },
+  "alergeny": [
+    "vajcia",
+    "ryby"
+  ],
+  "tagy": [
+    "šalát",
+    "losos",
+    "quinoa",
+    "zdravý obed",
+    "bezlepkové"
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "je_jedlo": true,
+  "kategoria": "ranajky",
+  "obrazok": "ranajky_paranky-s-chlebom-a-ovocim_237.jpg",
+  "nazov_jedla": "Vyvážené raňajkové trio: párky, toast s hríbmi a jablko s arašidovým maslom",
+  "cas_pripravy_min": 15,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "4 ks párky (92% mäsa)",
+    "4 ks toastový chlieb",
+    "80 g light syr nátierkový (Karička)",
+    "200 g šampiňóny",
+    "1 ks jarná cibuľka",
+    "2 ks jablko",
+    "2 PL arašidové maslo",
+    "100 g cherry tomatky",
+    "100 g šalátová uhorka",
+    "4 PL kečup",
+    "štipka mletá škorica"
+  ],
+  "priprava": "Párky uvaríme. Na panvici orestujeme nakrájané hríby a cibuľku. Toastový chlieb natrieme nátierkovým syrom a obložíme hríbovou zmesou. Jablká nakrájame, polejeme arašidovým maslom a posypeme škoricou. Podávame so zelenin",
+  "makra_1_porcia": {
+    "bielkoviny_g": 24.5,
+    "sacharidy_g": 48.0,
+    "tuky_g": 22.0,
+    "vlaknina_g": 7.5,
+    "kalorie_kcal": 490
+  },
+  "alergeny": [
+    "lepok",
+    "mlieko",
+    "orechy"
+  ],
+  "tagy": [
+    "ranajky",
+    "pariky",
+    "toast",
+    "jablko",
+    "sladkeislane"
+  ]
+}

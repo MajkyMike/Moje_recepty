@@ -1,0 +1,32 @@
+{
+  "je_jedlo": true,
+  "kategoria": "ranajky",
+  "obrazok": "ranajky_ryzovo-cirokova-kasa-s-kakauom_186.jpg",
+  "nazov_jedla": "Čokoládová ryžovo-ciroková kaša s proteínom",
+  "cas_pripravy_min": 10,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "120 g ryžovo-cirokovej kaše",
+    "400 ml mlieka alebo vody",
+    "60 g čokoládového proteínu",
+    "2 PL nealkalizovaného kakaa",
+    "1 ČL omega-3 oleja"
+  ],
+  "priprava": "Kašu zalejeme vriacou tekutinou a necháme 3 minúty odstáť. Vmiešame proteín, kakao a omega-3 olej. Dôkladne premiešame a podávame.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 32.5,
+    "sacharidy_g": 48.0,
+    "tuky_g": 6.5,
+    "vlaknina_g": 5.0,
+    "kalorie_kcal": 380
+  },
+  "alergeny": [
+    "mlieko"
+  ],
+  "tagy": [
+    "ranajky",
+    "kaša",
+    "proteín",
+    "fitness"
+  ]
+}

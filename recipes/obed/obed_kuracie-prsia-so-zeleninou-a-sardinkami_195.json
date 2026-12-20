@@ -1,0 +1,33 @@
+{
+  "je_jedlo": true,
+  "kategoria": "obed",
+  "obrazok": "obed_kuracie-prsia-so-zeleninou-a-sardinkami_195.jpg",
+  "nazov_jedla": "Kuracie prsia s brokolicou, sardinkami a avokádovou nátierkou",
+  "cas_pripravy_min": 20,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "400 g kuracie prsia",
+    "300 g brokolica",
+    "2 ks konzervované sardinky vo vlastnej šťave",
+    "1 ks avokádo",
+    "1 PL olivový olej",
+    "štipka soli a mletého čierneho korenia"
+  ],
+  "priprava": "Kuracie prsia umyjeme, ochutíme korením a opečieme na oleji. Brokolicu uvaríme v pare domäkka. Avokádo roztlačíme na nátierku. Podávame s pripravenými sardinkami.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 48.5,
+    "sacharidy_g": 9.2,
+    "tuky_g": 15.6,
+    "vlaknina_g": 5.1,
+    "kalorie_kcal": 380
+  },
+  "alergeny": [
+    "ryby"
+  ],
+  "tagy": [
+    "obed",
+    "fitness",
+    "vysoky_obsah_bielkovin",
+    "bez_lepok"
+  ]
+}

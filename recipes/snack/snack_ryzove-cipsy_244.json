@@ -1,0 +1,30 @@
+{
+  "je_jedlo": true,
+  "kategoria": "snack",
+  "obrazok": "snack_ryzove-cipsy_244.jpg",
+  "nazov_jedla": "Domáce ryžové čipsy z ryžového papiera",
+  "cas_pripravy_min": 10,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "4 ks ryžový papier",
+    "2 PL olej",
+    "1 ČL mletá paprika",
+    "1 štipka soľ"
+  ],
+  "priprava": "Ryžový papier nakrájajte na menšie kúsky. Potrite alebo nastriekajte olejom, posypte soľou a mletou paprikou. Pečte v rúre pri 200 °C asi 3 až 5 minút, kým nenafúknu a nebudú chrumkavé.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 1.5,
+    "sacharidy_g": 35.0,
+    "tuky_g": 7.0,
+    "vlaknina_g": 0.5,
+    "kalorie_kcal": 210
+  },
+  "alergeny": [],
+  "tagy": [
+    "snack",
+    "chrumkavé",
+    "bezlepkové",
+    "ryžový papier",
+    "rýchle"
+  ]
+}

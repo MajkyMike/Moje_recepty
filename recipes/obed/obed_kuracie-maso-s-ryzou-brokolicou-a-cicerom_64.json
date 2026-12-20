@@ -1,0 +1,32 @@
+{
+  "je_jedlo": true,
+  "kategoria": "obed",
+  "obrazok": "obed_kuracie-maso-s-ryzou-brokolicou-a-cicerom_64.jpg",
+  "nazov_jedla": "Kuracie prsia s ryžou, brokolicou a cícerom",
+  "cas_pripravy_min": 30,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "300 g kuracích prsíčok",
+    "160 g ryže",
+    "200 g brokolice",
+    "100 g vareného cíceru",
+    "2 ks rajčín",
+    "2 PL olivového oleja",
+    "soľ a korenie podľa chuti"
+  ],
+  "priprava": "Uvaríme ryžu. Kuracie mäso nakrájame a orestujeme na oleji s korenibami. Pridáme ružičky brokolice a cícer, chvíľu podusíme. Podávame s uvarenou ryžou a čerstvými rajčinami.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 38.5,
+    "sacharidy_g": 55.0,
+    "tuky_g": 12.0,
+    "vlaknina_g": 6.5,
+    "kalorie_kcal": 480
+  },
+  "alergeny": [],
+  "tagy": [
+    "obed",
+    "kuracie",
+    "fitness",
+    "bezlepok"
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "je_jedlo": true,
+  "kategoria": "obed",
+  "obrazok": "obed_domaca-pizza_279.jpg",
+  "nazov_jedla": "Domáca fitness pizza",
+  "cas_pripravy_min": 30,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "125g palacinkové cesto Dr.Oetker",
+    "250g tvaroh odtučnený jemný",
+    "75g tekuté bielka",
+    "0.5ks vajce",
+    "bazalka",
+    "granulovaný cesnak",
+    "čierne korenie",
+    "1ks celé paradajky zmixované",
+    "10ml sweet chilli",
+    "cesnak 1.5x",
+    "5ml olivový olej",
+    "0.5g soľ",
+    "Šunka 97% 1.5ks",
+    "Hovädzie carpaccio 35g",
+    "25g syr trappista",
+    "7.5g parmezán"
+  ],
+  "priprava": "Zmiešajte suroviny na cesto a upečte. Pripravte paradajkovú omáčku a rozotrite na cesto. Pridajte šunku, carpaccio a syry. Pečte dozlatista podľa konzistencie.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 70.0,
+    "sacharidy_g": 52.5,
+    "tuky_g": 20.0,
+    "vlaknina_g": 5.0,
+    "kalorie_kcal": 675
+  },
+  "alergeny": [
+    "lepok",
+    "mlieko",
+    "vajcia"
+  ],
+  "tagy": [
+    "pizza",
+    "fitness",
+    "obed",
+    "večera",
+    "domáce"
+  ]
+}

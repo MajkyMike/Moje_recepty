@@ -1,0 +1,38 @@
+{
+  "je_jedlo": true,
+  "kategoria": "obed",
+  "obrazok": "obed_hovadzie-karbonatky-s-opekanymi-zemiakmi-a-cuketou_157.jpg",
+  "nazov_jedla": "Hovädzie karbonátky so zemiakmi, špenátom a sladká kaša",
+  "cas_pripravy_min": 35,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "400 g hovädzie zadné",
+    "1 ks vajce",
+    "400 g zemiaky",
+    "200 g mrazený špenát",
+    "100 g pohánková a ryžová kaša",
+    "50 g proteínový prášok",
+    "300 ml mlieko",
+    "100 g jahody",
+    "1 ČL cejlon škorica",
+    "štipka soli"
+  ],
+  "priprava": "Mleté hovädzie mäso zmiešame so soľou, tvarujeme karbonátky a upečieme. Zemiaky upečieme v rúre. Špenát podusíme s vajíčkom. Kašu zalejeme teplým mliekom, primiešame proteín, škoricu a obložíme jahodami.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 55.5,
+    "sacharidy_g": 75.0,
+    "tuky_g": 18.2,
+    "vlaknina_g": 9.5,
+    "kalorie_kcal": 680
+  },
+  "alergeny": [
+    "mlieko",
+    "vajcia"
+  ],
+  "tagy": [
+    "obed",
+    "vysokobielkovinove",
+    "hovadzie",
+    "sladkakasa"
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "je_jedlo": true,
+  "kategoria": "snack",
+  "obrazok": "snack_pavlova-kolaciky_199.jpg",
+  "nazov_jedla": "Mini Pavlove tortičky s ovocím",
+  "cas_pripravy_min": 60,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "2 ks vaječný bielok",
+    "100 g kryštálový cukor",
+    "100 ml smotana na šľahanie",
+    "50 g mascarpone",
+    "50 g čerstvé ovocie"
+  ],
+  "priprava": "Bielok vyšľaháme s cukrom na tuhý sneh, vytvarujeme hniezda a sušíme pri 110 °C asi 50 minút. Vychladnuté naplníme vyšľahanou smotanou s mascarpone a ozdobíme ovocím.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 4.5,
+    "sacharidy_g": 45.0,
+    "tuky_g": 18.0,
+    "vlaknina_g": 1.5,
+    "kalorie_kcal": 360
+  },
+  "alergeny": [
+    "vajcia",
+    "mlieko"
+  ],
+  "tagy": [
+    "dezert",
+    "sladke",
+    "pecenie",
+    "ovocie"
+  ]
+}

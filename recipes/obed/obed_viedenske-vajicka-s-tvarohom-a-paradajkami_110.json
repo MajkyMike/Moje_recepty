@@ -1,0 +1,37 @@
+{
+  "je_jedlo": true,
+  "kategoria": "obed",
+  "obrazok": "obed_viedenske-vajicka-s-tvarohom-a-paradajkami_110.jpg",
+  "nazov_jedla": "Vajcova kaša s tvarohom, parmezánom, zeleninou a ryžová kaša s proteínom",
+  "cas_pripravy_min": 15,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "4 ks vajcia",
+    "250 g jemný tvaroh",
+    "40 g parmezán",
+    "2 ks rajčiaky",
+    "1 zväzok jarná cibuľka",
+    "2 PL chilli omáčka",
+    "120 g ryžová kaša",
+    "50 g proteínový prášok",
+    "100 g ríbezle"
+  ],
+  "priprava": "Vajcia rozšľaháme a zmiešame s tvarohom a parmezánom, zmes upečieme na panvici. Podávame s nakrájanou zeleninou a chilli. Ryžovú kašu uvaríme, primiešame proteín a posypeme ríbezlami.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 42.5,
+    "sacharidy_g": 65.0,
+    "tuky_g": 18.2,
+    "vlaknina_g": 7.5,
+    "kalorie_kcal": 590
+  },
+  "alergeny": [
+    "vajcia",
+    "mlieko"
+  ],
+  "tagy": [
+    "vysokobielkovinove",
+    "fitness",
+    "ranajky",
+    "obed"
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "je_jedlo": true,
+  "kategoria": "ranajky",
+  "obrazok": "ranajky_ovsena-kasa-s-tvarohom_5.jpg",
+  "nazov_jedla": "Proteínová ovsená kaša s tvarohom a lesným ovocím",
+  "cas_pripravy_min": 10,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "100g ovsené vločky",
+    "250g odtučnený tvaroh",
+    "40g proteínový prášok",
+    "200ml kefírové mlieko",
+    "100g mrazené lesné ovocie"
+  ],
+  "priprava": "Ovsené vločky zalejeme kefírovým mliekom a uvaríme kašu. Vmiešame proteín, polovicu tvarohu a na základe tipu na obrázku pridáme zvyšok tvarohu. Ozdobíme rozmrazeným lesným ovocím.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 28.5,
+    "sacharidy_g": 42.0,
+    "tuky_g": 3.2,
+    "vlaknina_g": 6.5,
+    "kalorie_kcal": 315
+  },
+  "alergeny": [
+    "lepok",
+    "mlieko"
+  ],
+  "tagy": [
+    "ranajky",
+    "fitness",
+    "kaša",
+    "vysoky_obsah_bielkovin"
+  ]
+}

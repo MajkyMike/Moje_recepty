@@ -1,0 +1,35 @@
+{
+  "je_jedlo": true,
+  "kategoria": "obed",
+  "obrazok": "obed_fuzova-polievka-s-klobasou-a-fazulou_165.jpg",
+  "nazov_jedla": "Fazuľová polievka s klobásou a zeleninou",
+  "cas_pripravy_min": 45,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "200 g vamienej fazule",
+    "150 g klobásy",
+    "1 ks mrkvy",
+    "1 PL oleja",
+    "1 ks cibule",
+    "2 strúčiky cesnaku",
+    "700 ml vývaru",
+    "1 ČL mletej červenej papriky",
+    "soľ a čierne korenie",
+    "pažítka na ozdobu"
+  ],
+  "priprava": "Na oleji opražíme cibuľu a cesnak, pridáme nakrájanú klobásu a mrkvu. Zasypeme paprikou, pridáme uvarenú fazuľu, zalejeme vývarom a povaríme cca 30 minút. Dochutíme a posypeme pažítkou.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 22.5,
+    "sacharidy_g": 35.0,
+    "tuky_g": 18.0,
+    "vlaknina_g": 9.5,
+    "kalorie_kcal": 390
+  },
+  "alergeny": [],
+  "tagy": [
+    "polievka",
+    "fazuľa",
+    "obed",
+    "slovenská kuchyňa"
+  ]
+}

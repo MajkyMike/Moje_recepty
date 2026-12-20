@@ -1,0 +1,36 @@
+{
+  "je_jedlo": true,
+  "kategoria": "ranajky",
+  "obrazok": "ranajky_peces-kasa-s-ovocim_112.jpg",
+  "nazov_jedla": "Kakaová pečená kaša s ovocím a mandľami",
+  "cas_pripravy_min": 30,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "120g ovsené vločky",
+    "300ml mlieko",
+    "2 PL kakao",
+    "1 balenie proteinový puding",
+    "200g čerstvé ovocie zo záhrady",
+    "30g mandle"
+  ],
+  "priprava": "Ovsené vločky zmiešame s mliekom a kakaom, pečieme pri 180°C cca 25 minút. Po upečení navrstvíme proteinový puding, obložíme čerstvým ovocím zo záhrady a posypeme nasekanými mandľami.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 22.5,
+    "sacharidy_g": 52.0,
+    "tuky_g": 10.5,
+    "vlaknina_g": 7.0,
+    "kalorie_kcal": 395
+  },
+  "alergeny": [
+    "lepok",
+    "mlieko",
+    "orechy"
+  ],
+  "tagy": [
+    "ranajky",
+    "sladke",
+    "pecena kasa",
+    "fitness",
+    "ovocie"
+  ]
+}

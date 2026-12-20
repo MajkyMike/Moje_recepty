@@ -1,0 +1,37 @@
+{
+  "je_jedlo": true,
+  "kategoria": "ranajky",
+  "obrazok": "ranajky_pecene-vajicka-v-cukete-na-chlebe_113.jpg",
+  "nazov_jedla": "Cuketovo-vaječné hniezda na chlebe so zeleninou",
+  "cas_pripravy_min": 15,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "2 ks celozrnný chlieb",
+    "2 ks vajce",
+    "100 g cuketa",
+    "100 g cherry paradajky",
+    "100 g šalátová uhorka",
+    "50 g baby mrkva",
+    "1 ČL olej",
+    "štipka soli a korenia"
+  ],
+  "priprava": "Cuketu nakrájajte na tenké plátky, vytvarujte z nich hniezda na panvici a do stredu rozklepnite vajce. Opečte chlieb, navrch položte vaječné hniezda a podávajte so surovou zeleninou.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 14.5,
+    "sacharidy_g": 28.0,
+    "tuky_g": 9.2,
+    "vlaknina_g": 6.5,
+    "kalorie_kcal": 250
+  },
+  "alergeny": [
+    "lepok",
+    "vajcia"
+  ],
+  "tagy": [
+    "ranajky",
+    "chlieb",
+    "vajcia",
+    "cuketa",
+    "zdrave"
+  ]
+}

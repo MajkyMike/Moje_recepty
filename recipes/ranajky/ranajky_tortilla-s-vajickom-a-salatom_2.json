@@ -1,0 +1,37 @@
+{
+  "je_jedlo": true,
+  "kategoria": "ranajky",
+  "obrazok": "ranajky_tortilla-s-vajickom-a-salatom_2.jpg",
+  "nazov_jedla": "Grilovaná tortilla s praženicou, šalátom a ovocím",
+  "cas_pripravy_min": 15,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "4 ks pšeničná tortilla",
+    "6 ks vajcia",
+    "100 g šalátové listy",
+    "200 g cherry paradajky",
+    "1 ks tomka alebo iné ovocie",
+    "20 g maslo",
+    "štipka soli"
+  ],
+  "priprava": "Vajcia opečte na masle na panvici ako praženicu. Tortilly zložte, naplňte časťou šalátu a opečieme na grile. Zvyšok šalátu, nakrájané paradajky a ovocie poukladajte na tanier spolu s praženicou a tortillou.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 22.5,
+    "sacharidy_g": 45.0,
+    "tuky_g": 18.0,
+    "vlaknina_g": 5.5,
+    "kalorie_kcal": 435
+  },
+  "alergeny": [
+    "lepok",
+    "vajcia",
+    "mlieko"
+  ],
+  "tagy": [
+    "ranajky",
+    "tortilla",
+    "prazenica",
+    "zdrave",
+    "fitness"
+  ]
+}

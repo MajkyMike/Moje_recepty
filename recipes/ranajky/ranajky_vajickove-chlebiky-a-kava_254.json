@@ -1,0 +1,36 @@
+{
+  "je_jedlo": true,
+  "kategoria": "ranajky",
+  "obrazok": "ranajky_vajickove-chlebiky-a-kava_254.jpg",
+  "nazov_jedla": "Vajickova pomazanka na kvasovom chlebe",
+  "cas_pripravy_min": 15,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "4 ks vajcia",
+    "2 PL majoneza",
+    "1 ČL horcica",
+    "4 krajce kvasovy chlieb",
+    "1 zväzok pazitka",
+    "sol",
+    "mlete cierne korenie"
+  ],
+  "priprava": "Uvarime vajcia natvrdo, ošúpeme a popliachame vidličkou. Zmiešame s majonézou, horčicou, soľou a korením. Natrieme na chlieb a posypeme nasekanou pažítkou.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 14.5,
+    "sacharidy_g": 32.0,
+    "tuky_g": 18.2,
+    "vlaknina_g": 4.5,
+    "kalorie_kcal": 360
+  },
+  "alergeny": [
+    "lepok",
+    "vajcia",
+    "horcica"
+  ],
+  "tagy": [
+    "ranajky",
+    "pomazanka",
+    "vejce",
+    "chlieb"
+  ]
+}

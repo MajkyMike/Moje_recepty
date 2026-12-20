@@ -1,0 +1,37 @@
+{
+  "je_jedlo": true,
+  "kategoria": "ranajky",
+  "obrazok": "ranajky_chia-puding-s-ovocim_198.jpg",
+  "nazov_jedla": "Čokoládový chia puding s ovocím",
+  "cas_pripravy_min": 5,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "6 ČL chia semienok",
+    "1 ČL ovsených vlociek",
+    "2.5 dl mlieka",
+    "4 PL jogurtu alebo jemného tvarohu",
+    "2 ČL kakaa",
+    "med podľa chuti",
+    "oriešky alebo sušené ovocie",
+    "čerstvé ovocie na vrch"
+  ],
+  "priprava": "Do uzatvárateľnej nádoby daj chia semienka, vločky, mlieko, jogurt, kakao, med a oriešky. Premiešaj a nechajte cez noc v chladničke. Ráno pridaj čerstvé ovocie.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 9.5,
+    "sacharidy_g": 24.0,
+    "tuky_g": 7.8,
+    "vlaknina_g": 6.2,
+    "kalorie_kcal": 210
+  },
+  "alergeny": [
+    "mlieko",
+    "orechy",
+    "lepok"
+  ],
+  "tagy": [
+    "ranajky",
+    "chia",
+    "zdrave",
+    "rychle"
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "je_jedlo": true,
+  "kategoria": "obed",
+  "obrazok": "obed_wrap-so-zeleninou_139.jpg",
+  "nazov_jedla": "Celozrnný wrap s kuracím mäsom, syrom, brokolicou a uhorkou",
+  "cas_pripravy_min": 15,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "2 ks celozrnná tortilla",
+    "200 g kuracie prsia",
+    "80 g mozzarella alebo syr",
+    "200 g brokolica",
+    "100 g šalátová uhorka",
+    "1 PL olivový olej",
+    "soľ a korenie podľa chuti"
+  ],
+  "priprava": "Kuracie prsia opečieme na panvici s trochou oleja, osolíme a okoreníme. Tortilly naplníme mäsom a nastrúhaným syrom, zabalíme a opečieme do chrumkava. Podávame s uvarenou brokolicou a čerstvou uhorkou.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 32.5,
+    "sacharidy_g": 40.0,
+    "tuky_g": 12.0,
+    "vlaknina_g": 6.5,
+    "kalorie_kcal": 390
+  },
+  "alergeny": [
+    "lepok",
+    "mlieko"
+  ],
+  "tagy": [
+    "wrap",
+    "obed",
+    "kuracie mäso",
+    "zdravé jedlo",
+    "fitness"
+  ]
+}

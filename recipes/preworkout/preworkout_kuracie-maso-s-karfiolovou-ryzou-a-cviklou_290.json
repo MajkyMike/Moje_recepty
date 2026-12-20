@@ -1,0 +1,35 @@
+{
+  "je_jedlo": true,
+  "kategoria": "preworkout",
+  "obrazok": "preworkout_kuracie-maso-s-karfiolovou-ryzou-a-cviklou_290.jpg",
+  "nazov_jedla": "Kuracie prsia s karfiolovou ryžou a červenou repou",
+  "cas_pripravy_min": 25,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "400 g kuracie prsia",
+    "400 g karfiolová ryža",
+    "4 ks vajcia",
+    "2 strúčiky cesnak",
+    "200 g varená červená repa",
+    "1 ČL bazalka",
+    "štipka sol",
+    "1 PL olej"
+  ],
+  "priprava": "Kuracie mäso nakrájame a orestujeme na panvici. Karfiolovú ryžu zmiešame s vajcami, prelisovaným cesnakom, bazalkou a soľou, urobíme placky a opečieme. Podávame s mäsom a nakrájanou červenou repou.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 45.5,
+    "sacharidy_g": 18.2,
+    "tuky_g": 10.4,
+    "vlaknina_g": 6.1,
+    "kalorie_kcal": 355
+  },
+  "alergeny": [
+    "vajcia"
+  ],
+  "tagy": [
+    "preworkout",
+    "fitness",
+    "bezlepok",
+    "vysokyobsahtexu"
+  ]
+}

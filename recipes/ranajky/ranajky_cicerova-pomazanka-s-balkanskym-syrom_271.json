@@ -1,0 +1,32 @@
+{
+  "je_jedlo": true,
+  "kategoria": "ranajky",
+  "obrazok": "ranajky_cicerova-pomazanka-s-balkanskym-syrom_271.jpg",
+  "nazov_jedla": "Cícerovo-syrová nátierka s uhorkou a jogurtom",
+  "cas_pripravy_min": 10,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "200 g vareného cíceru",
+    "200 g balkánskeho syra",
+    "300 g šalátovej uhorky",
+    "200 g mixu listových šalátov",
+    "150 g bieleho jogurtu 3.7%"
+  ],
+  "priprava": "Cícer roztlačte vidličkou, pridajte nastrúhanú uhorku, rozdrobený balkánsky syr, biely jogurt a premiešajte. Podávajte s listovým šalátom.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 27.0,
+    "sacharidy_g": 35.0,
+    "tuky_g": 20.0,
+    "vlaknina_g": 7.0,
+    "kalorie_kcal": 440
+  },
+  "alergeny": [
+    "mlieko"
+  ],
+  "tagy": [
+    "ranajky",
+    "zdrave",
+    "cicer",
+    "bezlepkove"
+  ]
+}

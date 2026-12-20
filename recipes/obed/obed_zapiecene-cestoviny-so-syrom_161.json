@@ -1,0 +1,35 @@
+{
+  "je_jedlo": true,
+  "kategoria": "obed",
+  "obrazok": "obed_zapiecene-cestoviny-so-syrom_161.jpg",
+  "nazov_jedla": "Zapečené mäso so syrom v hlinenej miske",
+  "cas_pripravy_min": 45,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "400 g bravčového alebo kuracieho mäsa",
+    "150 g strúhaného syra",
+    "200 ml paradajkovej omáčky",
+    "1 ks cibule",
+    "2 strúčiky cesnaku",
+    "2 PL oleja",
+    "soľ a čierne korenie podľa chuti"
+  ],
+  "priprava": "Na oleji opečieme cibuľu a cesnak, pridáme mäso a opražíme. Zalejeme omáčkou, ochutíme a premiešame. Zmes presunieme do zapekacej misy, posypeme syrom a pečieme v rúre pri 200 °C asi 25 minút dozlatista.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 38.5,
+    "sacharidy_g": 12.0,
+    "tuky_g": 28.0,
+    "vlaknina_g": 2.5,
+    "kalorie_kcal": 450
+  },
+  "alergeny": [
+    "mlieko"
+  ],
+  "tagy": [
+    "zapečené",
+    "mäso",
+    "syr",
+    "obed",
+    "teplé jedlo"
+  ]
+}

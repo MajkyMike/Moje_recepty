@@ -1,0 +1,32 @@
+{
+  "je_jedlo": true,
+  "kategoria": "ranajky",
+  "obrazok": "ranajky_tvarohova-omeleta_85.jpg",
+  "nazov_jedla": "Vajcova omeleta s tvarohom",
+  "cas_pripravy_min": 10,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "4 ks domace vajcika",
+    "200 g tvaroh od farmara",
+    "1 C L maslo",
+    "1 stipka sol"
+  ],
+  "priprava": "Vajcika rozslahame so solou a pridame tvaroh. Na panvici rozohrejeme maslo, vylejeme zmes a pecieme z oboch stran dozlatista, kym omeleta pekne stuhne.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 26.5,
+    "sacharidy_g": 3.2,
+    "tuky_g": 14.8,
+    "vlaknina_g": 0.0,
+    "kalorie_kcal": 250
+  },
+  "alergeny": [
+    "vajcia",
+    "mlieko"
+  ],
+  "tagy": [
+    "ranajky",
+    "bielkoviny",
+    "fitness",
+    "jednoduche"
+  ]
+}

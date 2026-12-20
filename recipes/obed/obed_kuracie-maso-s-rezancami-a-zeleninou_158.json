@@ -1,0 +1,34 @@
+{
+  "je_jedlo": true,
+  "kategoria": "obed",
+  "obrazok": "obed_kuracie-maso-s-rezancami-a-zeleninou_158.jpg",
+  "nazov_jedla": "Nízkokalorické ázijské rezance s kuracím mäsom a zeleninou",
+  "cas_pripravy_min": 25,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "300 g kuracie prsia",
+    "200 g nízkokalorické rezance",
+    "200 g miešaná zelenina cuketa paprika brokolica",
+    "50 g sterilizovaná kukurica a fazuľa",
+    "2 PL sójová omáčka",
+    "1 ČL olej"
+  ],
+  "priprava": "Kuracie prsia nakrájame a opražíme na oleji. Pridáme zeleninu, kukuricu a sójovú omáčku, podusíme do mäkka. Nakoniec primiešame uvarené rezance, prehrejeme a podávame.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 45.0,
+    "sacharidy_g": 10.0,
+    "tuky_g": 3.0,
+    "vlaknina_g": 5.0,
+    "kalorie_kcal": 200
+  },
+  "alergeny": [
+    "sója"
+  ],
+  "tagy": [
+    "fitness",
+    "nízkokalorické",
+    "vysokoproteínové",
+    "obed",
+    "kuracie mäso"
+  ]
+}

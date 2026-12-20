@@ -1,0 +1,31 @@
+{
+  "je_jedlo": true,
+  "kategoria": "obed",
+  "obrazok": "obed_grilovane-kuracie-prsia-s-cviklou-a-kapustou_72.jpg",
+  "nazov_jedla": "Grilované kuracie prsia s červenou repou a kapustovým šalátom",
+  "cas_pripravy_min": 25,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "400 g kuracie prsia",
+    "2 PL olivový olej",
+    "1 ČL grilovacie korenie",
+    "300 g varenej cvikly",
+    "150 g kyslá kapusta"
+  ],
+  "priprava": "Kuracie prsia naklepeme, potrieme olejom, posypeme korením a ugrilujeme do zlata. Podávame s nakrájanou varenou cviklou a kyslou kapustou.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 42.5,
+    "sacharidy_g": 18.0,
+    "tuky_g": 10.5,
+    "vlaknina_g": 5.2,
+    "kalorie_kcal": 330
+  },
+  "alergeny": [],
+  "tagy": [
+    "grilovanie",
+    "kuracie",
+    "fit",
+    "bezlepkové",
+    "nízkokalorické"
+  ]
+}

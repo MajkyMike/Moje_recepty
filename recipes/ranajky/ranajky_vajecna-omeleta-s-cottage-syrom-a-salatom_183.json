@@ -1,0 +1,33 @@
+{
+  "je_jedlo": true,
+  "kategoria": "ranajky",
+  "obrazok": "ranajky_vajecna-omeleta-s-cottage-syrom-a-salatom_183.jpg",
+  "nazov_jedla": "Vaječná omeleta s cottage syrom a šalátom",
+  "cas_pripravy_min": 15,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "6x veľký kus slepačie vajce",
+    "360g Cottage Cheese Biely Rajo",
+    "200g mix zeleniny",
+    "10g maslo",
+    "20g kečup jemný Hellmann's"
+  ],
+  "priprava": "Na masle opečieme vajíčka zmiešané s cottage syrom do požadovanej konzistencie. Podávame ozdobené kečupom a vedľa servírujeme čerstvú zeleninovú zmes.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 44.94,
+    "sacharidy_g": 9.5,
+    "tuky_g": 31.3,
+    "vlaknina_g": 3.0,
+    "kalorie_kcal": 501
+  },
+  "alergeny": [
+    "vajcia",
+    "mlieko"
+  ],
+  "tagy": [
+    "ranajky",
+    "fitness",
+    "nizkosacharidove",
+    "bielkoviny"
+  ]
+}

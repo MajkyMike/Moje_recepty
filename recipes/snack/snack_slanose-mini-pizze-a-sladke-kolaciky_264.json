@@ -1,0 +1,36 @@
+{
+  "je_jedlo": true,
+  "kategoria": "snack",
+  "obrazok": "snack_slanose-mini-pizze-a-sladke-kolaciky_264.jpg",
+  "nazov_jedla": "Domáce bochanky z cottage syra na slano a na sladko",
+  "cas_pripravy_min": 30,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "1 hrnček špaldovej mouky",
+    "0.5 ČL soli",
+    "1 kelímok rozmixovaného cottage sýru",
+    "0.5 ks vejce",
+    "1 ČL kypřícího prášku",
+    "olivový olej na potření",
+    "šunka, sýr a džem na ozdobu"
+  ],
+  "priprava": "Zmiešame múku, soľ, kypriaci prášok, cottage syr a vajce. Vytvarujeme malé bochanky. Časť ozdobíme šunkou a syrom (pizza verzia), časť tvarohom a džemom. Pečieme dozlatista.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 18.5,
+    "sacharidy_g": 42.0,
+    "tuky_g": 9.2,
+    "vlaknina_g": 4.5,
+    "kalorie_kcal": 320
+  },
+  "alergeny": [
+    "lepok",
+    "mlieko",
+    "vajcia"
+  ],
+  "tagy": [
+    "snack",
+    "pecivo",
+    "cottage",
+    "fit"
+  ]
+}

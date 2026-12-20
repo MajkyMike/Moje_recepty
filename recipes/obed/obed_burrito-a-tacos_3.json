@@ -1,0 +1,39 @@
+{
+  "je_jedlo": true,
+  "kategoria": "obed",
+  "obrazok": "obed_burrito-a-tacos_3.jpg",
+  "nazov_jedla": "Mexické burrito a tacos s tortillovými chipsami",
+  "cas_pripravy_min": 25,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "2 ks veľká pšeničná tortilla",
+    "300 g mleté hovädzie mäso",
+    "150 g varená fazuľa",
+    "150 g varená ryža",
+    "100 g strúhaný cheddar",
+    "2 ks paradajky",
+    "1 ks ľadový šalát",
+    "50 ml kyslá smotana",
+    "2 PL olivový olej",
+    "1 ČL mletá rasca a čili"
+  ],
+  "priprava": "Mäso orestujeme s koreninami. Tortilly naplníme mäsom, ryžou, fazuľou, zeleninou a syrom, zbalíme a opečieme. Podávame s tacos, čerstvou salsa omáčkou a tortillovými chipsami.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 35.5,
+    "sacharidy_g": 65.0,
+    "tuky_g": 28.0,
+    "vlaknina_g": 8.5,
+    "kalorie_kcal": 680
+  },
+  "alergeny": [
+    "lepok",
+    "mlieko"
+  ],
+  "tagy": [
+    "mexická kuchyňa",
+    "burrito",
+    "tacos",
+    "obed",
+    "hlavné jedlo"
+  ]
+}

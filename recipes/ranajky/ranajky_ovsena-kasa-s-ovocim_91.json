@@ -1,0 +1,36 @@
+{
+  "je_jedlo": true,
+  "kategoria": "ranajky",
+  "obrazok": "ranajky_ovsena-kasa-s-ovocim_91.jpg",
+  "nazov_jedla": "Farebná ovocná kaša s gréckym jogurtom",
+  "cas_pripravy_min": 10,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "100 g ovsených vločiek",
+    "300 ml mlieka alebo vody",
+    "1 ČL škorice",
+    "0.5 ČL koriandra",
+    "4 ks marhúľ",
+    "100 g malín",
+    "100 g černíc",
+    "4 PL gréckeho jogurtu"
+  ],
+  "priprava": "Ovsené vločky uvaríme v mlieku so škoricou a koriandrom domäkka. Kašu nalejeme do misiek, navrch poukladáme nakrájané marhule, maliny, černice a stred ozdobíme gréckym jogurtom.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 12.5,
+    "sacharidy_g": 48.0,
+    "tuky_g": 5.2,
+    "vlaknina_g": 8.0,
+    "kalorie_kcal": 285
+  },
+  "alergeny": [
+    "lepok",
+    "mlieko"
+  ],
+  "tagy": [
+    "ranajky",
+    "ovsenakasa",
+    "ovocie",
+    "zdrave"
+  ]
+}

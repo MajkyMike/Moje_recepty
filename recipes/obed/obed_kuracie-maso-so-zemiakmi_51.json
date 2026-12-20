@@ -1,0 +1,39 @@
+{
+  "je_jedlo": true,
+  "kategoria": "obed",
+  "obrazok": "obed_kuracie-maso-so-zemiakmi_51.jpg",
+  "nazov_jedla": "Kuracie mäso so zemiakmi a uhorkovým šalátom",
+  "cas_pripravy_min": 35,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "400g kuracie prsia",
+    "400g zemiaky",
+    "20g zemiakový škrob",
+    "štipka chilli",
+    "korenie a soľ",
+    "300g šalátové uhorky",
+    "10ml jablčný ocot",
+    "citrónová šťava",
+    "čierne korenie",
+    "soľ",
+    "500ml kefírové mlieko"
+  ],
+  "priprava": "Kuracie mäso nakrájame, ochutíme korením, soľou, chilli a zahustíme škrobom, potom opečieme. Zemiaky upečieme alebo opražíme. Uhorky nakrájame a ochutíme octom, citrónovou šťavou, soľou a korením. Podávame s kefírom.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 42.5,
+    "sacharidy_g": 52.0,
+    "tuky_g": 8.5,
+    "vlaknina_g": 5.0,
+    "kalorie_kcal": 460
+  },
+  "alergeny": [
+    "mlieko"
+  ],
+  "tagy": [
+    "obed",
+    "kuracie mäso",
+    "zemiaky",
+    "kefír",
+    "bezlepkové"
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "je_jedlo": true,
+  "kategoria": "obed",
+  "obrazok": "obed_pecena-zelenina-s-omackou_4.jpg",
+  "nazov_jedla": "Pečená zelenina s granátovým jablkom a dipom",
+  "cas_pripravy_min": 35,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "2 ks červená paprika",
+    "2 ks žltá paprika",
+    "1 ks červená cibuľa",
+    "400 g zemiaky",
+    "4 PL olivový olej",
+    "30 g jadierka z granátového jablka",
+    "50 g pikantná omáčka"
+  ],
+  "priprava": "Zemiaky a paprika nakrájame, premiešame s olejom a pečieme pri 200 °C asi 30 minút. Pred podávaním posypeme červenou cibuľou a granátovým jablkom. Podávame s omáčkou.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 4.5,
+    "sacharidy_g": 38.2,
+    "tuky_g": 14.1,
+    "vlaknina_g": 6.8,
+    "kalorie_kcal": 285
+  },
+  "alergeny": [],
+  "tagy": [
+    "vegetariánske",
+    "bezlepkové",
+    "obed",
+    "pečená zelenina"
+  ]
+}

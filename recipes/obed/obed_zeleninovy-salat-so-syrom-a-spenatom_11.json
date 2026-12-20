@@ -1,0 +1,35 @@
+{
+  "je_jedlo": true,
+  "kategoria": "obed",
+  "obrazok": "obed_zeleninovy-salat-so-syrom-a-spenatom_11.jpg",
+  "nazov_jedla": "Špenátová praženica s jablkovo-kapustovým šalátom a nivou",
+  "cas_pripravy_min": 15,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "200 g mrazený špenátový pretlak",
+    "8 ks vajcia",
+    "200 g jablko",
+    "80 g niva syr",
+    "380 g miešaný šalát",
+    "100 ml kefír",
+    "štipka soli"
+  ],
+  "priprava": "Špenát opečieme na panvici, pridáme rozšľahané vajcia a urobíme praženicu. Ošúpané jablko postrúhame, zmiešame so šalátom, strúhanou nivou a kefírom, dochutíme soľou. Podávame spolu.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 32.5,
+    "sacharidy_g": 26.0,
+    "tuky_g": 22.0,
+    "vlaknina_g": 6.5,
+    "kalorie_kcal": 420
+  },
+  "alergeny": [
+    "mlieko",
+    "vajcia"
+  ],
+  "tagy": [
+    "fitness",
+    "nízkosacharidové",
+    "šalát",
+    "praženica"
+  ]
+}

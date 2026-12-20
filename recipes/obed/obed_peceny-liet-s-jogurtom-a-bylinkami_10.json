@@ -1,0 +1,37 @@
+{
+  "je_jedlo": true,
+  "kategoria": "obed",
+  "obrazok": "obed_peceny-liet-s-jogurtom-a-bylinkami_10.jpg",
+  "nazov_jedla": "Pečený baklažán s jogurtom a čili maslom",
+  "cas_pripravy_min": 35,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "2 ks baklažán",
+    "200 g biely jogurt",
+    "2 strúčiky cesnaku",
+    "2 PL olivový olej",
+    "1 PL maslo",
+    "1 ČL mletá čili paprika",
+    "20 g píniové oriešky",
+    "1 hrsť čerstvý kôpor",
+    "štipka soli"
+  ],
+  "priprava": "Baklažány prepichneme a upečieme do mäkka. Jogurt zmiešame s cesnakom a soľou, rozotrieme na tanier. Upečený baklažán uložíme navrch. Polejeme rozpusteným maslom s čili, posypeme orieškami a kôprom.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 6.5,
+    "sacharidy_g": 22.0,
+    "tuky_g": 18.5,
+    "vlaknina_g": 8.0,
+    "kalorie_kcal": 270
+  },
+  "alergeny": [
+    "mlieko",
+    "orechy"
+  ],
+  "tagy": [
+    "vegetariánske",
+    "nízkokalorické",
+    "obed",
+    "baklažán"
+  ]
+}

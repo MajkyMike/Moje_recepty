@@ -1,0 +1,35 @@
+{
+  "je_jedlo": true,
+  "kategoria": "obed",
+  "obrazok": "obed_kuracie-fa-burgre_226.jpg",
+  "nazov_jedla": "Domáce kuracie fašírky na panvici",
+  "cas_pripravy_min": 20,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "300 g mleté kuracie mäso",
+    "1 ks vajce",
+    "2 PL strúhanka",
+    "1 ČL soľ",
+    "0.5 ČL mleté čierne korenie",
+    "1 PL olej na opekanie"
+  ],
+  "priprava": "Mleté mäso zmiešame s vajcom, strúhankou, soľou a korením. Vytvarujeme fašírky a opečieme ich na panvici s trochou oleja z oboch strán dozlatista.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 28.5,
+    "sacharidy_g": 6.2,
+    "tuky_g": 9.8,
+    "vlaknina_g": 0.5,
+    "kalorie_kcal": 225
+  },
+  "alergeny": [
+    "lepok",
+    "vajcia"
+  ],
+  "tagy": [
+    "omad",
+    "kuracie",
+    "fašírky",
+    "obed",
+    "rýchle"
+  ]
+}

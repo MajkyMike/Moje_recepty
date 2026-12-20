@@ -1,0 +1,33 @@
+{
+  "je_jedlo": true,
+  "kategoria": "snack",
+  "obrazok": "snack_kokosovy-kolac-bez-muky_306.jpg",
+  "nazov_jedla": "Proteínový koláč bez múky s kokosom",
+  "cas_pripravy_min": 30,
+  "porcie_recept": 2,
+  "suroviny_2_porcie": [
+    "60 g proteínový prášok",
+    "4 ks vajcia",
+    "40 g strúhaný kokos",
+    "100 ml mlieko"
+  ],
+  "priprava": "Vajcia vyšľaháme, primiešame proteín, mlieko a strúhaný kokos. Cesto vylejeme do formy a pečieme pri 180 stupňoch približne 20 minút.",
+  "makra_1_porcia": {
+    "bielkoviny_g": 25.5,
+    "sacharidy_g": 8.2,
+    "tuky_g": 14.1,
+    "vlaknina_g": 4.0,
+    "kalorie_kcal": 260
+  },
+  "alergeny": [
+    "mlieko",
+    "vajcia"
+  ],
+  "tagy": [
+    "fitness",
+    "kolac",
+    "bezmuky",
+    "dezert",
+    "protein"
+  ]
+}
