@@ -1,0 +1,72 @@
+name: Build index.json and deploy to GitHub Pages
+
+on:
+  push:
+    branches: [ "main" ]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: "pages"
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+
+      - name: Generate index.json from recipes subfolders
+        run: |
+          python3 - <<'EOF'
+          import json
+          from pathlib import Path
+
+          root = Path(".")
+          recipes_dir = root / "recipes"
+          categories = ["ranajky", "obed", "vecera", "snack", "preworkout", "postworkout"]
+
+          index_data = {}
+          for cat in categories:
+              cat_dir = recipes_dir / cat
+              if cat_dir.exists():
+                  files = sorted(
+                      p.relative_to(root).as_posix()
+                      for p in cat_dir.glob("*.json")
+                  )
+              else:
+                  files = []
+              index_data[cat] = files
+
+          (root / "index.json").write_text(
+              json.dumps(index_data, indent=2, ensure_ascii=False) + "\n",
+              encoding="utf-8"
+          )
+          print("Generated index.json:", json.dumps(index_data, ensure_ascii=False))
+          EOF
+
+      - name: Upload artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: "."
+
+  deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    needs: build
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
