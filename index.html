@@ -300,6 +300,15 @@
       return `images/${category}/${imagePath}`;
     }
 
+ function resolveImagePath(category, imagePath) {
+      if (!imagePath) return "";
+      const clean = imagePath.replace(/^\/+/, "");
+      if (clean.startsWith("http") || clean.startsWith("images/")) {
+        return clean;
+      }
+      return `images/${category}/${clean}`;
+    }
+    
     async function loadRecipes() {
       try {
         const indexRes = await fetch("index.json", { cache: "no-store" });
@@ -334,7 +343,8 @@
       renderTabs();
       renderMeals();
     }
-  loadRecipes();
+
+    loadRecipes();
   </script>
 </body>
 </html>
