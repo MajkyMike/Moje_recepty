@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="sk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="Moje Recepty" />
+  <link rel="manifest" href="manifest.json" />
+  <title>Moje Recepty</title>
+  <style>
+    :root {
+      --bg: #f5f5f7;
+      --card: #ffffff;
+      --text: #1c1c1e;
+      --muted: #6e6e73;
+      --accent: #007aff;
+      --border: #e5e5ea;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #000000;
+        --card: #1c1c1e;
+        --text: #f2f2f7;
+        --muted: #8e8e93;
+        --accent: #0a84ff;
+        --border: #2c2c2e;
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      padding-bottom: env(safe-area-inset-bottom);
+    }
+
+    /* Horná lišta s kategóriami */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      background: var(--bg);
+      padding-top: max(env(safe-area-inset-top), 12px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    h1 {
+      margin: 0 16px 10px;
+      font-size: 24px;
+      font-weight: 700;
+    }
+
+    .tabs {
+      display: flex;
+      gap: 8px;
+      overflow-x: auto;
+      padding: 0 16px 12px;
+      scrollbar-width: none;
+    }
+    .tabs::-webkit-scrollbar {
+      display: none;
+    }
+
+    .tab-btn {
+      flex: 0 0 auto;
+      padding: 8px 16px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--card);
+      color: var(--text);
+      font-size: 14px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .tab-btn.active {
+      background: var(--accent);
+      color: #fff;
+      border-color: var(--accent);
+    }
+
+    /* Mriežka s jedlami */
+    main {
+      padding: 16px;
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 14px;
+    }
+
+    .meal-card {
+      background: var(--card);
+      border-radius: 16px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .meal-card img {
+      width: 100%;
+      height: 130px;
+      object-fit: cover;
+      background: var(--border);
+    }
+
+    .meal-card-title {
+      padding: 10px 12px;
+      font-size: 15px;
+      font-weight: 600;
+      line-height: 1.25;
+    }
+
+    .empty-state {
+      grid-column: 1 / -1;
+      text-align: center;
+      color: var(--muted);
+      padding: 40px 16px;
+    }
+
+    /* Detail receptu: 30% obrázok hore, 70% recept dole */
+    .modal {
+      position: fixed;
+      inset: 0;
+      z-index: 100;
+      background: var(--bg);
+      display: none;
+      flex-direction: column;
+    }
+
+    .modal.open {
+      display: flex;
+    }
+
+    .modal-image-wrap {
+      position: relative;
+      height: 30vh; /* Presne 30 % výšky obrazovky */
+      min-height: 180px;
+      width: 100%;
+      background: #000;
+      flex-shrink: 0;
+    }
+
+    .modal-image-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .back-btn {
+      position: absolute;
+      top: max(env(safe-area-inset-top), 14px);
+      left: 14px;
+      background: rgba(0, 0, 0, 0.55);
+      color: #fff;
+      border: none;
+      border-radius: 999px;
+      padding: 8px 14px;
+      font-size: 15px;
+      font-weight: 600;
+      backdrop-filter: blur(8px);
+      cursor: pointer;
+    }
+
+    .modal-content {
+      flex: 1;
+      overflow-y: auto;
+      padding: 20px 18px max(env(safe-area-inset-bottom), 28px);
+      -webkit-overflow-scrolling: touch;
+    }
+
+    .modal-title {
+      margin: 0 0 12px;
+      font-size: 24px;
+      font-weight: 700;
+    }
+
+    .recipe-text {
+      white-space: pre-wrap; /* Zachová odseky a riadkovanie z JSON/TXT */
+      font-size: 16px;
+      line-height: 1.55;
+      color: var(--text);
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Moje Recepty</h1>
+    <div class="tabs" id="categoryTabs"></div>
+  </header>
+
+  <main id="mealsGrid"></main>
+
+  <!-- Detail receptu -->
+  <div class="modal" id="recipeModal">
+    <div class="modal-image-wrap">
+      <button class="back-btn" id="closeModal">← Späť</button>
+      <img id="modalImage" src="" alt="Jedlo" />
+    </div>
+    <div class="modal-content">
+      <h2 class="modal-title" id="modalTitle"></h2>
+      <div class="recipe-text" id="modalRecipe"></div>
+    </div>
+  </div>
+
+  <script>
+    const categories = [
+      { id: "ranajky", label: "Raňajky" },
+      { id: "obed", label: "Obed" },
+      { id: "vecera", label: "Večera" },
+      { id: "snack", label: "Snack" },
+      { id: "preworkout", label: "Preworkout" },
+      { id: "postworkout", label: "Postworkout" }
+    ];
+
+    let allRecipes = [];
+    let activeCategory = "ranajky";
+
+    const tabsEl = document.getElementById("categoryTabs");
+    const gridEl = document.getElementById("mealsGrid");
+    const modalEl = document.getElementById("recipeModal");
+    const modalImage = document.getElementById("modalImage");
+    const modalTitle = document.getElementById("modalTitle");
+    const modalRecipe = document.getElementById("modalRecipe");
+    const closeModalBtn = document.getElementById("closeModal");
+
+    function renderTabs() {
+      tabsEl.innerHTML = "";
+      categories.forEach(cat => {
+        const btn = document.createElement("button");
+        btn.className = "tab-btn" + (cat.id === activeCategory ? " active" : "");
+        btn.textContent = cat.label;
+        btn.onclick = () => {
+          activeCategory = cat.id;
+          renderTabs();
+          renderMeals();
+        };
+        tabsEl.appendChild(btn);
+      });
+    }
+
+    function renderMeals() {
+      const filtered = allRecipes.filter(r => r.category === activeCategory);
+      gridEl.innerHTML = "";
+
+      if (filtered.length === 0) {
+        gridEl.innerHTML = '<div class="empty-state">V tejto kategórii zatiaľ nemáš žiadne jedlá.</div>';
+        return;
+      }
+
+      filtered.forEach(meal => {
+        const card = document.createElement("div");
+        card.className = "meal-card";
+        card.onclick = () => openRecipe(meal);
+
+        const img = document.createElement("img");
+        img.src = meal.image;
+        img.alt = meal.title;
+        img.loading = "lazy";
+
+        const title = document.createElement("div");
+        title.className = "meal-card-title";
+        title.textContent = meal.title;
+
+        card.appendChild(img);
+        card.appendChild(title);
+        gridEl.appendChild(card);
+      });
+    }
+
+    function openRecipe(meal) {
+      modalImage.src = meal.image;
+      modalTitle.textContent = meal.title;
+      modalRecipe.textContent = meal.recipe;
+      modalEl.classList.add("open");
+      document.body.style.overflow = "hidden";
+    }
+
+    function closeRecipe() {
+      modalEl.classList.remove("open");
+      document.body.style.overflow = "";
+    }
+
+    closeModalBtn.onclick = closeRecipe;
+
+        function resolveImagePath(category, imagePath) {
+      if (!imagePath) return "";
+      if (imagePath.startsWith("http") || imagePath.startsWith("images/") || imagePath.startsWith("/")) {
+        return imagePath;
+      }
+      return `images/${category}/${imagePath}`;
+    }
+
+    async function loadRecipes() {
+      try {
+        const indexRes = await fetch("index.json", { cache: "no-store" });
+        const indexData = await indexRes.json();
+
+        const loaded = [];
+
+        for (const cat of categories) {
+          const files = indexData[cat.id] || [];
+          const results = await Promise.all(
+            files.map(async (filePath) => {
+              const res = await fetch(filePath, { cache: "no-store" });
+              if (!res.ok) return null;
+              const data = await res.json();
+              return {
+                category: cat.id,
+                title: data.title || filePath,
+                image: resolveImagePath(cat.id, data.image),
+                recipe: data.recipe || ""
+              };
+            })
+          );
+          loaded.push(...results.filter(Boolean));
+        }
+
+        allRecipes = loaded;
+      } catch (e) {
+        console.error("Chyba pri načítaní receptov:", e);
+        allRecipes = [];
+      }
+
+      renderTabs();
+      renderMeals();
+    }
+
+  </script>
+</body>
+</html>
